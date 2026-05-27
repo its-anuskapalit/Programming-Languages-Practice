@@ -1,0 +1,77 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.env
+venv/
+ENV/
+env/
+.ipynb_checkpoints/
+
+# Jupyter Notebook
+*.ipynb_checkpoints
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Logs
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# C / C++
+*.o
+*.obj
+*.exe
+*.out
+*.a
+*.lib
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# .NET / C#
+bin/
+obj/
+*.user
+*.suo
+*.cache
+
+# Flask
+instance/
+.webassets-cache
+
+# LangChain / AI
+*.faiss
+*.pkl
+*.sqlite3
+chroma/
+
+# Forecasting / ML
+models/
+checkpoints/
+*.h5
+*.pt
+*.pth
+*.ckpt
+
+# Temporary Files
+*.tmp
+*.tempLangChain/Day1.ipynb
+LangChain/Day1.ipynb
+LangChain/Day1.ipynb

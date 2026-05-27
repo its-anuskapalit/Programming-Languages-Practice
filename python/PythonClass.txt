@@ -1,0 +1,2367 @@
+1.
+print('hello world')
+#printing variables
+msg='Its Anuska Palit'
+print(msg)
+a=12
+print(a)
+#to know the datatype of variables
+type(msg)
+type(a)
+------------------------------------------------------------------------------
+2.
+#taking input from users
+b= int( input('enter the value of b: '))
+c= int( input('enter the value of c: '))
+add=c+b
+print(add)
+#or with can do like this
+print('Sum of {} and {} is {}' . format(c,b,add))
+------------------------------------------------------------------------------
+3.
+#to calculate the area of a circle
+radius=float(input('ENTER THE RADIUS\n'))
+area=3.14*radius*radius
+print('area is:', area)
+#to round value
+print('area is:', round(area,3))
+------------------------------------------------------------------------------
+4.
+#to calculate average of three no.s
+a=float(input('ENTER THE first\n'))
+b=float(input('ENTER THE second\n'))
+c=float(input('ENTER THE third\n'))
+avg=(a+b+c)/3
+print('average of the given no.s are',avg)
+------------------------------------------------------------------------------
+5.
+a=12
+b=3.25
+msg="anuska"
+print(type(a),type(b),type(msg))
+print(id(a),id(b),id(msg))
+c=45
+d=45
+print(id(c),id(d))#same memory address
+------------------------------------------------------------------------------
+6.
+#convert km to m
+print('*;'*5,'WELCOME TO MY PROGRAM','*;'*5)
+km=eval(input('Enter the value in kilometres \n'))
+m=km*1000
+print('the value in metres are:::::', m,'m')
+------------------------------------------------------------------------------
+7.
+#calculate the simple interest
+p=eval(input('ENTER THE value of p\n'))
+r=eval(input('ENTER THE value of r \n'))
+t=eval(input('ENTER THE value of t\n'))
+S=(p*r*t)/100
+print('Simple interest is:',S)
+------------------------------------------------------------------------------
+8.
+#to swap two numbers using third variable
+a=eval(input('ENTER THE value of a\n'))
+b=eval(input('ENTER THE value of b\n'))
+print('Before swap', a ,b )
+c=a
+a=b
+b=c
+##print('value of a is:',a)
+##print('value of b is:',b)
+print('After swap a:,b;', a,b)
+------------------------------------------------------------------------------
+9.
+a=10
+a+=12
+print(a)
+22
+a="hello"
+print(a)
+hello
+a+=a
+print(a)
+hellohello
+type(a)
+<class 'str'>
+id(a)
+1899113442864
+b="hi"
+b*=b
+Traceback (most recent call last):
+  File "<pyshell#11>", line 1, in <module>
+    b*=b
+TypeError: can't multiply sequence by non-int of type 'str'
+c='hi'
+c*=3
+print(c)
+hihihi
+------------------------------------------------------------------------------
+10.
+#To used if-else statement
+a=int(input('Enter a number\n'))
+if a>0:
+    print('a is +tive')
+    print('HELLLO')
+else:
+    print('a is -tive')
+
+print('bye')
+------------------------------------------------------------------------------
+11.
+#wap to take input a time in hours and convert it into mins and sec
+hr=eval(input("enter time in hour \n"))
+m=hr*60
+sec=hr*60*60
+p=eval(input("enter time in price \n"))
+print("time in sec is :",sec,"s")
+------------------------------------------------------------------------------
+12.
+#wap to calulate the compund interest
+p=eval(input("enter price \n"))
+r=eval(input("enter rate \n"))
+t=eval(input("enter time \n"))
+amt=p*pow((1+r/100),t)
+c=amt-p
+print("The compound interest is: Rs.",c)
+#wap to calculate volume of cylinder
+r=eval(input("enter the radius\n"))
+h=eval(input("enter the height\n"))
+vol=3.14*r*r*h
+print('The volume of cylinder is: ', vol)
+------------------------------------------------------------------------------
+13.
+#WAP TO SWAP TWO Numbers WITHOUT THIRD VARIABLE
+
+a=eval(input("enter the value of a \n"))
+b=eval(input("enter the value of b \n"))
+print('Before swaping ',a,b)
+a=(a+b)-b
+b=(a+b)-a
+
+print('Value of a is ', b)
+print('Value of b is ', a)
+------------------------------------------------------------------------------
+14.
+wap to convert the temperature from fahrenheit to celsius
+
+c=eval(input('Enter the temperature in celsius\n'))
+f=(9/5)* c + 32
+print('Temperature in fahrenheit is: ',f ,'F')
+------------------------------------------------------------------------------
+15.
+#To implement Strings
+a='hello world'
+print(a)
+b="My name is Anuska Palit"
+print(b)
+c=''' I love to click pictures
+  and i am using laptop
+  my u-id is 12345'''
+print(c)
+
+------------------------------------------------------------------------------
+16.
+#to solve Q.equations
+import cmath
+a=eval(input("enter value of a \n"))
+b=eval(input("enter value of b \n"))
+c=eval(input("enter value of c \n"))
+d=(b**2)-4*a*c
+s1=(-b+ cmath.sqrt(d))/2*a
+s2=(-b- cmath.sqrt(d))/2*a
+print("Solution one is:", s1)
+print("Solution two is::", s2)
+------------------------------------------------------------------------------
+17.
+#arithmetic operators
+a=10
+b=2
+print("a+b=", a+b)
+print("a-b=", a-b)
+print("a*b=", a*b)
+print("a/b=", a/b)
+print("a//b=", a//b)#ans in integer
+print("a//b=", -a//b)
+print("a%b=", a%b)
+#when the first no. is small it return the same value
+print("b%a=", b%a)
+------------------------------------------------------------------------------
+18.
+#comparision operators
+a=23
+b=4
+print("a>b", a>b)
+print("a<b", a<b)
+print("a==b", a==b)
+print("a!=b", a!=b)
+print("a>=b", a>=b)
+print("a<=b", a<=b)
+for strings
+## a=97....... A=65
+c="anuska"
+d="anuSka"
+print("c==d", c==d)
+print("c>d", c>d)
+print("c<d", c<d)
+ord('a') ##tells ASCII value
+------------------------------------------------------------------------------
+19.
+#logical operators
+a=12
+b=4
+c=56
+d=6
+print(a>b and c>d)
+print(a<b and c>d)
+print(True and True)
+print(b and c)
+print(a>b or c>d)
+print(a==b or c==d)
+print(True or True)
+print(b or c)
+print(not(a<b and c>d))
+------------------------------------------------------------------------------
+20.
+#to explain Membership operators(in AND NOT IN)
+color=['green','black','blue','red','pink','baby pink','rose pink','yellow']
+print(color)
+print('white' in color)
+print('white' not in color)
+msg="anuska"
+print('h' in msg)#false
+print('anu' in msg)#true
+num=[1,2,3,4,5]
+print(1 in num)
+print( 1, 2 in num)#multiple check can"t happend
+------------------------------------------------------------------------------
+21.problem solve::
+a=input("enter a sentence\n")
+b=input("enter a string that is needed to be checked\n")
+print(b, "in", a,":", b in a)
+c,d,e=12,55.64,'anuska'
+------------------------------------------------------------------------------
+22.binary wise(changing into binary no.s)
+a=5
+print(bin(a))
+0b101
+a=13
+#right shift(a*2^n[n=no. of<])
+print(a<<2)
+52
+#lift shift(a/2^n[n=no. of<])
+a=13
+print(a>>2)
+3
+a=13
+print(a>>5)
+0
+------------------------------------------------------------------------------
+23.i)binary wise And[change to binary and then AND fun()]
+a=5
+b=11
+print(a&b)
+1
+a=7
+b=12
+print(a&b)
+4
+........................................
+ii)binary wise OR[change to binary and then OR fun()]
+a=5
+b=11
+print(a|b)
+15
+a=7
+b=12
+print(a|b)
+15
+........................................
+iii)binary wise XOR[if same inputs then 0 output]
+a=9
+b=3
+print(a^b)
+10    
+........................................
+iv)Bitwise Not[~a= -(a+1)]
+a=5
+print(~a)
+-6
+a=15
+print(~a)
+-16
+a=-6
+print(~a)
+5
+------------------------------------------------------------------------------
+24.[2,3,4 is the no. of gaps]
+a=input("Enter your favourite place\n")
+print("My favourite place is: {} ".format(a))
+print("My favourite place is: ",a)
+print("My favourite place is: " +a)
+print("My favourite place is: %s" %a)
+a=12
+print('a is %4d' %a)
+b=123
+c=5.6189
+print('b id',b)
+print('b is %6d'%b)
+print('c is %6f'%c)
+print('c is %2f'%c)
+q=5.69845793259951236547897896325874155555
+print('q is %f' %q)
+print('q is %20f' %q)
+------------------------------------------------------------------------------
+25.
+#print with sep and end
+print('hello','world' ,sep='@')
+print('hello','world' ,sep='@',end='\n')
+print('Anuska Palit','LPU','Student','Age 17','Cute', sep='*  *',end='||')
+------------------------------------------------------------------------------
+26.
+a=eval(input("enter a number")
+print(float(a))
+print(hex(a))
+------------------------------------------------------------------------------
+27. #shell have few restrictions
+a=12
+b=12
+print(id(a),id(b))
+2419402408528 2419402408528
+print(a is b)
+True
+c=56
+d=78
+print(c is d)
+False
+print(c is not d)
+True
+#float does'nt fllow the rule
+f1=1.23
+f2=1.23
+print(f1 is f2)
+False
+------------------------------------------------------------------------------
+28.#control statements
+a=eval(input("enter the value of a:\n"))
+if a>0:
+    print("entering if")
+    print("positive")
+    print("existing if")
+print("outside if")
+------------------------------------------------------------------------------
+29.
+#wap input a no. and if no. is multiple of 3 then print a message no. is a lucky no.
+a=eval(input("enter the value of a:\n"))
+b=a%3
+if b==0:
+    print("{} Lucky number".format(a))
+else:
+    print("not a lucky number")
+print("Thank you")
+------------------------------------------------------------------------------
+30.
+#wap to check weather a number is even or odd
+a=eval(input("enter the value of a:\n"))
+if a%2==0:
+    print("{} even number".format(a))
+else:
+    print("%d odd number"%a)
+------------------------------------------------------------------------------
+31.
+#wap to find greater that two no.s
+a=eval(input("enter the value of a:\n"))
+b=eval(input("enter the value of b:\n"))
+if(a>b):
+    print(a,"is greater than ",b)
+else:
+    print(b,"is greater than ",a)
+------------------------------------------------------------------------------
+30.
+#wap to take radius .if radius is less than equal to pi.then calculate are of circle otherwise calculate parmeter
+r=eval(input("enter the value of radius:\n"))
+if r<0:
+    print("invalid radius")
+else:
+ if r<=5:
+    ar=3.14*r*r
+    print("Area is :",ar)
+ else:
+    p=2*r*3.14
+    print("Parameter is:",p)
+------------------------------------------------------------------------------
+31.
+#inpuT a char and check wether its vowel
+p=input("Enter the character \n")
+if (p=='a'or 'o' or 'u' or'i' or 'e'):
+    print(p,"is a vowel")
+  
+else:
+    print(p,"is not a vowel")
+------------------------------------------------------------------------------
+32.
+#wap to take character and check its case
+
+p=input("Enter the character \n")
+if p>='a' and p<='z':
+    print("its a lower case letter ")
+if p>='A' and p<='Z':
+    print("its a upper case letter ")
+else:
+    print("invalid ")
+------------------------------------------------------------------------------
+33.
+#wap to input a no. and check positive negative or zero
+p=eval(input("Enter the number \n"))
+if p>0:
+    print("Its positive")
+elif p<0:
+        print("its negative")
+else:
+    print("its zero")
+------------------------------------------------------------------------------
+34.
+#wap to accept pecentage from user and display the grade accordingly:
+p=eval(input("enter the percentage:\n"))
+if(p>90)
+
+    print("GRADE A")
+elif(p>80) and (p<=90):
+    print("GRADE B")
+elif(p>=60)and(p<=80):
+    print("GRADE C")
+else:
+    print("GRADE D")
+------------------------------------------------------------------------------
+35.
+#wap to check whether the last digit us divisible by 3 or not
+n=eval(input("enter the number:\n"))
+a=n%10
+if (a==0):
+     print("Non-Divisible by 3")
+elif (a%3==0):
+    print("Divisible by 3")
+else:
+     print("Non-Divisible by 3")
+------------------------------------------------------------------------------
+36.
+#wap to calculate the cost price and display the road tax
+c=eval(input("enter the cost price:\n"))
+if(c>100000):
+    tax=c*0.15
+    print("road tax is",tax)
+elif(c>5000) and (c<=100000):
+    tax=c*0.10
+    print("road tax is",tax)
+else:
+    tax=c*0.05
+    print("road tax is",tax)
+------------------------------------------------------------------------------
+37.
+#wap to print days according to numbers
+c=eval(input("enter the day:\n"))
+if(c==1):
+    print("Sunday")
+elif(c==2):
+    print("Monday")
+elif(c==3):
+    print("Trusday")
+elif(c==4):
+    print("Wednesday")
+elif(c==5):
+    print("Thursday")
+elif(c==6):
+    print("Friday")
+elif(c==7):
+    print("Satday")
+else:
+    print("invalid")
+------------------------------------------------------------------------------
+38.
+#wap to take 3 inputs abd find out the largest
+a=eval(input("enter the 1st number \n"))
+b=eval(input("enter the 2nd number \n"))
+c=eval(input("enter the 3rd number \n"))
+if(a>b) and (a>c):
+       print("A is largest")
+elif (b>a) and (b>c):
+    print("B is largest")
+elif(c>a) and (c>b):
+    print("C is largest")
+else:
+    print("no.s are equal")
+------------------------------------------------------------------------------
+39.
+
+#wap to decide the bonus
+s=eval(input("enter the salary amount\n"))
+y=eval(input("enter the years of experience \n"))
+if(y>10):
+    b=s*0.10
+elif (y>=6) and (y<=10):
+    b=s*0.08
+else:
+    b=s*0.05
+print("The bonus amount is :",round(b,2) )
+------------------------------------------------------------------------------
+40.
+
+#wap to calculate the net amt by using marked price and discount
+m=eval(input("enter the marked price\n"))
+if(m>10000):
+    dis=m*0.20
+elif (m>7000) and (m<=10000):
+    dis=m*0.15
+else:
+    dis=m*0.1
+print("the net amount is:", m-dis)
+----------------------------------------------------------------------------
+41.
+#wap to loops
+#while loops
+x= 1
+while x<=10:
+       print("Anuska")
+       print(x)
+       x+=1
+       
+print("ended")
+------------------------------------------------------------------------------
+42.#wap to take a number and print the table of that no.
+a=eval(input("enter a number \n"))
+b=1
+while b<=10:
+       print("{}*{}={}".format(a,b,a*b))
+       b+=1
+print("its ended")
+------------------------------------------------------------------------------
+43.
+#wap to print the no. from 1 to n which are multiple of 3 or/and 5
+a=eval(input("enter a number \n"))
+n=1
+while n<=a:
+       if(n%3==0) and (n%5==0): #or can be used as well
+              print(n)
+       n+=1
+print("this is it)
+------------------------------------------------------------------------------
+44.
+#wap  factorial of a number
+a=eval(input("enter a number \n"))
+x=1
+f=1
+while x<=a:     | a!=0:
+       f=f*x    |f=f*a
+       x+=1     |a=a-1
+print("factorial is:",f)
+------------------------------------------------------------------------------
+45.#inpuT a char and check wether its vowel
+p=input("Enter the character \n")
+if (p=='a'or 'o' or 'u' or'i' or 'e'):
+    print(p,"is a vowel")
+  
+else:
+    print(p,"is not a vowel")
+------------------------------------------------------------------------------
+46.
+#wap to take character and check its case
+
+p=input("Enter the character \n")
+if p>='a' and p<='z':
+    print("its a lower case letter ")
+if p>='A' and p<='Z':
+    print("its a upper case letter ")
+else:
+    print("invalid ")
+------------------------------------------------------------------------------
+47.
+#wap to input a no. and check positive negative or zero
+p=eval(input("Enter the number \n"))
+if p>0:
+    print("Its positive")
+elif p<0:
+        print("its negative")
+else:
+    print("its zero")
+------------------------------------------------------------------------------
+48.
+for var in range(start,end+1,shift):
+to print 1 to 10 using for loop
+for x in range(1,11):
+    print(x)
+------------------------------------------------------------------------------
+49.
+for x in range(11):
+    print(x)
+for x in range(1,21,2):
+    print(x)
+for x in 'WELCOME TO PYTHON':
+    print(x)
+list1=[1,'hello',2,'its',4,5,'Anuska']
+for x in list1:
+    print(x)
+------------------------------------------------------------------------------
+50. 
+#wap to enter a string and count the number of vowel using for loop
+a=input("enter a string:\n")
+n=0
+for x in a:
+    if (x=='a') or (x=='u') or (x=='o') or (x=='i') or (x=='e'):
+        n=n+1
+print(n)
+
+#wap to count multiple of 3 and 5 in range for 1 to 50
+c=0
+for x in range(1,51):
+    if(x%3==0) and (x%5==0):
+        c=c+1
+print(c)
+------------------------------------------------------------------------------
+51.
+
+#wap  factorial of a number
+a=eval(input("enter a number \n"))
+x=1
+f=1
+while x<=a:
+       f=f*x
+       x+=1
+print("factorial is:",f)
+#wap to print reverse of a no.
+n=eval(input("enter a number:\n"))
+rev=0
+while(n!=0):
+    a=n%10
+    rev=rev*10+a
+    n=n//10
+print(rev)
+------------------------------------------------------------------------------
+52.
+
+#wap calculate palindrome of a no.
+n=eval(input("enter a number:\n"))
+c=n
+rev=0
+while(n!=0):
+    a=n%10
+    rev=rev*10+a
+    n=n//10
+if(rev==c):
+        print("palindrome")
+else:
+        print("not a palindrome")
+------------------------------------------------------------------------------
+53.
+# to check armstrong no.
+n=eval(input("number: \n"))
+sum=0
+a=n
+while(n!=0):
+    rem=n%10
+    sum=sum+(rem**3)
+    n=n//10
+if(sum==a):
+    print("armstrong")
+else:
+    print("not")
+------------------------------------------------------------------------------
+54.
+#wap to count of vowel using for loop . if no is even then print true else false, if no vowel the print a msg string doesnot have vowel
+
+a=input("enter the string: \n")
+count=0
+for x in a:
+    if x in ['a','e','i','o','u']:
+        count=count+1
+if(count==0):
+    print("not having a vowel")
+elif(count%2==0):
+     print("TRue")
+    
+else:
+   print("FALSE")
+------------------------------------------------------------------------------
+55.
+#nested loop 5-6 pattern
+for i in range(1,10):
+    for j in range(1,i+1):
+        print("#",end=' ')
+    print()
+
+    
+for i in range(1,20):
+    for j in range(1,i+1):
+        print("#",end=' ')
+    print()
+for i in range(20,0,-1):
+    for j in range(i,0,-1):
+        print("#",end=' ')
+    print()
+------------------------------------------------------------------------------
+56.
+#wap to create fun() to return largest of three no.s
+def greatest(a,b,c):
+    if(a>b) and (a>c):
+        return a
+    elif (b>c):
+        return b
+    else:
+        return c
+
+a1,b1,c1=eval(input("enter the numbers: \n"))    
+print("the greatest is", greatest(a1,b1,c1))
+------------------------------------------------------------------------------
+57.
+#wap to create fun() to return no. of vowel
+
+def vowel(st):
+    c=0
+    for x in st:
+        
+        if(x=='a')or(x=='u')or(x=='o')or(x=='i')or(x=='e'):
+            c=c+1
+    return c
+print("No of vowels are",vowel("anuska"))
+------------------------------------------------------------------------------
+58.
+#default values to parameters or default parameters
+def simp(p,t,r=5):#right side to left
+    return(p*r*t)/100
+print("SI is:", simp(12000,7))
+print("SI is:", simp(12000,7,8))
+
+def add(a=1,b=2,c=3):
+    return(a+b+c)
+print("Sum is",add())
+print("Sum is",add(12))
+print("Sum is",add(12,34))
+print("Sum is",add(12,34,56))
+------------------------------------------------------------------------------
+def employee(id,name,dep='CSE'):
+             print(id,name,dep)
+employee(101,'poltu')
+employee(102,'polly','ECE')
+.........................................................
+
+def salaryI(id,name,salary,inc=5):
+    print(id,name,salary,(salary+salary*inc/100))
+salaryI(22,"anuska",15000000)
+.......................................................
+concept of keyword or positional paramters
+def enpt(*,i,name):
+    print("ID and Name is {} & {}".format(i,name))
+enpt(name='anuskaP',i=2)
+------------------------------------------------------------------------------
+59.
+
+#functions of two numbers
+
+def add():
+    a,b=eval(input("enter the numbers: \n")) #15,15
+    c=a+b
+    print("Sum is {}".format(c))
+def sub():
+      a,b=eval(input("enter the numbers: \n")) #15,15
+      c=a-b
+      print("Sum is {}".format(c))  
+add()
+sub()
+------------------------------------------------------------------------------
+60.
+#parameterized functions of two numbers
+
+def add(a,b):
+    c=a+b
+    print("Sum is {}".format(c))
+    
+
+add(10,20)
+a1,b1=eval(input("enter the numbers: \n"))
+add(a1,b1)
+#calculate SI using functin
+def simple(p,r,t):
+    si=(p*r*t)/100
+    print("SI is ",si)
+simple(500,7,5)
+------------------------------------------------------------------------------
+61.
+ #wap two fun() to calculate area and parameter
+def area(r):
+    ar=3.14*r*r
+    print("area is",ar)
+def para(r):
+    pa=3.14*r*2
+    print("paramter is ",pa)
+r1=eval(input("enter radius \n"))
+area(r1)
+para(r1)
+------------------------------------------------------------------------------
+62.
+#function using return
+def add(a,b):
+    c=a+b
+    return(c)
+print("sum is",add(15,65))
+def simp(p,r,t):
+    return (p*r*t)/100
+print("si is:", simp(500,5,4))
+------------------------------------------------------------------------------
+63.
+#anonymous functions
+#lambda expression
+#syntax lambda arguments : expression
+#area of circle using lambda
+
+area=lambda r: 3.14*r*r
+print("area is :",area(23))
+vol= lambda r,h:3.14*r*h
+print("volume of circle :",vol(12,23))
+------------------------------------------------------------------------------
+64.
+#create a mini calculator using lambda()
+add= lambda a,b: a+b
+sub= lambda a,b: a-b
+mul= lambda a,b: a*b
+div= lambda a,b: a//b
+a,b=eval(input("Enter the value of a and b: \n"))
+ch=input("Enter + for add, - for sub,* for mul and // for div: \n")
+if(ch=='+'):
+    print("the sum is:", add(a,b))
+elif(ch=='-'):
+    print("the sub is:", sub(a,b))
+elif(ch=='*'):
+    print("the product is:", mul(a,b))
+elif(ch=='//'):
+    print("the division is:", div(a,b))
+else:
+    print("invalid input")
+------------------------------------------------------------------------------
+65.
+#map function
+#map function is used to map a sequence of object to a specific functions()
+#map (function,sequence)
+#map(kya karna hai,kiske sath karna hai)
+
+l=[1,2,3,4,5,6]
+def update(n):
+    return n*2
+result=map(update,l)
+print(list(result))
+salary=[50000,70000,56000,64000]
+
+def upadte_s(n):
+    x=n+n*0.10
+    return x
+result= map(upadte_s,salary)
+print(list(result))
+------------------------------------------------------------------------------
+66.
+#wap to create two list create a mapping to calculate this list
+l1=[1,2,3,4]
+l2=[5,6,7,8]
+def update(n,n2):
+     x=n+n2
+     return x
+r=map(update,l1,l2)
+print(list(r))
+l1=[2,5,6,7,8]
+def update(n):
+    ar=3.14*n*n
+    return ar
+r=map(update,l1)
+print(list(r))
+l1=[1,2,3,4,5]
+area=lambda r:3.14*r*r
+r=map(area,l1)
+print(list(r))
+------------------------------------------------------------------------------
+67.
+#wap to crate two list with 5 radius and 5height create a map fun() using lambda to print 5 volumes
+r=[1,2,3,4,5]
+h=[5,6,7,8,9]
+v=lambda r,h: 3.14*r*r*h
+vol=map(v,r,h)
+print(list(vol))
+------------------------------------------------------------------------------
+68.
+#Recursion (calling a funtion itself)
+#factorial
+def factorial(n):
+    if n<0:
+        return 'factorial of nagetive number is not possible'
+    elif n==0 or n==1:
+        return 1
+    else:
+        return n*factorial(n-1)
+n=eval(input("enter the number :\n"))
+print("factorial is:", factorial(n))
+------------------------------------------------------------------------------
+69.
+#fibonacci series upto n terms(0 1 1 2 3 5 8 13 21 34.....)
+
+def fibo(n):
+    if n==0:
+        return 0
+    if n<=1:
+        return 1
+    else:
+        return (fibo(n-1)+fibo(n-2))
+n=eval(input("enter the number of terms: \n"))
+for i in range(n):
+       print(fibo(i),end=' ')
+------------------------------------------------------------------------------
+70.
+#break statements
+i=1
+while i<=10:
+    if(i%5==0):
+        break
+    print(i)
+    i=i+1
+------------------------------------------------------------------------------    
+71.
+for i in "python":
+    if i in ['a','e','i','o','u']:
+        break
+    else:
+        print(i)
+------------------------------------------------------------------------------
+72.
+#continue statements
+i=0
+while i<=10:
+    i=i+1
+    if(i%5==0):
+        continue
+    print("anuska is",end=' ')
+    print(i)
+------------------------------------------------------------------------------
+73.
+for i in "anuska":
+    if i in ['a','e','i','o','u']:
+        continue
+    else:
+        print(i)
+------------------------------------------------------------------------------
+74.
+#wap to print even using continue
+for i in range(1,21):
+    if(i%2!=0):
+        continue
+    else:
+        print(i)
+------------------------------------------------------------------------------
+75.
+#using pass
+for i in range(1,21):
+   if(i%2!=0):
+        pass
+    else:
+        print(i)
+------------------------------------------------------------------------------
+76.
+#sum of two number using recursion
+def add(a,b):
+    if a==0:
+        return b
+    elif b==0:
+        return a
+    else:
+        return add(a+1,b-1)
+print("sum is:",add(3,4))
+
+#check a palindrome string using recursion
+def palin(s):
+    if len(s)<1:
+        return True
+    else:
+        if(s[0]==s[-1]):
+           return palin(s[1:-1]) #substring
+        else:
+            return False
+a=input("Enter the string \n")
+b=palin(a)
+if b==True:
+    print("Palindrome")
+else:
+    print("Not")
+------------------------------------------------------------------------------
+77.
+enter a string in def and return true if number of vowel is even
+
+def palin(s): check this one
+
+    c=0
+    for i in s:
+      if i in ['a','e','i','o','u']==True:
+          return 1
+      else:
+            return 0
+s=input("Enter a string \n")
+c=c+palin(s)
+if(c%2==0):
+    print("number of vowel is even")
+else:
+    print("number of vowel is odd")
+    #sir's logic
+def pal(s):
+    c=0
+    for i in s:
+      if i in ['a','e','i','o','u']==True:
+          c=c+1
+          if c%2==0:
+              return True
+      else:
+            return False
+s=input("Enter a string \n")
+print(pal(s))
+------------------------------------------------------------------------------
+78.
+#pattern(my way)
+def pattern(s):
+    l=len(s)
+    for i in range(0,l+1):
+        for j in range (0,i):
+            print(s[j],end='')
+        print()
+s=input("Enter a string \n")
+pattern(s)
+
+#pattern (sir's way) 
+def pattern(s):
+    x=0
+    l=len(s)
+    for i in range(0,l+1):
+        print(s[0:x],end='')
+        print()
+        x=x+1
+s=input("Enter a string \n")
+pattern(s)
+------------------------------------------------------------------------------
+79.
+#menu drive mini calculate progrom
+add=lambda a,b:a+b
+sub=lambda a,b:a-b
+mul=lambda a,b:1*b
+div=lambda a,b:a//b
+
+while True:
+    ch=input("enter + for add - for sub, for mul,// for div and . for exit \n")
+    if ch=='+':
+        a,b=eval(input("enter the values \n"))
+        print("sum is",add(a,b))
+    elif ch=='-':
+        a,b=eval(input("enter the values"))
+        print("sub is",sub(a,b))
+    elif ch=='*':
+        a,b=eval(input("enter the values"))
+        print("multiple is",mul(a,b))
+    elif (ch=='//'):
+        a,b=eval(input("enter the values"))
+        print("divide is",div(a,b))
+    elif ch=='.':
+        break
+    else:
+        print("invalid input")
+------------------------------------------------------------------------------
+80.
+#create a fun() that will take a number and return true if number is palindrome else false
+
+def numapalin(n):
+    a=n
+    rev=0
+    while(n!=0):
+        rem=n%10
+        rev=rev*10+rem
+        n=n//10
+    if(rev==a):
+        return True
+    else:
+        return False
+print(numapalin(222))
+print(numapalin(10))
+print(numapalin(216))
+print(numapalin(212))
+------------------------------------------------------------------------------
+81.
+#create a fun() to take radius of circle and print the area & paramter if user is not providing the radius then by default value is 5
+def area(r=5): #####check
+    ar=3.14*r*r
+    peri=2*3.14*r
+    print("area is:",ar)
+    print("perimeter is: ",peri)
+r=eval(input("enter the radius"))
+if(r==0):
+    area()
+else:
+    area(r)
+def table(n=10):
+    for i in range(1,11):
+        print(n,'*',i,'=',n*i)
+
+r=eval(input("enter the number"))
+if(r==None):
+    table()
+else:
+    table(r)
+------------------------------------------------------------------------------
+82.
+def series(n):
+    for i in range(1,n+1):
+        print(i*i,end=',')
+n=eval(input("Enter the number: \n"))
+series(n)
+
+#wap to print the vowel from string
+def vowel(s):
+    for i in s:
+        if i in ['a','e','i','o','u']:
+            print(i)
+c=input("Enter the string: \n")
+vowel(c)
+------------------------------------------------------------------------------
+
+83.
+#working with docstring
+def add(a,b):
+    ''' welcome to my code
+this fun() will add two number'''
+    print("Sum is ",a+b)
+add(4,5)
+print(add.__doc__)
+------------------------------------------------------------------------------
+84.
+#return multiple values using single return statement
+def cal(n):
+    return n**2,n**3
+print("the square and cube:", cal(5)) #in form of tuple
+
+def cala(r):
+    return 3.14*r*r,2*3.14*r
+a,p=cala(5)
+print("area is {} and perimeter is {} ".format( a,p))
+
+def details():
+    return "polly","anuska palit","com.sc"
+n,na,dept=details()
+print("The nickname {} , name {} and deparment is {}".format(n,na,dept))
+------------------------------------------------------------------------------
+85.
+#wap to return factorial,squareroot of a num:
+import math
+def calulate(n):
+    f=1
+    s=math.sqrt(n)
+    while n!=0:     
+         f=f*n
+         n=n-1
+    return f,s
+n=eval(input("enter the number: \n"))
+print("the factorial and square root is: ",calulate(n))
+------------------------------------------------------------------------------
+86.
+def cal(n):
+    c=0
+    while(n!=0):
+        rem=n%10
+        c=c+1
+        n=n//10
+    return c
+n=eval(input("enter the number: \n"))
+print("no. of digits:", cal(n))
+------------------------------------------------------------------------------
+87.
+def armstrong(n):
+    s=0
+    c=0
+    x,y=n,n
+    while x!=0:
+        c=c+1
+        x=x//10
+    while n!=0:
+        rem=n%10
+        s=s+rem**c
+        n=n//10
+    if(s==x):
+        print("True")
+    else:
+        print("False")
+n=eval(input("enter the number: \n"))
+armstrong(n)
+------------------------------------------------------------------------------
+
+88.
+#function with variable arguments
+#will used when we ar not sure about the number of arguments
+
+#with a non keyword
+def print_d(*var):
+    for x in var:
+        print(x)
+print_d(1,2,3,4,5)
+print_d("anuska","polly","annu")
+------------------------------------------------------------------------------
+89.
+#with keyword arguments
+def print_d(**var):
+    for x,y in var.items():
+        print(x,'=',y)
+print_d(a=1,b=2,c=3)
+print_d(name="anuska",section="k22pk",subject="python")
+print_d(name="polly",type="midterms",marks=[100,99,98])
+------------------------------------------------------------------------------
+def details(name,roll,subjects):
+    return name,roll,subjects
+a,b,c=details("anuska",15,"python")
+print(a,b,c)
+------------------------------------------------------------------------------
+def details(name,roll,m):
+    s,n=0,len(m)
+    for m1 in m:
+        s=s+m1
+    return name,roll,s/n
+a,b,c=details("anuska",15,[5,5,5,65])
+print(a,b,c)
+
+------------------------------------------------------------------------------
+90.
+#Strings 0 to len()-1 and -1 to len()
+str1="This is my first String"
+print(str1)
+print(str1[11])
+print(str1[-6])
+------------------------------------------------------------------------------
+91.
+#Slicing [staring:ending:step] 
+str1='python'
+print(str1[0:4])
+
+print(str1[::1])
+print(str1[::2])
+print(str1[::-1])
+print(str1[::-2])
+print(str1[-1:-4:-1])
+print(str1[-1:-3:-1])
+
+print(str1[4:1:-1])
+#output::
+pyth
+python
+pto
+nohtyp
+nhy
+nohk
+
+no
+------------------------------------------------------------------------------
+s="How are you?"
+print("String is",s)
+print(s[4:7])
+print(s[2:5])
+print(s[8:11]) [-4:-1]
+print(s[-2:-5:-1])
+print(s[8:12]) [-4:]
+------------------------------------------------------------------------------
+92.
+ #wap to take input and a character and count the number of count of that character in that string
+s=input("enter the string: \n")
+ch=input("enter the charcter \n")
+c=0
+for i in s:
+    if(i==ch):
+        c=c+1
+print("the count is:" ,c)
+    
+s=input("enter the string: \n")
+if(len(s)<3):
+    print(s)
+else:
+    n=len(s)
+    print((s[0:2])+(s[-2::]))
+    print(s[1:len(s)-1]) #or just [1:-1]
+    
+    print((s[-1])+(s[1:len(s)-1])+(s[0:1]))
+remove a character from string
+s=input("enter the string: \n")
+p=eval(input("enter the number: \n"))
+if(len(s)<p):
+    print("num should be less than the length of string")
+else:
+    print((s[0:p])+(s[p+1::]))
+------------------------------------------------------------------------------
+93.
+#concatenation (using +)
+s=""
+a=input("enter the string \n") #check
+b=input("enter the string \n")
+s=s+a[1:]+" "+b[1:]
+if (len(s)==0):
+    print("null")
+else:
+    print(s)
+s=input("enter string \n")
+print(s*4)
+print(s[::-1]*3)
+------------------------------------------------------------------------------
+s=input("enter string \n")
+if(len(s)>=3):
+    print(s[0:3:1]*3)
+else:
+    print(s)
+------------------------------------------------------------------------------
+s=input("enter string \n")
+n=eval(input("enter a num \n"))
+if(n>0)and(n<len(s)):
+    print(s[0:n]*n)
+else:
+    print("error")
+------------------------------------------------------------------------------
+94.a="my name is anuska palit"
+print(a.capitalize())
+print(a.lower())
+print(a.upper())
+print(a.title())
+print(a.swapcase())
+
+str="anuska palit isa computer science student"
+print(str.split())
+a="polly,anuska,anu,bubbles"
+print(a.split(","))
+print(len(a.split(",")))
+b="anuska"
+print(b.center(10,"="))
+print(b.count('a'))
+print(b.replace('a','g'))
+print(b.join('PALIT'))
+
+##My name is anuska palit
+##my name is anuska palit
+##MY NAME IS ANUSKA PALIT
+##My Name Is Anuska Palit
+##MY NAME IS ANUSKA PALIT
+##['anuska', 'palit', 'isa', 'computer', 'science', 'student']
+##['polly', 'anuska', 'anu', 'bubbles']
+##4
+##==anuska==
+##2
+##gnuskg
+##PanuskaAanuskaLanuskaIanuskaT
+------------------------------------------------------------------------------
+95.
+#list is mutable and iterable []
+
+list1=list([1,2,3])
+print(list1)
+list2=[2004,11,5,"polly"]
+print(list2)[
+print(type(list2))
+------------------------------------------------------------------------------
+
+s=input("data: \n")
+print(type(s))
+l=s.split()
+print(l)
+print(type(l))
+
+a =input("enter the string \n")
+print(a)
+l=a.split(',')
+print(l)
+------------------------------------------------------------------------------
+96.
+#nested list
+#indexing of lsit is similar to strings
+a=[[1,2,3,],["python","maths","hindi"],["polly","anuska","anu"]]
+print(a)
+print(a[0])
+print(a[0][2])
+print(a[2][0],"likes",a[1][0])
+print(a[-1])
+print(a[-1][-2])
+print(a[0][1:2])
+output::
+[[1, 2, 3], ['python', 'maths', 'hindi'], ['polly', 'anuska', 'anu']]
+[1, 2, 3]
+3
+polly likes python
+['polly', 'anuska', 'anu']
+anuska
+[2]
+
+s=input("data: \n")
+n=eval(input("enter a no."))
+print(type(s))
+l=s.split()
+if(n>len(l)) and (n>-len(l)):
+   print("out of index")
+else:
+    print(l[n])
+------------------------------------------------------------------------------
+97.
+# append() and extend()
+a=[1,2,3]
+print(a)
+b=input("enter elements \n")
+a.append(b)
+print(a)
+a.extend([55,66,99])
+print(a)
+a.extend(b)
+print(a)
+l=["hi","hello","lists"]
+print(l)
+l[2]="python"
+print(l)
+l.append("code is  life")
+print(l)
+l.extend([45,65,75])
+print(l)
+------------------------------------------------------------------------------
+
+s=input("enter: \n")
+l=s.split()
+n=input("enter word: \n")
+print(n in l)
+------------------------------------------------------------------------------
+98.
+a=input("enter44,55,66,77 the elements \n")
+l=a.split(",")
+print(l[0],l[-1])
+print(l[1:4:])
+print(l[-1:-4:-1])
+print(l[::-1])
+print(l[::-2])
+------------------------------------------------------------------------------
+99.
+a=input("enter the elements \n")
+l=a.split(",")
+for i in range(0,len(l)):
+    l[i]=int(l[i])
+if((l[0]==3) and (l[-1])==3):
+    print("true")
+else:
+    print("false")
+------------------------------------------------------------------------------
+100.
+# multiple and join::
+a=input("enter the elements \n")
+l=a.split(",")
+print(l*2)#multiple
+print(l+l)#concatinate
+------------------------------------------------------------------------------
+101.
+a=input("enter the elements \n")
+l1=a.split(",")
+b=input("enter the elements \n")
+l2=b.split(",")
+n=eval(input("enter the number \n"))
+print(l1*n)
+print(l2*n)
+l1.extend(l2)
+print(l1)
+------------------------------------------------------------------------------
+102.
+#finding whether first and last is equal
+a=input("enter the elements \n")
+l1=a.split(",")
+if(l1[0]==l1[-1]):
+     print("equal")
+else:
+    print("unequal")
+------------------------------------------------------------------------------
+103.
+#change the index element by user given input
+a=input("enter the elements \n")
+l1=a.split(",")
+n=eval(input("enter the index \n"))
+s=input("enter the number \n")
+if(len(l1)<n)and (-len(l1)>n) :
+    print("index bound")
+else:
+    l1[n]=s
+    print(l1)
+------------------------------------------------------------------------------
+104.
+#finding the max of first and last elements
+a=input("enter the elements \n")
+l=a.split(",")
+for i in range(0,len(l)):
+    l[i]=int(l[i])
+if(l[0]>l[-1]):
+    print(l[0])
+else:
+    print(l[-1])
+------------------------------------------------------------------------------
+105.
+#copying two list
+a=input("enter the elements \n")
+l1=a.split(",")
+l2=l1
+print(l1 is l2)
+n=eval(input("enter the index \n"))
+s=input("enter the number \n")
+if(len(l1)<n)and (-len(l1)>n) :
+    print("index bound")
+else:
+    l1[n]=s
+    print(l1)
+    print(l2)
+------------------------------------------------------------------------------
+106.
+#cloning
+a=[10,20,30,40,50]
+b=list(a)
+print(a)
+print(b)
+print(a is b)#different locations thus show false
+c=a.copy()
+d=a[:]
+a[1]=6
+print(a)
+print(a is c)
+print(a is d)
+------------------------------------------------------------------------------
+107.
+#deleting
+a=[10,20,30,40,50]
+del a[2]
+print(a)
+a.remove(10)
+print(a)
+print(a.pop())
+print(a.pop())
+print(a.pop())
+check youuu
+a=input("enter the elements \n")
+l1=a.split(",")
+l2=[]
+for i in range(len(l1)):
+    if l1[i] not in l2[i]:
+       l2.append(l1)
+print(l1)
+print("after removing duplicate:",l2)
+------------------------------------------------------------------------------
+108.
+a=['green','yellow','blue','pink','red']
+print(all(a))
+print(list(enumerate(a)))
+print(len(a))
+b=[10,20,30,40,50]
+print(max(b),min(b))
+print(sum(b))
+------------------------------------------------------------------------------
+109.
+b=input("enter the elements \n")
+b=b.split(",")
+print(all(b))
+print(list(enumerate(b)))
+print(len(b))
+print(max(b),min(b))
+print(sorted(b))
+print(sum(b))
+------------------------------------------------------------------------------
+110.
+b=input("enter the elements \n")
+b=b.split(",")
+s=len(b)
+for i in range(0,s):
+    b[i]=int(b[i])
+sum1=0
+a=sum(b)
+print("sum of original list: ",a)
+for i in range(s):
+    b[i]=b[i]**2
+    sum1=sum1+b[i]
+print("new list:",b)
+print("new sum: ",sum1)
+------------------------------------------------------------------------------
+111.
+a=input("enter the elements \n")
+a=a.split(",")
+s=len(a)
+b=input("enter the elements \n")
+b=b.split(",")
+s1=len(b)
+if(s!=s1):
+    print("list are different lengths")
+else:
+    for i in range(0,s):
+        a[i]=abs(int(a[i])-int(b[i]))
+    print("new list is: ",a)
+------------------------------------------------------------------------------
+112.
+a=input("enter the elements \n")
+a=a.split(",")
+s=len(a)
+
+for i in range(0,s,2):
+    print(a[i])
+
+------------------------------------------------------------------------------
+#TUPLES:
+#tuple(),immutable,faster,can be used a write-protected data
+
+#convert list to tuple and vise versa:
+113.
+a=(1,2,4,"abc","anuska")
+print(a)
+print(type(a))
+print(list(a))
+print(type(list(a)))
+------------------------------------------------------------------------------
+114.
+b=(1,2,3,[5,6])
+b[3][0]='abc'
+print(b)
+c=[1,2,3,4]
+print(tuple(c))
+------------------------------------------------------------------------------
+#indexing slicing concatenation repetition membership(in, not in) same as list
+nested tuples
+single elements s=(1,) comma must be there in last
+
+115.
+l=[1,2,3]
+a,b,c=l
+print(a)
+print(b)
+print(c)
+------------------------------------------------------------------------------
+116.
+#take two list change to tuples and a number to multiple and concatenate tuples
+a=input("list: \n")
+b=eval(input("value: \n"))
+c=a.split(",")
+a1=input("list2: \n")
+c1=a1.split(",")
+print("tuple * ",b,":",tuple(c)*b)
+print("concatenation:",tuple(c)+tuple(c1))
+------------------------------------------------------------------------------
+#membership operators:
+a=(1,2,3,"anuska","polly",[55,11])
+print(1 in a)
+print([55,11] in a)
+print("polly" not in a)
+print("abc" in a)
+------------------------------------------------------------------------------
+#tuple indexing
+a=('a','b','c','d')
+print(a)
+b=('a','b','c','d',[1,2,3])
+print(b)
+b[4][1]=4
+print(b)
+------------------------------------------------------------------------------
+a=('a','b','c','d',[1,2,3])
+del a[4][2]
+print(a)
+del a[4]
+print(a) #error will show
+------------------------------------------------------------------------------
+#changing element from specific index
+a=input("list: \n")
+b=eval(input("index: \n"))
+d=a.split(",")
+if ((b>len(d)) or (b<(-len(d)))):
+   print("error! invalid index")
+else:
+    c=eval(input("value: \n"))
+    d[b]=c
+    print(tuple(d))
+------------------------------------------------------------------------------
+#removing element from specific place
+a=input("data: \n")
+b=eval(input("index: \n"))
+d=a.split(",")
+n=[]
+if ((b>len(d)) or (b<(-len(d)))):
+   print("error! invalid index")
+else:
+    n=d[0:b]+d[b+1::]
+    print("tuple:",tuple(d))
+    print("new tuple:",tuple(n))
+ 
+------------------------------------------------------------------------------
+#count number of occurance
+a=input("data: \n")
+b=a.split(",")
+c=input("elements: \n")
+d=0
+for i in range(0,len(b)):
+    if(b[i]==c):
+        d=d+1
+if(d==0):
+    print("enter valid input")
+else:
+    print(d)
+------------------------------------------------------------------------------
+
+a=input("data: \n")
+b=a.split(",")
+for i in range(0,len(b)):
+    b[i]=int(b[i])
+print(tuple(b))
+print("maximum is : ",max(b))
+print("minimum is : ",min(b))
+
+a=input("data: \n")
+b=a.split(",")
+d=input("element \n")
+for i in range(0,len(b)):
+    if(b[i]==d):
+        print("index is :", i)
+------------------------------------------------------------------------------
+##Dictionary (unordered colllection of key and value pairs:key=immutable)
+dict={key:value}
+a={1:"polly",2:"anuska",2:"palit",3:"anu",4:"its AP"} #last to print
+print(a)
+print(a[1])
+print(a.get(1))
+for x,y in a.items():
+    print(x,"=",y.upper())
+
+a={"name":"polly","subject":"CSE","city":"KOLKATA"}
+for x,y in a.items():
+    print(y.upper())
+------------------------------------------------------------------------------
+a=[1,2,3,4]
+b=["aaryan","anu","anuska","polly"]
+c=dict(zip(a,b))
+print(c)
+print(c.get(50)) None
+
+
+a=input("data: \n")
+b=input("data: \n")
+a1=a.split(",")
+b1=b.split(",")
+print(a1,"\n",b1)
+c=dict(zip(a1,b1))
+print(sorted(c.items()))
+------------------------------------------------------------------------------
+a=input("data: \n")
+b=input("data: \n")
+d=input("key: \n")
+a1=a.split(",")
+b1=b.split(",")
+c=dict(zip(a1,b1))
+if d in c:
+    print(c[d])
+else:
+    print(c.get(d))
+------------------------------------------------------------------------------
+a=input("data: \n")
+b=input("data: \n")
+a1=a.split(",")
+b1=b.split(",")
+c=dict(zip(a1,b1))
+for x,y in c.items():
+    print(x ,"-> ",y)
+
+------------------------------------------------------------------------------
+a=list(input("data1: \n").split(","))
+b=list(input("data2: \n").split(","))
+d=dict(zip(a,b))
+print(d)
+print(all(d))
+print(any(d))
+print(max(d))
+print(len(d))
+print(sorted(d))
+------------------------------------------------------------------------------
+a=list(input("key1: \n").split(","))
+b=list(input("value1: \n").split(","))
+d=dict(zip(a,b))
+print(d)
+a2=list(input("key2: \n").split(","))
+b2=list(input("value2: \n").split(","))
+d2=dict(zip(a2,b2))
+print(d2)
+d3=dict()
+for x,y in d.items():
+    for x1,y1 in d2.items():
+        if(x==x1):
+            d3[x]=int(y)+int(y1)
+print(d3)
+-----------------------------------------------------------------------------
+#wap to find the maximum and minimum
+
+a=list(input("key1: \n").split(","))
+b=list(input("value1: \n").split(","))
+d=dict(zip(a,b))
+print(d)
+l=[]
+for key in d:
+    l.append(d[key])
+l.sort()
+print(l[-1],l[0])
+print("max:",max(l))
+print("min:",min(l))
+-----------------------------------------------------------------------------
+#wap to change with a new element
+
+a=list(input("data1: \n").split(","))
+b=list(input("data2: \n").split(","))
+d=dict(zip(a,b))
+print(d)
+key=input("key: \n")
+if key in d:
+    val=input("new elements: \n")
+    d[key]=val
+    print(d)
+else:
+    print("key does not exsists")
+-----------------------------------------------------------------------------
+#list comprehension
+l1=[a for a in range(0,11)]
+print(l1)
+l2=[b for b in range(0,11) if(b%2==0)]
+print(l2)
+l3=[c for c in [len("jayesh"),len('polly')]]
+print(l3)
+l4=[d**2 for d in range(0,11)]
+print(l4)
+l5=[3.14*r*r for r in range(1,6)]
+print(l5)
+l6=[c for c in ["jayesh",'divyanshu']]
+print(l6)
+l7=[a+b for a in [1,2,3] for b in[1,2,3]]
+print(l7)
+l8=[a for a in[1,2,3,4] for b in[2,3,4,5] if a==b]
+print(l8)
+-----------------------------------------------------------------------------
+
+l=[a for a in range(0,50) if(a%2==0) and (a%3==0)]
+print(l)
+l1=[int(x) for x in input("data:\n").split(",")]
+print(l1)
+-----------------------------------------------------------------------------
+d={x:x**2 for x in range(0,11)}
+print(d)
+d={x:x**2 for x in range(0,11) if(x%2==0)}
+print(d)
+print(d.keys())
+l=[10,20,30,40]
+d1={k:v for k,v in enumerate(l)}
+print(d1)
+l=["polly","anu"]
+d={k:v for k,v in enumerate(l)}
+print(d)
+-----------------------------------------------------------------------------
+n=input("enter the string: \n")
+l={k.lower():k.upper() for k in n}
+print(l)
+-----------------------------------------------------------------------------
+n=input("enter the string: \n")
+l={ord(k):k.upper() for k in n}
+print(l)
+n=input("enter the string: \n")
+l=n.split(",")
+d={len(k):k for k in l}
+print(d)
+-----------------------------------------------------------------------------
+class Person:
+    def setName(self):
+        self.name=input("Name: ")
+    def getName(self):
+        return self.name
+p1=Person()
+p2=Person()
+p1.setName()
+p2.setName()
+print(p1.getName())
+print(p2.getName())
+-----------------------------------------------------------------------------
+
+class student():
+    regno=None
+    name=None
+s1=student()
+s1.regno="1233"
+s1.name="bhanvi"
+print(s1.regno,s1.name)
+-----------------------------------------------------------------------------
+class student2():
+    regno=None
+    name=None
+    def details(self):
+        name=input("Name:")
+        regno=input("regno: ")
+        return name + " "+regno
+s2=student2()
+print(s2.details())
+-----------------------------------------------------------------------------
+class student:
+    def getdet(self):
+        self.name=input("name:")
+        self.regno=input("regno: ")
+    def printdet(self):
+        return self.name+" "+self.regno
+s1=student()
+s1.getdet()
+print(s1.printdet())
+-----------------------------------------------------------------------------
+class student4:
+    def getdet(self,n,r):
+        self.name=n
+        self.regno=r
+    def printdet(self):
+        return self.name+" "+self.regno
+s3=student4()
+s3.getdet("bhanvi","1223")
+print(s3.printdet())
+-----------------------------------------------------------------------------
+class employ:
+    def getdet(self):
+        self.name=input("name: ")
+        self.empid=input("empid")
+        self.salary=input("salary")
+        
+    def printdet(self):
+        return self.name +self.empid +self.salary
+s1=employ()
+s1.getdet()
+print(s1.printdet())
+s2=employ()
+s2.getdet()
+print(s2.printdet())
+-----------------------------------------------------------------------------
+#init method1 
+class student():
+    def _init_(self,n,r):
+        self.name=n
+        self.regno=r
+    def printdet(self):
+        return self.name+self.regno
+s1=student("riya","123")
+print(s1.printdet())'''
+-----------------------------------------------------------------------------
+#initmethod 2
+class student():
+    def _init_(self):
+        self.name=input("name: ")
+        self.regno=input("regno: ")
+    def printdet(self):
+        return self.name+" "+self.regno
+s1=student()
+print(s1.printdet())
+-----------------------------------------------------------------------------
+class car:
+    def _init_(self):
+        self.model=input("Model: ")
+        self.color=input("colour:")
+    def printdet(self):
+        return self.model+" "+self.color
+s1=car()
+print(s1.printdet())
+s2=car()
+print(s2.printdet())
+-----------------------------------------------------------------------------
+class abc:
+    def add(self,a=0,b=0):
+        print(a+b)
+s=abc()
+s.add()
+
+
+class abc2:
+    def st(self ,a=None,b=None):
+        print(a,b)
+s1=abc2()
+s1.st()
+-----------------------------------------------------------------------------
+class employee:
+    def _init_(self):
+        name="abc"
+        print(name)
+class Account(employee):
+    def _init_(self):
+        super()._init_(self)
+        accno="123"
+        print(accno)
+s=Account()
+-----------------------------------------------------------------------------
+class student():
+    def _init_(self,n,a,e):
+        self.name=n
+        self.age=a
+        self.email=e
+    def stdetail(self):
+        print(self.name,self.age,self.email)
+
+n=input()
+a=input()
+e=input()
+s1=student(n,a,e)
+s1.stdetail()
+-----------------------------------------------------------------------------
+class employ():
+    def _init_(self,n,s):
+        self.name=n
+        self.salary=s
+    def getdet(self):
+        print("name:",self.name,"salary:",self.salary)
+n=input()
+s=input()
+s=employ(n,s)
+s.getdet()
+-----------------------------------------------------------------------------
+class student():
+    def getinfo(self):
+        r=int(input("Roll no: "))
+        n=input('Name: ')
+        print(r,n)
+class result(student):
+    def getmarks(self):
+        r1=eval(input())
+        r2=eval(input())
+        print(r1+r2)
+r=result()
+r.getinfo()
+r.getmarks()
+-----------------------------------------------------------------------------
+class student:
+    def __init__(self,name,age,email):
+        self.name=name
+        self.age=age
+        self.email=email
+    def student_detail(self):
+        print(self.name,self.age,self.email)
+        
+n=input("name is : \n")
+a=input("age is : \n")
+e=input("email is : \n")
+sl=student(n,a,e)
+sl.student_detail()
+-----------------------------------------------------------------------------
+
+class employee:
+    def __init__(self,name,salary):
+        self.name=name
+        self.salary=salary
+    def details(self):
+        print("name:",self.name,", salary:",self.salary)
+n=input("name is: \n")
+s=input("salary is :\n")
+s1=employee(n,s)
+s1.details()
+-----------------------------------------------------------------------------
+class person:
+    def setName(self,name):
+        self.name=name
+    def getName(self):
+        return self.name
+p1=person()
+p2=person()
+
+p1.setName("anuska")
+p2.setName("jayesh")
+print(p1.getName())
+print(p2.getName())
+-----------------------------------------------------------------------------
+class student:
+    def getinfo(self):
+        r=int(input("enter roll_no. \n"))
+        n=input("enter name: \n")
+        print(n,r)
+class result(student):
+    def getmarks(self):
+        r1=eval(input("marks : \n"))
+        r2=eval(input("marks : \n"))
+        print("results: ",r1+r2)
+r=result()
+r.getinfo()
+r.getmarks()
+-----------------------------------------------------------------------------
+
+class student():
+    def info(self,r,n):
+        self.r=r
+        self.n=n
+    def printinfo(self):
+        print(self.r,self.n)
+class sports:
+    def getsport(self,interest):
+        self.interest=interest
+    def printsport(self):
+        print(self.interest)
+class result(student,sports):
+    def getresult(self,mark):
+        self.mark=mark
+    def printreslt(self):
+        print(self.mark)
+r=result()
+r.info(15,"anuska")
+r.getsport("cricket")
+r.getresult(100)
+r.printinfo()
+r.printsport()
+r.printreslt()
+
+-----------------------------------------------------------------------------
+class student():
+
+    __group='ECE'
+    __report="pass"
+    def __itin__(self,n,a):
+        self.name=n
+        self.age=a
+    def setdetails(self,g,r):
+        self.__group=g
+        self.__report=r
+    def getdetails(self):
+        print(self.name,self.age,self.__group,self.__report)
+s1=student()
+s1.setdetails("ecs","pass")
+s1.getdetails()
+-----------------------------------------------------------------------------
+class student:
+    __name='abc'
+    __age=24
+    __grp="cse"
+    __report='pass'
+    def _setdetails(self,__group,__report):
+        self.__group=__group
+        self.__report=__report
+    def setgroups(self,g,r):
+        self.__group=g
+        self.__report=r
+    def printdetails(self):
+        print(self.__name)
+-----------------------------------------------------------------------------
+#OPENING AND WRITING TO A FILE
+f=open('K22PK','w')
+f.write("welcome to file handling\n")
+f.write("my name is anuska")
+f.close()
+
+
+f=open('K22PK','r')
+content=f.read()
+print(content)
+
+f=open('K22PK','r')
+for content in f:
+    print(content,end='')
+-----------------------------------------------------------------------------
+#to count the number of spaces in the given file
+f=open('K22PK','r')
+c=s=char=0
+for x in f:
+    c=c+1
+    s=s+len(x.split())
+    char=char+len(x)
+print("the number of lines are :",c)
+print("the number of words are :",s)
+print("the number of character are :",char)
+-----------------------------------------------------------------------------
+
+#to count the number of spaces(my way)
+f=open('K22PK','r')
+c=0
+for x in f:
+    for i in x:
+        if (i==' '):
+            c=c+1
+print("the number of spaces are:",c)
+-----------------------------------------------------------------------------
+import pickle
+d1={1:'polly',2:'bhanvi',3:'annu',4:'anuska'}
+fw=open('pickle1','wb')
+pickle.dump(d1,fw)
+fw.close()
+
+fr=open('pickle1','rb')
+x=pickle.load(fr)
+try:
+    while True:
+        print(x)
+        x=pickle.load(fr)
+except:
+    print("all done")
+-----------------------------------------------------------------------------
+import pickle
+students=[[7,'Bhanvi Verma',99],[15,'Anuska Palit',9991],[70,'Annu Gill',100]]
+fst=open("studentdata","wb")
+for x in students:
+    pickle.dump(x,fst)
+fst.close()
+fst=open('studentdata','rb')
+y=pickle.load(fst)
+try:
+    while True:
+        print(y)
+        y=pickle.load(fst)
+except:
+    print("no data left")
+
+f=open("K22PK.txt",'r')
+s=f.read()
+print(s)
+s=f.read(6)
+print(s)
+print(f.read())
+f.seek(0)
+print(f.read())
+-----------------------------------------------------------------------------
+#wap to append the content of one in the end of other:
+f=open("myfile1.txt","a")
+f2=open("myfile2.txt","r")
+f.write(f2.read())
+f.close()
+f2.close()
+
+f=open("myfile1.txt",'r')
+print(f.read())
+-----------------------------------------------------------------------------
+l=[11,22,33,44,55]
+print("list is: \n",l)
+try:
+    print(l[0])
+    print(l[6])
+except:
+    print("error is handled")
+print("line after error")
+
+n=eval(input("enter the value: \n"))
+n1=eval(input("enter the value: \n"))
+print("going to divide")
+try:
+    print("division is:",n/n1)
+except:
+    print('division by zero error occurred')
+print("division done")
+
+-----------------------------------------------------------------------------
+d1={1:22,2:33,3:44,4:55}
+key=eval(input("enter the key: \n"))
+try:
+    print(d1[key])
+
+except:
+    print("wrong key entered")
+-----------------------------------------------------------------------------
+import pickle
+d1={1:'polly',2:'bhanvi',3:'annu',4:'anuska'}
+fw=open('pickle1','wb')
+pickle.dump(d1,fw)
+fw.close()
+
+fr=open('pickle1','rb')
+x=pickle.load(fr)
+try:
+    while True:
+        print(x)
+        x=pickle.load(fr)
+except:
+    print("all done")
+
+import pickle
+students=[[7,'Bhanvi Verma',99],[15,'Anuska Palit',9991],[70,'Annu Gill',100]]
+fst=open("studentdata","wb")
+for x in students:
+    pickle.dump(x,fst)
+fst.close()
+fst=open('studentdata','rb')
+y=pickle.load(fst)
+try:
+    while True:
+        print(y)
+        y=pickle.load(fst)
+except:
+    print("no data left")
+-----------------------------------------------------------------------------
+f=open("K22PK.txt",'r')
+s=f.read()
+print(s)
+s=f.read(6)
+print(s)
+print(f.read())
+f.seek(0)
+print(f.read())
+-----------------------------------------------------------------------------
+#wap to append the content of one in the end of other:
+f=open("myfile1.txt","a")
+f2=open("myfile2.txt","r")
+f.write(f2.read())
+f.close()
+f2.close()
+
+f=open("myfile1.txt",'r')
+print(f.read())
+
+l=[11,22,33,44,55]
+print("list is: \n",l)
+try:
+    print(l[0])
+    print(l[6])
+except:
+    print("error is handled")
+print("line after error")
+
+n=eval(input("enter the value: \n"))
+n1=eval(input("enter the value: \n"))
+print("going to divide")
+try:
+    print("division is:",n/n1)
+except:
+    print('division by zero error occurred')
+print("division done")
+
+-----------------------------------------------------------------------------
+d1={1:22,2:33,3:44,4:55}
+key=eval(input("enter the key: \n"))
+try:
+    print(d1[key])
+
+except:
+    print("wrong key entered")
+-----------------------------------------------------------------------------
+#REGULAR EXPRESSSION:
+import re
+txt="The rain in spain"
+x=re.findall('[a-c]',txt)
+print(x)
+
+t="my name is anuska palit 2004"
+x1=re.findall('[a-j]',t)
+print(x1)
+x2=re.findall('\d',t)
+print(x2)
+
+a="hello its hexxo polly"
+x3=re.findall('he..o',a)
+print(x3)
+
+b="hello its polly hello"
+x4=re.findall("$hello",b)
+print(x4)
+
+c="hello helllo helxo"
+x5=re.findall("he.{2}o",c)
+print(x5)
+-----------------------------------------------------------------------------
+import re
+s="hello good morning, welcom to python tutorial clsss 24."
+m=re.findall("[eo]+",s)
+for i in m:
+    print(i)
+a=input("enter the email: \n")
+b=re.findall("\S+@\S+",a)
+if b!=[]:
+    print("email address is :",b)
+else:
+    print("no found")
+-----------------------------------------------------------------------------
+import re
+s=input("Data: \n")
+m=re.search("(\w+),(\w+),(\w+),(\w+)",s)
+if m==None:
+    print("not entered characters")
+else:
+    print("full:", m.group(0))
+    print("group 1:", m.group(1))
+    print("group 2:", m.group(2))
+    print("group 3:", m.group(3))
+    print("group 4:", m.group(4))
+-----------------------------------------------------------------------------
