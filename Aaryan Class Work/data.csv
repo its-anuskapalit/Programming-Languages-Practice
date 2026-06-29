@@ -1,0 +1,817 @@
+,title,genre,duration,rating,year,director,major cast,2nd major cast,certification,gross,votes,link
+0,The Shawshank Redemption,Drama,142,9.3,1994,Frank Darabont,Tim Robbins,Morgan Freeman,A,$28.34M,"2,656,880",https://www.imdb.com/title/tt0111161/
+1,The Godfather,"Crime, Drama",175,9.2,1972,Francis Ford Coppola,Marlon Brando,Al Pacino,A,$134.97M,"1,841,447",https://www.imdb.com/title/tt0068646/
+3,The Dark Knight,"Action, Crime, Drama",152,9.0,2008,Christopher Nolan,Christian Bale,Heath Ledger,UA,$534.86M,"2,629,556",https://www.imdb.com/title/tt0468569/
+4,The Lord of the Rings: The Return of the King,"Action, Adventure, Drama",201,9.0,2003,Peter Jackson,Elijah Wood,Viggo Mortensen,U,$377.85M,"1,831,836",https://www.imdb.com/title/tt0167260/
+5,Schindler's List,"Biography, Drama, History",195,9.0,1993,Oskar Schindler,Steven Spielberg,Liam Neeson,A,$96.90M,"1,345,858",https://www.imdb.com/title/tt0108052/
+6,The Godfather Part II,"Crime, Drama",202,9.0,1974,Francis Ford Coppola,Al Pacino,Robert De Niro,A,$57.30M,"1,261,602",https://www.imdb.com/title/tt0071562/
+7,12 Angry Men,"Crime, Drama",96,9.0,1957,Sidney Lumet,Henry Fonda,Lee J. Cobb,U,$4.36M,"784,432",https://www.imdb.com/title/tt0050083/
+9,Pulp Fiction,"Crime, Drama",154,8.9,1994,Quentin Tarantino,John Travolta,Uma Thurman,A,$107.93M,"2,033,567",https://www.imdb.com/title/tt0110912/
+11,Inception,"Action, Adventure, Sci-Fi",148,8.8,2010,Christopher Nolan,Leonardo DiCaprio,Joseph Gordon-Levitt,UA,$292.58M,"2,330,180",https://www.imdb.com/title/tt1375666/
+12,The Lord of the Rings: The Two Towers,"Action, Adventure, Drama",179,8.8,2002,Peter Jackson,Elijah Wood,Ian McKellen,UA,$342.55M,"1,654,097",https://www.imdb.com/title/tt0167261/
+13,Fight Club,Drama,139,8.8,1999,David Fincher,Brad Pitt,Edward Norton,A,$37.03M,"2,101,950",https://www.imdb.com/title/tt0137523/
+14,The Lord of the Rings: The Fellowship of the Ring,"Action, Adventure, Drama",178,8.8,2001,Peter Jackson,Elijah Wood,Ian McKellen,U,$315.54M,"1,860,391",https://www.imdb.com/title/tt0120737/
+15,Forrest Gump,"Drama, Romance",142,8.8,1994,Robert Zemeckis,Tom Hanks,Robin Wright,UA,$330.25M,"2,058,384",https://www.imdb.com/title/tt0109830/
+16,"Il buono, il brutto, il cattivo","Adventure, Western",161,8.8,1966,Sergio Leone,Clint Eastwood,Eli Wallach,A,$6.10M,"757,614",https://www.imdb.com/title/tt0060196/
+18,The Matrix,"Action, Sci-Fi",136,8.7,1999,Lana Wachowski,Lilly Wachowski,Keanu Reeves,A,$171.48M,"1,899,027",https://www.imdb.com/title/tt0133093/
+19,Goodfellas,"Biography, Crime, Drama",145,8.7,1990,Henry Hill,Martin Scorsese,Robert De Niro,A,$46.84M,"1,151,155",https://www.imdb.com/title/tt0099685/
+20,The Empire Strikes Back,"Action, Adventure, Fantasy",124,8.7,1980,Irvin Kershner,Mark Hamill,Harrison Ford,UA,$290.48M,"1,283,466",https://www.imdb.com/title/tt0080684/
+21,One Flew Over the Cuckoo's Nest,Drama,133,8.7,1975,Milos Forman,Jack Nicholson,Louise Fletcher,A,$112.00M,"1,002,548",https://www.imdb.com/title/tt0073486/
+22,Interstellar,"Adventure, Drama, Sci-Fi",169,8.6,2014,Christopher Nolan,Matthew McConaughey,Anne Hathaway,UA,$188.02M,"1,801,906",https://www.imdb.com/title/tt0816692/
+23,Cidade de Deus,"Crime, Drama",130,8.6,2002,Fernando Meirelles,Kátia Lund,Alexandre Rodrigues,A,$7.56M,"753,494",https://www.imdb.com/title/tt0317248/
+24,Sen to Chihiro no kamikakushi,"Animation, Adventure, Family",125,8.6,2001,Hayao Miyazaki,Daveigh Chase,Suzanne Pleshette,U,$10.06M,"756,304",https://www.imdb.com/title/tt0245429/
+25,Saving Private Ryan,"Drama, War",169,8.6,1998,Steven Spielberg,Tom Hanks,Matt Damon,A,$216.54M,"1,380,898",https://www.imdb.com/title/tt0120815/
+26,The Green Mile,"Crime, Drama, Fantasy",189,8.6,1999,Frank Darabont,Tom Hanks,Michael Clarke Duncan,UA,$136.80M,"1,290,829",https://www.imdb.com/title/tt0120689/
+27,La vita è bella,"Comedy, Drama, Romance",116,8.6,1997,Roberto Benigni,Roberto Benigni,Nicoletta Braschi,U,$57.60M,"690,905",https://www.imdb.com/title/tt0118799/
+28,Se7en,"Crime, Drama, Mystery",127,8.6,1995,David Fincher,Morgan Freeman,Brad Pitt,A,$100.13M,"1,636,819",https://www.imdb.com/title/tt0114369/
+29,Terminator 2: Judgment Day,"Action, Sci-Fi",137,8.6,1991,James Cameron,Arnold Schwarzenegger,Linda Hamilton,A,$204.84M,"1,092,126",https://www.imdb.com/title/tt0103064/
+30,The Silence of the Lambs,"Crime, Drama, Thriller",118,8.6,1991,Jonathan Demme,Jodie Foster,Anthony Hopkins,A,$130.74M,"1,421,177",https://www.imdb.com/title/tt0102926/
+31,Star Wars,"Action, Adventure, Fantasy",121,8.6,1977,George Lucas,Mark Hamill,Harrison Ford,U,$322.74M,"1,356,101",https://www.imdb.com/title/tt0076759/
+33,Shichinin no samurai,"Action, Drama",207,8.6,1954,Akira Kurosawa,Toshirô Mifune,Takashi Shimura,U,$0.27M,"345,080",https://www.imdb.com/title/tt0047478/
+38,Gisaengchung,"Drama, Thriller",132,8.5,2019,Bong Joon Ho,Song Kang-ho,Lee Sun-kyun,A,$53.37M,"787,365",https://www.imdb.com/title/tt6751668/
+39,Whiplash,"Drama, Music",106,8.5,2014,Damien Chazelle,Miles Teller,J.K. Simmons,A,$13.09M,"848,274",https://www.imdb.com/title/tt2582802/
+41,The Intouchables,"Biography, Comedy, Drama",112,8.5,2011,Olivier Nakache,Éric Toledano,François Cluzet,UA,$13.18M,"851,850",https://www.imdb.com/title/tt1675434/
+42,The Prestige,"Drama, Mystery, Sci-Fi",130,8.5,2006,Christopher Nolan,Christian Bale,Hugh Jackman,U,$53.09M,"1,323,715",https://www.imdb.com/title/tt0482571/
+43,The Departed,"Crime, Drama, Thriller",151,8.5,2006,Martin Scorsese,Leonardo DiCaprio,Matt Damon,A,$132.38M,"1,316,039",https://www.imdb.com/title/tt0407887/
+44,The Pianist,"Biography, Drama, Music",150,8.5,2002,Roman Polanski,Adrien Brody,Thomas Kretschmann,13,$32.57M,"825,841",https://www.imdb.com/title/tt0253474/
+45,Gladiator,"Action, Adventure, Drama",155,8.5,2000,Ridley Scott,Russell Crowe,Joaquin Phoenix,UA,$187.71M,"1,489,137",https://www.imdb.com/title/tt0172495/
+46,American History X,"Crime, Drama",119,8.5,1998,Tony Kaye,Edward Norton,Edward Furlong,R,$6.72M,"1,116,738",https://www.imdb.com/title/tt0120586/
+47,The Usual Suspects,"Crime, Drama, Mystery",106,8.5,1995,Bryan Singer,Kevin Spacey,Gabriel Byrne,A,$23.34M,"1,079,677",https://www.imdb.com/title/tt0114814/
+48,Léon,"Action, Crime, Drama",110,8.5,1994,Luc Besson,Jean Reno,Gary Oldman,A,$19.50M,"1,153,069",https://www.imdb.com/title/tt0110413/
+49,The Lion King,"Animation, Adventure, Drama",88,8.5,1994,Roger Allers,Rob Minkoff,Matthew Broderick,U,$422.78M,"1,050,607",https://www.imdb.com/title/tt0110357/
+50,Nuovo Cinema Paradiso,"Drama, Romance",155,8.5,1988,Giuseppe Tornatore,Philippe Noiret,Enzo Cannavale,U,$11.99M,"260,437",https://www.imdb.com/title/tt0095765/
+52,Back to the Future,"Adventure, Comedy, Sci-Fi",116,8.5,1985,Robert Zemeckis,Michael J. Fox,Christopher Lloyd,U,$210.61M,"1,194,395",https://www.imdb.com/title/tt0088763/
+53,Apocalypse Now,"Drama, Mystery, War",147,8.5,1979,Francis Ford Coppola,Martin Sheen,Marlon Brando,R,$83.47M,"664,445",https://www.imdb.com/title/tt0078788/
+54,Alien,"Horror, Sci-Fi",117,8.5,1979,Ridley Scott,Sigourney Weaver,Tom Skerritt,R,$78.90M,"876,918",https://www.imdb.com/title/tt0078748/
+55,Once Upon a Time in the West,Western,165,8.5,1968,Sergio Leone,Henry Fonda,Charles Bronson,U,$5.32M,"328,639",https://www.imdb.com/title/tt0064116/
+56,Psycho,"Horror, Mystery, Thriller",109,8.5,1960,Alfred Hitchcock,Anthony Perkins,Janet Leigh,A,$32.00M,"668,727",https://www.imdb.com/title/tt0054215/
+57,Rear Window,"Mystery, Thriller",112,8.5,1954,Alfred Hitchcock,James Stewart,Grace Kelly,U,$36.76M,"490,148",https://www.imdb.com/title/tt0047396/
+58,Casablanca,"Drama, Romance, War",102,8.5,1942,Michael Curtiz,Humphrey Bogart,Ingrid Bergman,U,$1.02M,"569,523",https://www.imdb.com/title/tt0034583/
+59,Modern Times,"Comedy, Drama, Romance",87,8.5,1936,Charles Chaplin,Charles Chaplin,Paulette Goddard,NA,$0.16M,"242,108",https://www.imdb.com/title/tt0027977/
+60,City Lights,"Comedy, Drama, Romance",87,8.5,1931,Charles Chaplin,Charles Chaplin,Virginia Cherrill,G,$0.02M,"184,693",https://www.imdb.com/title/tt0021749/
+63,Capharnaüm,Drama,126,8.4,2018,Nadine Labaki,Zain Al Rafeea,Yordanos Shiferaw,A,$1.66M,"89,240",https://www.imdb.com/title/tt8267604/
+64,Joker,"Crime, Drama, Thriller",122,8.4,2019,Todd Phillips,Joaquin Phoenix,Robert De Niro,A,$335.45M,"1,259,627",https://www.imdb.com/title/tt7286456/
+65,Kimi no na wa.,"Animation, Drama, Fantasy",106,8.4,2016,Makoto Shinkai,Ryûnosuke Kamiki,Mone Kamishiraishi,U,$5.02M,"265,431",https://www.imdb.com/title/tt5311514/
+66,Spider-Man: Into the Spider-Verse,"Animation, Action, Adventure",117,8.4,2018,Bob Persichetti,Peter Ramsey,Rodney Rothman,U,$190.24M,"520,842",https://www.imdb.com/title/tt4633694/
+67,Avengers: Endgame,"Action, Adventure, Drama",181,8.4,2019,Avengers: Infinity War,Anthony Russo,Joe Russo,UA,$858.37M,"1,113,436",https://www.imdb.com/title/tt4154796/
+68,Avengers: Infinity War,"Action, Adventure, Sci-Fi",149,8.4,2018,Anthony Russo,Joe Russo,Robert Downey Jr.,UA,$678.82M,"1,066,748",https://www.imdb.com/title/tt4154756/
+69,Coco,"Animation, Adventure, Comedy",105,8.4,2017,Lee Unkrich,Adrian Molina,Anthony Gonzalez,U,$209.73M,"501,118",https://www.imdb.com/title/tt2380307/
+70,Django Unchained,"Drama, Western",165,8.4,2012,Quentin Tarantino,Jamie Foxx,Christoph Waltz,A,$162.81M,"1,538,755",https://www.imdb.com/title/tt1853728/
+72,The Dark Knight Rises,"Action, Drama",164,8.4,2012,Christopher Nolan,Christian Bale,Tom Hardy,UA,$448.14M,"1,693,094",https://www.imdb.com/title/tt1345836/
+74,3 Idiots,"Comedy, Drama",170,8.4,2009,Rajkumar Hirani,Aamir Khan,Madhavan,UA,$6.53M,"398,778",https://www.imdb.com/title/tt1187043/
+78,Taare Zameen Par,"Drama, Family",165,8.4,2007,Aamir Khan,Amole Gupte,Darsheel Safary,U,$1.22M,"193,418",https://www.imdb.com/title/tt0986264/
+79,WALL·E,"Animation, Adventure, Family",98,8.4,2008,Andrew Stanton,Ben Burtt,Elissa Knight,U,$223.81M,"1,108,998",https://www.imdb.com/title/tt0910970/
+80,The Lives of Others,"Drama, Mystery, Thriller",137,8.4,2006,Florian Henckel von Donnersmarck,Ulrich Mühe,Martina Gedeck,A,$11.29M,"389,025",https://www.imdb.com/title/tt0405094/
+81,Oldeuboi,"Action, Drama, Mystery",101,8.4,2003,Park Chan-wook,Choi Min-sik,Yoo Ji-tae,A,$0.71M,"576,167",https://www.imdb.com/title/tt0364569/
+82,Memento,"Mystery, Thriller",113,8.4,2000,Christopher Nolan,Guy Pearce,Carrie-Anne Moss,UA,$25.54M,"1,231,088",https://www.imdb.com/title/tt0209144/
+83,American Beauty,Drama,122,8.4,1999,Sam Mendes,Kevin Spacey,Annette Bening,UA,$130.10M,"1,149,969",https://www.imdb.com/title/tt0169547/
+84,Mononoke-hime,"Animation, Action, Adventure",134,8.4,1997,Hayao Miyazaki,Yôji Matsuda,Yuriko Ishida,U,$2.38M,"392,795",https://www.imdb.com/title/tt0119698/
+85,Braveheart,"Biography, Drama, History",178,8.4,1995,Mel Gibson,Mel Gibson,Sophie Marceau,A,$75.60M,"1,033,623",https://www.imdb.com/title/tt0112573/
+87,Aliens,"Action, Adventure, Sci-Fi",137,8.4,1986,James Cameron,Sigourney Weaver,Michael Biehn,U,$85.16M,"714,539",https://www.imdb.com/title/tt0090605/
+88,Amadeus,"Biography, Drama, Music",160,8.4,1984,Wolfgang Amadeus Mozart,Antonio Salieri,Milos Forman,R,$51.97M,"400,282",https://www.imdb.com/title/tt0086879/
+89,Raiders of the Lost Ark,"Action, Adventure",115,8.4,1981,Steven Spielberg,Harrison Ford,Karen Allen,A,$248.16M,"960,945",https://www.imdb.com/title/tt0082971/
+90,Das Boot,"Drama, War",149,8.4,1981,Wolfgang Petersen,Jürgen Prochnow,Herbert Grönemeyer,R,$11.49M,"251,036",https://www.imdb.com/title/tt0082096/
+91,The Shining,"Drama, Horror",146,8.4,1980,Stanley Kubrick,Jack Nicholson,Shelley Duvall,A,$44.02M,"1,014,237",https://www.imdb.com/title/tt0081505/
+93,Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb,"Comedy, War",95,8.4,1964,Stanley Kubrick,Peter Sellers,George C. Scott,A,$0.28M,"489,809",https://www.imdb.com/title/tt0057012/
+94,Witness for the Prosecution,"Crime, Drama, Mystery",116,8.4,1957,Billy Wilder,Tyrone Power,Marlene Dietrich,U,$8.18M,"125,501",https://www.imdb.com/title/tt0051201/
+97,The Great Dictator,"Comedy, Drama, War",125,8.4,1940,Charles Chaplin,Charles Chaplin,Paulette Goddard,NA,$0.29M,"223,838",https://www.imdb.com/title/tt0032553/
+101,Dangal,"Action, Biography, Drama",161,8.3,2016,Mahavir Singh Phogat,Nitesh Tiwari,Aamir Khan,U,$12.39M,"190,763",https://www.imdb.com/title/tt5074352/
+103,Jagten,Drama,115,8.3,2012,Thomas Vinterberg,Mads Mikkelsen,Thomas Bo Larsen,7,$0.69M,"328,737",https://www.imdb.com/title/tt2106476/
+104,Jodaeiye Nader az Simin,Drama,123,8.3,2011,Asghar Farhadi,Payman Maadi,Leila Hatami,7,$7.10M,"245,098",https://www.imdb.com/title/tt1832382/
+105,Incendies,"Drama, Mystery",131,8.3,2010,Denis Villeneuve,Lubna Azabal,Mélissa Désormeaux-Poulin,18,$6.86M,"177,375",https://www.imdb.com/title/tt1255953/
+106,Spider-Man: No Way Home,"Action, Adventure, Fantasy",148,8.3,2021,Jon Watts,Tom Holland,Zendaya,UA,$804.75M,"739,835",https://www.imdb.com/title/tt10872600/
+107,Up,"Animation, Adventure, Comedy",96,8.3,2009,Pete Docter,Bob Peterson,Edward Asner,U,$293.00M,"1,037,722",https://www.imdb.com/title/tt1049413/
+108,Toy Story 3,"Animation, Adventure, Comedy",103,8.3,2010,Lee Unkrich,Tom Hanks,Tim Allen,U,$415.00M,"832,182",https://www.imdb.com/title/tt0435761/
+109,Inglourious Basterds,"Adventure, Drama, War",153,8.3,2009,Quentin Tarantino,Brad Pitt,Diane Kruger,A,$120.54M,"1,435,333",https://www.imdb.com/title/tt0361748/
+110,Eternal Sunshine of the Spotless Mind,"Drama, Romance, Sci-Fi",108,8.3,2004,Michel Gondry,Jim Carrey,Kate Winslet,UA,$34.40M,"1,001,760",https://www.imdb.com/title/tt0338013/
+111,Le fabuleux destin d'Amélie Poulain,"Comedy, Romance",122,8.3,2001,Jean-Pierre Jeunet,Audrey Tautou,Mathieu Kassovitz,U,$33.23M,"754,394",https://www.imdb.com/title/tt0211915/
+112,Requiem for a Dream,Drama,102,8.3,2000,Darren Aronofsky,Ellen Burstyn,Jared Leto,A,$3.64M,"837,877",https://www.imdb.com/title/tt0180093/
+113,Good Will Hunting,"Drama, Romance",126,8.3,1997,Gus Van Sant,Robin Williams,Matt Damon,U,$138.43M,"960,674",https://www.imdb.com/title/tt0119217/
+114,Toy Story,"Animation, Adventure, Comedy",81,8.3,1995,John Lasseter,Tom Hanks,Tim Allen,U,$191.80M,"987,878",https://www.imdb.com/title/tt0114709/
+115,Heat,"Action, Crime, Drama",170,8.3,1995,Michael Mann,Al Pacino,Robert De Niro,A,$67.44M,"651,787",https://www.imdb.com/title/tt0113277/
+116,Reservoir Dogs,"Crime, Thriller",99,8.3,1992,Quentin Tarantino,Harvey Keitel,Tim Roth,15+,$2.83M,"1,011,817",https://www.imdb.com/title/tt0105236/
+117,Full Metal Jacket,"Drama, War",116,8.3,1987,Stanley Kubrick,Matthew Modine,R. Lee Ermey,UA,$46.36M,"739,504",https://www.imdb.com/title/tt0093058/
+118,Once Upon a Time in America,"Crime, Drama",229,8.3,1984,Sergio Leone,Robert De Niro,James Woods,A,$5.32M,"351,223",https://www.imdb.com/title/tt0087843/
+119,Scarface,"Crime, Drama",170,8.3,1983,Brian De Palma,Al Pacino,Michelle Pfeiffer,A,$45.60M,"835,194",https://www.imdb.com/title/tt0086250/
+120,Star Wars: Episode VI - Return of the Jedi,"Action, Adventure, Fantasy",131,8.3,1983,Richard Marquand,Mark Hamill,Harrison Ford,U,$309.13M,"1,047,730",https://www.imdb.com/title/tt0086190/
+121,The Sting,"Comedy, Crime, Drama",129,8.3,1973,George Roy Hill,Paul Newman,Robert Redford,U,$159.60M,"262,110",https://www.imdb.com/title/tt0070735/
+122,A Clockwork Orange,"Crime, Sci-Fi",136,8.3,1971,Stanley Kubrick,Malcolm McDowell,Patrick Magee,A,$6.21M,"826,194",https://www.imdb.com/title/tt0066921/
+123,2001: A Space Odyssey,"Adventure, Sci-Fi",149,8.3,1968,Stanley Kubrick,Keir Dullea,Gary Lockwood,U,$56.95M,"665,839",https://www.imdb.com/title/tt0062622/
+125,Lawrence of Arabia,"Adventure, Biography, Drama",218,8.3,1962,T.E. Lawrence,David Lean,Peter O'Toole,U,$44.82M,"293,510",https://www.imdb.com/title/tt0056172/
+127,The Apartment,"Comedy, Drama, Romance",125,8.3,1960,Billy Wilder,Jack Lemmon,Shirley MacLaine,U,$18.60M,"181,628",https://www.imdb.com/title/tt0053604/
+128,North by Northwest,"Action, Adventure, Mystery",136,8.3,1959,Alfred Hitchcock,Cary Grant,Eva Marie Saint,U,$13.28M,"327,602",https://www.imdb.com/title/tt0053125/
+129,Vertigo,"Mystery, Romance, Thriller",128,8.3,1958,Alfred Hitchcock,James Stewart,Kim Novak,A,$3.20M,"401,589",https://www.imdb.com/title/tt0052357/
+130,Pather Panchali,Drama,125,8.3,1955,Satyajit Ray,Kanu Bannerjee,Karuna Bannerjee,U,$0.54M,"33,202",https://www.imdb.com/title/tt0048473/
+131,Singin' in the Rain,"Comedy, Musical, Romance",103,8.3,1952,Stanley Donen,Gene Kelly,Gene Kelly,G,$8.82M,"242,178",https://www.imdb.com/title/tt0045152/
+132,Ikiru,Drama,143,8.3,1952,Akira Kurosawa,Takashi Shimura,Nobuo Kaneko,U,$0.06M,"78,666",https://www.imdb.com/title/tt0044741/
+133,Ladri di biciclette,Drama,89,8.3,1948,Vittorio De Sica,Lamberto Maggiorani,Enzo Staiola,U,$0.33M,"163,689",https://www.imdb.com/title/tt0040522/
+134,Double Indemnity,"Crime, Drama, Film-Noir",107,8.3,1944,Billy Wilder,Fred MacMurray,Barbara Stanwyck,NA,$5.72M,"157,519",https://www.imdb.com/title/tt0036775/
+135,Citizen Kane,"Drama, Mystery",119,8.3,1941,Orson Welles,Orson Welles,Joseph Cotten,UA,$1.59M,"441,346",https://www.imdb.com/title/tt0033467/
+136,M - Eine Stadt sucht einen Mörder,"Crime, Mystery, Thriller",117,8.3,1931,Fritz Lang,Peter Lorre,Ellen Widmann,NA,$0.03M,"158,131",https://www.imdb.com/title/tt0022100/
+137,Metropolis,"Drama, Sci-Fi",153,8.3,1927,Fritz Lang,Brigitte Helm,Alfred Abel,NA,$1.24M,"174,525",https://www.imdb.com/title/tt0017136/
+138,The Kid,"Comedy, Drama, Family",68,8.3,1921,Charles Chaplin,Charles Chaplin,Edna Purviance,NA,$5.45M,"126,656",https://www.imdb.com/title/tt0012349/
+139,Chhichhore,"Comedy, Drama, Romance",143,8.2,2019,Nitesh Tiwari,Sushant Singh Rajput,Shraddha Kapoor,UA,$0.90M,"54,426",https://www.imdb.com/title/tt9052870/
+140,1917,"Action, Drama, War",119,8.2,2019,Sam Mendes,Dean-Charles Chapman,George MacKay,R,$159.23M,"580,315",https://www.imdb.com/title/tt8579674/
+141,Uri: The Surgical Strike,"Action, Drama, History",138,8.2,2019,Aditya Dhar,Vicky Kaushal,Paresh Rawal,UA,$4.19M,"63,999",https://www.imdb.com/title/tt8291224/
+143,Andhadhun,"Comedy, Crime, Music",139,8.2,2018,Sriram Raghavan,Tabu,Ayushmann Khurrana,UA,$1.37M,"93,204",https://www.imdb.com/title/tt8108198/
+145,Green Book,"Biography, Comedy, Drama",130,8.2,2018,Peter Farrelly,Viggo Mortensen,Mahershala Ali,UA,$85.08M,"485,921",https://www.imdb.com/title/tt6966692/
+146,Baahubali 2: The Conclusion,"Action, Drama",167,8.2,2017,S.S. Rajamouli,Prabhas,Rana Daggubati,UA,$20.19M,"101,336",https://www.imdb.com/title/tt4849438/
+147,Drishyam,"Crime, Drama, Mystery",163,8.2,2015,Nishikant Kamat,Ajay Devgn,Shriya Saran,UA,$0.74M,"82,279",https://www.imdb.com/title/tt4430212/
+148,Bhaag Milkha Bhaag,"Biography, Drama, Sport",186,8.2,2013,Milkha Singh,Rakeysh Omprakash Mehra,Farhan Akhtar,U,$1.63M,"68,391",https://www.imdb.com/title/tt2356180/
+149,Inside Out,"Animation, Adventure, Comedy",95,8.2,2015,Pete Docter,Ronnie Del Carmen,Amy Poehler,U,$356.46M,"708,718",https://www.imdb.com/title/tt2096673/
+151,Paan Singh Tomar,"Action, Biography, Crime",135,8.2,2012,Tigmanshu Dhulia,Irrfan Khan,Mahie Gill,UA,$0.04M,"36,517",https://www.imdb.com/title/tt1620933/
+152,Zindagi Na Milegi Dobara,"Comedy, Drama, Musical",155,8.2,2011,Zoya Akhtar,Hrithik Roshan,Farhan Akhtar,U,$3.11M,"78,714",https://www.imdb.com/title/tt1562872/
+153,El secreto de sus ojos,"Drama, Mystery, Romance",129,8.2,2009,Juan José Campanella,Ricardo Darín,Soledad Villamil,R,$6.39M,"209,817",https://www.imdb.com/title/tt1305806/
+154,Warrior,"Action, Drama, Sport",140,8.2,2011,Gavin O'Connor,Tom Hardy,Nick Nolte,UA,$13.66M,"471,720",https://www.imdb.com/title/tt1291584/
+155,Shutter Island,"Mystery, Thriller",138,8.2,2010,Martin Scorsese,Leonardo DiCaprio,Emily Mortimer,A,$128.01M,"1,300,286",https://www.imdb.com/title/tt1130884/
+156,Kimetsu no Yaiba: Mugen Ressha-Hen,"Animation, Action, Adventure",117,8.2,2020,Haruo Sotozaki,Natsuki Hanae,Akari Kitô,UA,$47.70M,"57,376",https://www.imdb.com/title/tt11032374/
+159,The Wolf of Wall Street,"Biography, Comedy, Crime",180,8.2,2013,Jordan Belfort,Martin Scorsese,Leonardo DiCaprio,A,$116.90M,"1,392,009",https://www.imdb.com/title/tt0993846/
+160,No Country for Old Men,"Crime, Drama, Thriller",122,8.2,2007,Ethan Coen,Joel Coen,Tommy Lee Jones,18,$74.28M,"965,920",https://www.imdb.com/title/tt0477348/
+162,There Will Be Blood,Drama,158,8.2,2007,Paul Thomas Anderson,Daniel Day-Lewis,Paul Dano,A,$40.22M,"584,218",https://www.imdb.com/title/tt0469494/
+163,Pan's Labyrinth,"Drama, Fantasy, War",118,8.2,2006,Guillermo del Toro,Ivana Baquero,Ariadna Gil,UA,$37.63M,"667,114",https://www.imdb.com/title/tt0457430/
+164,V for Vendetta,"Action, Drama, Sci-Fi",132,8.2,2005,James McTeigue,Hugo Weaving,Natalie Portman,UA,$70.51M,"1,117,045",https://www.imdb.com/title/tt0434409/
+165,Batman Begins,"Action, Crime, Drama",140,8.2,2005,Christopher Nolan,Christian Bale,Michael Caine,UA,$206.85M,"1,460,934",https://www.imdb.com/title/tt0372784/
+166,"Swades: We, the People","Drama, Musical",210,8.2,2004,Ashutosh Gowariker,Shah Rukh Khan,Gayatri Joshi,U,$1.22M,"90,972",https://www.imdb.com/title/tt0367110/
+167,Der Untergang,"Biography, Drama, History",156,8.2,2004,Traudl Junge,Adolf Hitler,Oliver Hirschbiegel,UA,$5.51M,"355,596",https://www.imdb.com/title/tt0363163/
+168,Hauru no ugoku shiro,"Animation, Adventure, Family",119,8.2,2004,Hayao Miyazaki,Chieko Baishô,Takuya Kimura,U,$4.71M,"393,086",https://www.imdb.com/title/tt0347149/
+169,A Beautiful Mind,"Biography, Drama",135,8.2,2001,John Nash,Ron Howard,Russell Crowe,UA,$170.74M,"928,710",https://www.imdb.com/title/tt0268978/
+170,Kill Bill: Vol. 1,"Action, Crime, Drama",111,8.2,2003,Quentin Tarantino,Uma Thurman,David Carradine,A,$70.10M,"1,108,612",https://www.imdb.com/title/tt0266697/
+171,Finding Nemo,"Animation, Adventure, Comedy",100,8.2,2003,Andrew Stanton,Lee Unkrich,Albert Brooks,U,$380.84M,"1,038,355",https://www.imdb.com/title/tt0266543/
+172,Snatch,"Comedy, Crime",104,8.2,2000,Guy Ritchie,Jason Statham,Brad Pitt,UA,$30.33M,"852,465",https://www.imdb.com/title/tt0208092/
+173,The Sixth Sense,"Drama, Mystery, Thriller",107,8.2,1999,M. Night Shyamalan,Bruce Willis,Haley Joel Osment,A,$293.51M,"987,937",https://www.imdb.com/title/tt0167404/
+174,"Lock, Stock and Two Smoking Barrels","Action, Comedy, Crime",107,8.2,1998,Guy Ritchie,Jason Flemyng,Dexter Fletcher,A,$3.90M,"580,865",https://www.imdb.com/title/tt0120735/
+175,The Truman Show,"Comedy, Drama",103,8.2,1998,Peter Weir,Jim Carrey,Ed Harris,U,$125.62M,"1,070,974",https://www.imdb.com/title/tt0120382/
+176,L.A. Confidential,"Crime, Drama, Mystery",138,8.2,1997,Curtis Hanson,Kevin Spacey,Russell Crowe,A,$64.62M,"581,940",https://www.imdb.com/title/tt0119488/
+177,Bacheha-Ye aseman,"Drama, Family, Sport",89,8.2,1997,Majid Majidi,Mohammad Amir Naji,Amir Farrokh Hashemian,PG,$0.93M,"75,068",https://www.imdb.com/title/tt0118849/
+178,Casino,"Crime, Drama",178,8.2,1995,Martin Scorsese,Robert De Niro,Sharon Stone,A,$42.44M,"517,999",https://www.imdb.com/title/tt0112641/
+179,Jurassic Park,"Action, Adventure, Sci-Fi",127,8.2,1993,Steven Spielberg,Sam Neill,Laura Dern,UA,$402.45M,"982,835",https://www.imdb.com/title/tt0107290/
+180,Unforgiven,"Drama, Western",130,8.2,1992,Clint Eastwood,Clint Eastwood,Gene Hackman,A,$101.16M,"411,521",https://www.imdb.com/title/tt0105695/
+181,Indiana Jones and the Last Crusade,"Action, Adventure",127,8.2,1989,Adolf Hitler,Steven Spielberg,Harrison Ford,U,$197.17M,"751,640",https://www.imdb.com/title/tt0097576/
+182,Die Hard,"Action, Thriller",132,8.2,1988,John McTiernan,Bruce Willis,Alan Rickman,A,$83.01M,"872,103",https://www.imdb.com/title/tt0095016/
+183,Ran,"Action, Drama, War",162,8.2,1985,Akira Kurosawa,Tatsuya Nakadai,Akira Terao,U,$4.14M,"125,901",https://www.imdb.com/title/tt0089881/
+184,The Thing,"Horror, Mystery, Sci-Fi",109,8.2,1982,John Carpenter,Kurt Russell,Wilford Brimley,A,$13.78M,"423,445",https://www.imdb.com/title/tt0084787/
+185,Raging Bull,"Biography, Drama, Sport",129,8.2,1980,Jake LaMotta,Martin Scorsese,Robert De Niro,A,$23.38M,"353,496",https://www.imdb.com/title/tt0081398/
+187,Taxi Driver,"Crime, Drama",114,8.2,1976,Martin Scorsese,Robert De Niro,Jodie Foster,A,$28.26M,"825,227",https://www.imdb.com/title/tt0075314/
+188,Monty Python and the Holy Grail,"Adventure, Comedy, Fantasy",91,8.2,1975,Terry Gilliam,Terry Jones,Graham Chapman,U,$1.23M,"540,573",https://www.imdb.com/title/tt0071853/
+190,Chinatown,"Drama, Mystery, Thriller",130,8.2,1974,Roman Polanski,Jack Nicholson,Faye Dunaway,UA,$8.49M,"326,389",https://www.imdb.com/title/tt0071315/
+191,Z,"Crime, Drama, Thriller",127,8.2,1969,Costa-Gavras,Yves Montand,Irene Papas,M/PG,$0.08M,"29,045",https://www.imdb.com/title/tt0065234/
+192,Per qualche dollaro in più,Western,132,8.2,1965,Sergio Leone,Clint Eastwood,Lee Van Cleef,U,$15.00M,"256,617",https://www.imdb.com/title/tt0059578/
+193,The Great Escape,"Adventure, Drama, History",172,8.2,1963,John Sturges,Steve McQueen,James Garner,U,$12.10M,"244,608",https://www.imdb.com/title/tt0057115/
+195,Some Like It Hot,"Comedy, Music, Romance",121,8.2,1959,Billy Wilder,Marilyn Monroe,Tony Curtis,U,$25.00M,"267,174",https://www.imdb.com/title/tt0053291/
+196,The Bridge on the River Kwai,"Adventure, Drama, War",161,8.2,1957,David Lean,William Holden,Alec Guinness,U,$44.91M,"220,902",https://www.imdb.com/title/tt0050212/
+197,Dial M for Murder,"Crime, Thriller",105,8.2,1954,Alfred Hitchcock,Ray Milland,Grace Kelly,A,$0.01M,"176,130",https://www.imdb.com/title/tt0046912/
+200,Umberto D.,Drama,89,8.2,1952,Vittorio De Sica,Carlo Battisti,Maria Pia Casilio,NA,$0.07M,"26,084",https://www.imdb.com/title/tt0045274/
+201,Rashômon,"Crime, Drama, Mystery",88,8.2,1950,Akira Kurosawa,Toshirô Mifune,Machiko Kyô,U,$0.10M,"168,759",https://www.imdb.com/title/tt0042876/
+202,All About Eve,Drama,138,8.2,1950,Joseph L. Mankiewicz,Bette Davis,Anne Baxter,NA,$0.01M,"131,660",https://www.imdb.com/title/tt0042192/
+203,The Treasure of the Sierra Madre,"Adventure, Drama, Western",126,8.2,1948,John Huston,Humphrey Bogart,Walter Huston,NA,$5.01M,"125,293",https://www.imdb.com/title/tt0040897/
+205,Gone with the Wind,"Drama, Romance, War",238,8.2,1939,Victor Fleming,George Cukor,Sam Wood,U,$198.68M,"315,387",https://www.imdb.com/title/tt0031381/
+206,La passion de Jeanne d'Arc,"Biography, Drama, History",110,8.2,1928,Carl Theodor Dreyer,Maria Falconetti,Eugene Silvain,NA,$0.02M,"55,114",https://www.imdb.com/title/tt0019254/
+207,The General,"Action, Adventure, Comedy",67,8.2,1926,Clyde Bruckman,Buster Keaton,Buster Keaton,NA,$1.03M,"91,716",https://www.imdb.com/title/tt0017925/
+208,The Gold Rush,"Adventure, Comedy, Drama",95,8.2,1925,Charles Chaplin,Charles Chaplin,Mack Swain,NA,$5.45M,"111,651",https://www.imdb.com/title/tt0015864/
+209,Sherlock Jr.,"Action, Comedy, Romance",45,8.2,1924,Buster Keaton,Buster Keaton,Kathryn McGuire,NA,$0.98M,"50,309",https://www.imdb.com/title/tt0015324/
+210,Portrait de la jeune fille en feu,"Drama, Romance",122,8.1,2019,Céline Sciamma,Noémie Merlant,Adèle Haenel,18,$3.76M,"91,035",https://www.imdb.com/title/tt8613070/
+212,Pink,"Crime, Drama, Thriller",136,8.1,2016,Aniruddha Roy Chowdhury,Amitabh Bachchan,Taapsee Pannu,UA,$1.24M,"45,400",https://www.imdb.com/title/tt5571734/
+214,"Three Billboards Outside Ebbing, Missouri","Comedy, Crime, Drama",115,8.1,2017,Martin McDonagh,Frances McDormand,Woody Harrelson,A,$54.51M,"503,602",https://www.imdb.com/title/tt5027774/
+215,Talvar,"Crime, Drama, Mystery",132,8.1,2015,Meghna Gulzar,Irrfan Khan,Konkona Sen Sharma,UA,$0.34M,"35,654",https://www.imdb.com/title/tt4934950/
+218,Ah-ga-ssi,"Drama, Romance, Thriller",145,8.1,2016,Park Chan-wook,Kim Min-hee,Ha Jung-woo,A,$2.01M,"146,620",https://www.imdb.com/title/tt4016934/
+219,Bajrangi Bhaijaan,"Action, Adventure, Comedy",163,8.1,2015,Kabir Khan,Salman Khan,Harshaali Malhotra,UA,$8.18M,"88,473",https://www.imdb.com/title/tt3863552/
+220,Queen,"Adventure, Comedy, Drama",146,8.1,2013,Vikas Bahl,Kangana Ranaut,Rajkummar Rao,UA,$1.43M,"66,021",https://www.imdb.com/title/tt3322420/
+221,Logan,"Action, Drama, Sci-Fi",137,8.1,2017,James Mangold,Hugh Jackman,Patrick Stewart,A,$226.28M,"757,359",https://www.imdb.com/title/tt3315342/
+222,Room,"Drama, Thriller",118,8.1,2015,Lenny Abrahamson,Brie Larson,Jacob Tremblay,U,$14.68M,"419,471",https://www.imdb.com/title/tt3170832/
+223,Relatos salvajes,"Comedy, Drama, Thriller",122,8.1,2014,Damián Szifron,Darío Grandinetti,María Marull,18,$3.11M,"198,267",https://www.imdb.com/title/tt3011894/
+224,Mandariinid,"Drama, War",87,8.1,2013,Zaza Urushadze,Lembit Ulfsak,Elmo Nüganen,NA,$0.14M,"46,493",https://www.imdb.com/title/tt2991224/
+225,Kis Uykusu,Drama,196,8.1,2014,Nuri Bilge Ceylan,Haluk Bilginer,Melisa Sözen,NA,$0.17M,"51,873",https://www.imdb.com/title/tt2758880/
+226,PK,"Comedy, Drama, Sci-Fi",153,8.1,2014,Rajkumar Hirani,Aamir Khan,Anushka Sharma,UA,$10.62M,"188,114",https://www.imdb.com/title/tt2338151/
+227,OMG: Oh My God!,"Comedy, Drama, Fantasy",125,8.1,2012,Umesh Shukla,Paresh Rawal,Akshay Kumar,U,$0.92M,"59,225",https://www.imdb.com/title/tt2283748/
+228,The Grand Budapest Hotel,"Adventure, Comedy, Crime",99,8.1,2014,Wes Anderson,Ralph Fiennes,F. Murray Abraham,UA,$59.10M,"802,966",https://www.imdb.com/title/tt2278388/
+229,Gone Girl,"Drama, Mystery, Thriller",149,8.1,2014,David Fincher,Ben Affleck,Rosamund Pike,A,$167.77M,"976,068",https://www.imdb.com/title/tt2267998/
+231,Hacksaw Ridge,"Biography, Drama, History",139,8.1,2016,Desmond T. Doss,Mel Gibson,Andrew Garfield,A,$67.21M,"521,315",https://www.imdb.com/title/tt2119532/
+232,Barfi!,"Comedy, Drama, Romance",151,8.1,2012,Anurag Basu,Ranbir Kapoor,Priyanka Chopra Jonas,U,$2.80M,"82,376",https://www.imdb.com/title/tt2082197/
+233,12 Years a Slave,"Biography, Drama, History",134,8.1,2013,Solomon Northup,Steve McQueen,Chiwetel Ejiofor,A,$56.67M,"698,625",https://www.imdb.com/title/tt2024544/
+234,Rush,"Action, Biography, Drama",123,8.1,2013,James Hunt,Niki Lauda,Ron Howard,R,$26.95M,"478,777",https://www.imdb.com/title/tt1979320/
+235,Ford v Ferrari,"Action, Biography, Drama",152,8.1,2019,Carroll Shelby,Ken Miles,James Mangold,UA,$117.62M,"388,646",https://www.imdb.com/title/tt1950186/
+236,Spotlight,"Biography, Crime, Drama",129,8.1,2015,Tom McCarthy,Mark Ruffalo,Michael Keaton,A,$45.06M,"468,602",https://www.imdb.com/title/tt1895587/
+237,Kahaani,"Mystery, Thriller",122,8.1,2012,Sujoy Ghosh,Vidya Balan,Parambrata Chattopadhyay,UA,$1.04M,"63,143",https://www.imdb.com/title/tt1821480/
+238,Udaan,Drama,134,8.1,2010,Vikramaditya Motwane,Rajat Barmecha,Ronit Roy,UA,$0.01M,"45,269",https://www.imdb.com/title/tt1639426/
+239,The Help,Drama,146,8.1,2011,Tate Taylor,Viola Davis,Emma Stone,UA,$169.71M,"458,446",https://www.imdb.com/title/tt1454029/
+240,Prisoners,"Crime, Drama, Mystery",153,8.1,2013,Denis Villeneuve,Hugh Jackman,Jake Gyllenhaal,A,$61.00M,"705,211",https://www.imdb.com/title/tt1392214/
+241,Mad Max: Fury Road,"Action, Adventure, Sci-Fi",120,8.1,2015,George Miller,Tom Hardy,Charlize Theron,UA,$154.06M,"995,417",https://www.imdb.com/title/tt1392190/
+243,Gran Torino,Drama,116,8.1,2008,Clint Eastwood,Clint Eastwood,Bee Vang,UA,$148.10M,"773,697",https://www.imdb.com/title/tt1205489/
+244,Harry Potter and the Deathly Hallows: Part 2,"Adventure, Family, Fantasy",130,8.1,2011,David Yates,Daniel Radcliffe,Emma Watson,UA,$381.01M,"869,515",https://www.imdb.com/title/tt1201607/
+248,How to Train Your Dragon,"Animation, Action, Adventure",98,8.1,2010,Dean DeBlois,Chris Sanders,Jay Baruchel,U,$217.58M,"736,718",https://www.imdb.com/title/tt0892769/
+249,Chak De! India,"Drama, Family, Sport",153,8.1,2007,Shimit Amin,Shah Rukh Khan,Vidya Malvade,U,$1.11M,"80,692",https://www.imdb.com/title/tt0871510/
+250,Into the Wild,"Adventure, Biography, Drama",148,8.1,2007,Sean Penn,Emile Hirsch,Vince Vaughn,U,$18.35M,"621,947",https://www.imdb.com/title/tt0758758/
+251,Rang De Basanti,"Comedy, Crime, Drama",167,8.1,2006,Rakeysh Omprakash Mehra,Aamir Khan,Soha Ali Khan,UA,$2.20M,"119,264",https://www.imdb.com/title/tt0405508/
+252,Million Dollar Baby,"Drama, Sport",132,8.1,2004,Clint Eastwood,Hilary Swank,Clint Eastwood,UA,$100.49M,"685,883",https://www.imdb.com/title/tt0405159/
+253,Hotel Rwanda,"Biography, Drama, History",121,8.1,2004,Paul Rusesabagina,Terry George,Don Cheadle,UA,$23.53M,"355,655",https://www.imdb.com/title/tt0395169/
+254,Ratatouille,"Animation, Adventure, Comedy",111,8.1,2007,Brad Bird,Jan Pinkava,Brad Garrett,U,$206.45M,"730,816",https://www.imdb.com/title/tt0382932/
+255,Before Sunset,"Drama, Romance",80,8.1,2004,Richard Linklater,Ethan Hawke,Julie Delpy,A,$5.82M,"263,869",https://www.imdb.com/title/tt0381681/
+256,Black,Drama,122,8.1,2005,Sanjay Leela Bhansali,Amitabh Bachchan,Rani Mukerji,U,$0.73M,"35,111",https://www.imdb.com/title/tt0375611/
+258,Salinui chueok,"Crime, Drama, Mystery",131,8.1,2003,Bong Joon Ho,Song Kang-ho,Kim Sang-kyung,UA,$0.01M,"183,018",https://www.imdb.com/title/tt0353969/
+259,Pirates of the Caribbean: The Curse of the Black Pearl,"Action, Adventure, Fantasy",143,8.1,2003,Gore Verbinski,Johnny Depp,Geoffrey Rush,UA,$305.41M,"1,121,270",https://www.imdb.com/title/tt0325980/
+260,Dil Chahta Hai,"Comedy, Drama, Romance",183,8.1,2001,Farhan Akhtar,Aamir Khan,Saif Ali Khan,Unrated,$0.30M,"72,534",https://www.imdb.com/title/tt0292490/
+261,Catch Me If You Can,"Biography, Crime, Drama",141,8.1,2002,Steven Spielberg,Leonardo DiCaprio,Tom Hanks,A,$164.62M,"972,575",https://www.imdb.com/title/tt0264464/
+263,Amores perros,"Drama, Thriller",154,8.1,2000,Alejandro G. Iñárritu,Emilio Echevarría,Gael García Bernal,A,$5.38M,"240,693",https://www.imdb.com/title/tt0245712/
+266,"Monsters, Inc.","Animation, Adventure, Comedy",92,8.1,2001,Pete Docter,David Silverman,Lee Unkrich,U,$289.92M,"904,124",https://www.imdb.com/title/tt0198781/
+267,Lagaan: Once Upon a Time in India,"Drama, Musical, Sport",224,8.1,2001,Ashutosh Gowariker,Aamir Khan,Raghuvir Yadav,U,$0.07M,"114,719",https://www.imdb.com/title/tt0169102/
+268,Festen,Drama,105,8.1,1998,Thomas Vinterberg,Ulrich Thomsen,Henning Moritzen,R,$1.65M,"87,430",https://www.imdb.com/title/tt0154420/
+269,The Iron Giant,"Animation, Action, Adventure",86,8.1,1999,Brad Bird,Eli Marienthal,Harry Connick Jr.,U,$23.16M,"197,210",https://www.imdb.com/title/tt0129167/
+270,The Big Lebowski,"Comedy, Crime",117,8.1,1998,Joel Coen,Ethan Coen,Jeff Bridges,UA,$17.50M,"805,264",https://www.imdb.com/title/tt0118715/
+271,Fa Yeung Nin Wah,"Drama, Romance",98,8.1,2000,Kar-Wai Wong,Tony Chiu-Wai Leung,Maggie Cheung,U,$2.73M,"149,781",https://www.imdb.com/title/tt0118694/
+272,Trainspotting,Drama,93,8.1,1996,Danny Boyle,Ewan McGregor,Ewen Bremner,A,$16.50M,"685,223",https://www.imdb.com/title/tt0117951/
+273,Fargo,"Crime, Thriller",98,8.1,1996,Joel Coen,Ethan Coen,William H. Macy,A,$24.61M,"675,887",https://www.imdb.com/title/tt0116282/
+275,Underground,"Comedy, Drama, Fantasy",170,8.1,1995,Emir Kusturica,Predrag 'Miki' Manojlovic,Lazar Ristovski,NA,$0.17M,"58,670",https://www.imdb.com/title/tt0114787/
+276,La haine,"Crime, Drama",98,8.1,1995,Mathieu Kassovitz,Vincent Cassel,Hubert Koundé,Not Rated,$0.31M,"173,615",https://www.imdb.com/title/tt0113247/
+277,Before Sunrise,"Drama, Romance",101,8.1,1995,Richard Linklater,Ethan Hawke,Julie Delpy,16,$5.54M,"307,335",https://www.imdb.com/title/tt0112471/
+278,Trois couleurs: Rouge,"Drama, Mystery, Romance",99,8.1,1994,Krzysztof Kieslowski,Irène Jacob,Jean-Louis Trintignant,U,$4.04M,"103,538",https://www.imdb.com/title/tt0111495/
+279,In the Name of the Father,"Biography, Crime, Drama",133,8.1,1993,Jim Sheridan,Daniel Day-Lewis,Pete Postlethwaite,UA,$25.01M,"175,262",https://www.imdb.com/title/tt0107207/
+280,Groundhog Day,"Comedy, Drama, Fantasy",101,8.1,1993,Harold Ramis,Bill Murray,Andie MacDowell,U,$70.91M,"628,892",https://www.imdb.com/title/tt0107048/
+281,Ba wang bie ji,"Drama, Music, Romance",171,8.1,1993,Kaige Chen,Leslie Cheung,Fengyi Zhang,R,$5.22M,"29,308",https://www.imdb.com/title/tt0106332/
+282,Da hong deng long gao gao gua,"Drama, History, Romance",125,8.1,1991,Yimou Zhang,Gong Li,Jingwu Ma,NA,$2.60M,"32,965",https://www.imdb.com/title/tt0101640/
+283,Dom za vesanje,"Comedy, Crime, Drama",142,8.1,1988,Emir Kusturica,Davor Dujmovic,Bora Todorovic,NA,$0.28M,"30,960",https://www.imdb.com/title/tt0097223/
+284,Dead Poets Society,"Comedy, Drama",128,8.1,1989,Peter Weir,Robin Williams,Robert Sean Leonard,U,$95.86M,"487,878",https://www.imdb.com/title/tt0097165/
+285,Tonari no Totoro,"Animation, Comedy, Family",86,8.1,1988,Hayao Miyazaki,Hitoshi Takagi,Noriko Hidaka,U,$1.11M,"337,709",https://www.imdb.com/title/tt0096283/
+286,Stand by Me,"Adventure, Drama",89,8.1,1986,Rob Reiner,Wil Wheaton,River Phoenix,U,$52.29M,"402,932",https://www.imdb.com/title/tt0092005/
+287,Platoon,"Drama, War",120,8.1,1986,Oliver Stone,Charlie Sheen,Tom Berenger,UA,$138.53M,"413,775",https://www.imdb.com/title/tt0091763/
+288,Jean de Florette,"Comedy, Drama",120,8.1,1986,Claude Berri,Yves Montand,Gérard Depardieu,U,$4.94M,"26,076",https://www.imdb.com/title/tt0091288/
+289,The Terminator,"Action, Sci-Fi",107,8.1,1984,James Cameron,Arnold Schwarzenegger,Linda Hamilton,UA,$38.40M,"861,017",https://www.imdb.com/title/tt0088247/
+290,"Paris, Texas",Drama,145,8.1,1984,Wim Wenders,Harry Dean Stanton,Nastassja Kinski,U,$2.18M,"106,576",https://www.imdb.com/title/tt0087884/
+291,Gandhi,"Biography, Drama",191,8.1,1982,Richard Attenborough,Ben Kingsley,John Gielgud,U,$52.77M,"231,871",https://www.imdb.com/title/tt0083987/
+292,Fanny och Alexander,Drama,188,8.1,1982,Ingmar Bergman,Bertil Guve,Pernilla Allwin,A,$4.97M,"63,970",https://www.imdb.com/title/tt0083922/
+293,Blade Runner,"Action, Drama, Sci-Fi",117,8.1,1982,Ridley Scott,Harrison Ford,Rutger Hauer,UA,$32.87M,"765,839",https://www.imdb.com/title/tt0083658/
+294,Stalker,"Drama, Sci-Fi",162,8.1,1979,Andrei Tarkovsky,Alisa Freyndlikh,Aleksandr Kaydanovskiy,U,$0.23M,"134,342",https://www.imdb.com/title/tt0079944/
+296,The Deer Hunter,"Drama, War",183,8.1,1978,Michael Cimino,Robert De Niro,Christopher Walken,A,$48.98M,"339,108",https://www.imdb.com/title/tt0077416/
+297,Rocky,"Drama, Sport",120,8.1,1976,John G. Avildsen,Sylvester Stallone,Talia Shire,U,$117.24M,"573,453",https://www.imdb.com/title/tt0075148/
+301,Jaws,"Adventure, Thriller",124,8.1,1975,Steven Spielberg,Roy Scheider,Robert Shaw,A,$260.00M,"603,829",https://www.imdb.com/title/tt0073195/
+303,Paper Moon,"Comedy, Crime, Drama",102,8.1,1973,Peter Bogdanovich,Ryan O'Neal,Tatum O'Neal,U,$30.93M,"48,045",https://www.imdb.com/title/tt0070510/
+304,The Exorcist,Horror,122,8.1,1973,William Friedkin,Ellen Burstyn,Max von Sydow,A,$232.91M,"406,452",https://www.imdb.com/title/tt0070047/
+306,Cool Hand Luke,"Crime, Drama",127,8.1,1967,Stuart Rosenberg,Paul Newman,George Kennedy,A,$16.22M,"177,584",https://www.imdb.com/title/tt0061512/
+308,Andrei Rublev,"Biography, Drama, History",205,8.1,1966,Andrei Tarkovsky,Anatoliy Solonitsyn,Ivan Lapikov,NA,$0.10M,"53,880",https://www.imdb.com/title/tt0060107/
+309,The Sound of Music,"Biography, Drama, Family",172,8.1,1965,Robert Wise,Julie Andrews,Christopher Plummer,U,$163.21M,"234,020",https://www.imdb.com/title/tt0059742/
+310,La battaglia di Algeri,"Drama, War",121,8.1,1966,Gillo Pontecorvo,Brahim Hadjadj,Jean Martin,NA,$0.06M,"60,494",https://www.imdb.com/title/tt0058946/
+312,Jungfrukällan,Drama,89,8.1,1960,Ingmar Bergman,Max von Sydow,Birgitta Valberg,A,$1.53M,"29,544",https://www.imdb.com/title/tt0053976/
+315,Ben-Hur,"Adventure, Drama",212,8.1,1959,William Wyler,Charlton Heston,Jack Hawkins,U,$74.70M,"239,470",https://www.imdb.com/title/tt0052618/
+319,Le notti di Cabiria,Drama,110,8.1,1957,Federico Fellini,Giulietta Masina,François Périer,NA,$0.75M,"49,279",https://www.imdb.com/title/tt0050783/
+321,Du rififi chez les hommes,"Crime, Drama, Thriller",118,8.1,1955,Jules Dassin,Jean Servais,Carl Möhner,NA,$0.06M,"34,636",https://www.imdb.com/title/tt0048021/
+322,On the Waterfront,"Crime, Drama, Thriller",108,8.1,1954,Elia Kazan,Marlon Brando,Karl Malden,A,$9.60M,"155,469",https://www.imdb.com/title/tt0047296/
+323,Les diaboliques,"Crime, Drama, Horror",117,8.1,1955,Henri-Georges Clouzot,Simone Signoret,Véra Clouzot,NA,$1.09M,"66,191",https://www.imdb.com/title/tt0046911/
+324,Ace in the Hole,"Drama, Film-Noir",111,8.1,1951,Billy Wilder,Kirk Douglas,Jan Sterling,NA,$3.97M,"36,289",https://www.imdb.com/title/tt0043338/
+326,The Third Man,"Film-Noir, Mystery, Thriller",104,8.1,1949,Carol Reed,Orson Welles,Joseph Cotten,U,$0.45M,"171,991",https://www.imdb.com/title/tt0041959/
+327,The Red Shoes,"Drama, Music, Romance",135,8.1,1948,Michael Powell,Emeric Pressburger,Anton Walbrook,NA,$10.90M,"35,378",https://www.imdb.com/title/tt0040725/
+328,The Best Years of Our Lives,"Drama, Romance, War",170,8.1,1946,William Wyler,Myrna Loy,Dana Andrews,NA,$23.65M,"64,855",https://www.imdb.com/title/tt0036868/
+329,Rebecca,"Drama, Film-Noir, Mystery",130,8.1,1940,Alfred Hitchcock,Laurence Olivier,Joan Fontaine,NA,$4.36M,"137,579",https://www.imdb.com/title/tt0032976/
+330,The Grapes of Wrath,Drama,129,8.1,1940,John Ford,Henry Fonda,Jane Darwell,NA,$0.06M,"93,599",https://www.imdb.com/title/tt0032551/
+331,The Wizard of Oz,"Adventure, Family, Fantasy",102,8.1,1939,Victor Fleming,George Cukor,Mervyn LeRoy,U,$2.08M,"398,916",https://www.imdb.com/title/tt0032138/
+332,Mr. Smith Goes to Washington,"Comedy, Drama",129,8.1,1939,Frank Capra,James Stewart,Jean Arthur,U,$9.60M,"115,972",https://www.imdb.com/title/tt0031679/
+333,La Grande Illusion,"Drama, War",113,8.1,1937,Jean Renoir,Jean Gabin,Dita Parlo,NA,$0.17M,"36,877",https://www.imdb.com/title/tt0028950/
+334,It Happened One Night,"Comedy, Romance",105,8.1,1934,Frank Capra,Clark Gable,Claudette Colbert,NA,$4.36M,"104,285",https://www.imdb.com/title/tt0025316/
+335,All Quiet on the Western Front,"Drama, War",152,8.1,1930,Lewis Milestone,Lew Ayres,Louis Wolheim,U,$3.27M,"62,250",https://www.imdb.com/title/tt0020629/
+337,Sunrise: A Song of Two Humans,"Drama, Romance",94,8.1,1927,F.W. Murnau,George O'Brien,Janet Gaynor,NA,$0.54M,"51,268",https://www.imdb.com/title/tt0018455/
+342,La La Land,"Comedy, Drama, Music",128,8.0,2016,Damien Chazelle,Ryan Gosling,Emma Stone,A,$151.10M,"583,065",https://www.imdb.com/title/tt3783958/
+343,Lion,"Biography, Drama",118,8.0,2016,Garth Davis,Dev Patel,Nicole Kidman,U,$51.74M,"236,510",https://www.imdb.com/title/tt3741834/
+344,The Martian,"Adventure, Drama, Sci-Fi",144,8.0,2015,Ridley Scott,Matt Damon,Jessica Chastain,UA,$228.43M,"848,548",https://www.imdb.com/title/tt3659388/
+345,Mommy,Drama,139,8.0,2014,Xavier Dolan,Anne Dorval,Antoine Olivier Pilon,R,$3.49M,"57,333",https://www.imdb.com/title/tt3612616/
+346,Haider,"Action, Crime, Drama",160,8.0,2014,Vishal Bhardwaj,Shahid Kapoor,Tabu,UA,$0.90M,"55,254",https://www.imdb.com/title/tt3390572/
+348,Zootopia,"Animation, Adventure, Comedy",108,8.0,2016,Byron Howard,Rich Moore,Jared Bush,U,$341.27M,"496,033",https://www.imdb.com/title/tt2948356/
+349,Bãhubali: The Beginning,"Action, Drama",159,8.0,2015,S.S. Rajamouli,Prabhas,Rana Daggubati,UA,$6.74M,"125,112",https://www.imdb.com/title/tt2631186/
+350,Kaguya-hime no Monogatari,"Animation, Drama, Family",137,8.0,2013,Isao Takahata,Chloë Grace Moretz,James Caan,U,$1.51M,"47,055",https://www.imdb.com/title/tt2576852/
+351,Special Chabbis,"Crime, Drama, Thriller",144,8.0,2013,Neeraj Pandey,Akshay Kumar,Anupam Kher,UA,$1.08M,"56,532",https://www.imdb.com/title/tt2377938/
+352,The Imitation Game,"Biography, Drama, Thriller",114,8.0,2014,Alan Turing,Morten Tyldum,Benedict Cumberbatch,UA,$91.13M,"765,727",https://www.imdb.com/title/tt2084970/
+353,Guardians of the Galaxy,"Action, Adventure, Comedy",121,8.0,2014,James Gunn,Chris Pratt,Vin Diesel,UA,$333.18M,"1,170,247",https://www.imdb.com/title/tt2015381/
+354,Song of the Sea,"Animation, Adventure, Drama",93,8.0,2014,Tomm Moore,David Rawle,Brendan Gleeson,PG,$0.86M,"58,673",https://www.imdb.com/title/tt1865505/
+355,Blade Runner 2049,"Action, Drama, Mystery",164,8.0,2017,Denis Villeneuve,Harrison Ford,Ryan Gosling,UA,$92.05M,"565,573",https://www.imdb.com/title/tt1856101/
+356,Her,"Drama, Romance, Sci-Fi",126,8.0,2013,Spike Jonze,Joaquin Phoenix,Amy Adams,A,$25.57M,"609,866",https://www.imdb.com/title/tt1798709/
+357,The Revenant,"Action, Adventure, Drama",156,8.0,2015,Alejandro G. Iñárritu,Leonardo DiCaprio,Tom Hardy,A,$183.64M,"798,824",https://www.imdb.com/title/tt1663202/
+358,The Perks of Being a Wallflower,Drama,103,8.0,2012,Stephen Chbosky,Logan Lerman,Emma Watson,UA,$17.74M,"510,372",https://www.imdb.com/title/tt1659337/
+359,Tropa de Elite 2: O Inimigo Agora é Outro,"Action, Crime, Drama",115,8.0,2010,José Padilha,Wagner Moura,Irandhir Santos,NA,$0.10M,"83,418",https://www.imdb.com/title/tt1555149/
+360,The King's Speech,"Biography, Drama, History",118,8.0,2010,King George VI,Tom Hooper,Colin Firth,U,$138.80M,"679,833",https://www.imdb.com/title/tt1504320/
+361,Deadpool,"Action, Adventure, Comedy",108,8.0,2016,Tim Miller,Ryan Reynolds,Morena Baccarin,R,$363.07M,"1,029,515",https://www.imdb.com/title/tt1431045/
+365,Dune: Part One,"Action, Adventure, Drama",155,8.0,2021,Denis Villeneuve,Timothée Chalamet,Rebecca Ferguson,UA,$108.33M,"621,610",https://www.imdb.com/title/tt1160419/
+366,Okuribito,Drama,130,8.0,2008,Yôjirô Takita,Masahiro Motoki,Ryôko Hirosue,PG-13,$1.50M,"52,386",https://www.imdb.com/title/tt1069238/
+368,Slumdog Millionaire,"Crime, Drama, Romance",120,8.0,2008,Danny Boyle,Loveleen Tandan,Dev Patel,UA,$141.32M,"843,621",https://www.imdb.com/title/tt1010048/
+369,Black Swan,"Drama, Thriller",108,8.0,2010,Darren Aronofsky,Natalie Portman,Mila Kunis,A,$106.95M,"763,822",https://www.imdb.com/title/tt0947798/
+370,Tropa de Elite,"Action, Crime, Drama",115,8.0,2007,José Padilha,Wagner Moura,André Ramiro,R,$0.01M,"104,549",https://www.imdb.com/title/tt0861739/
+371,The Avengers,"Action, Adventure, Sci-Fi",143,8.0,2012,Joss Whedon,Robert Downey Jr.,Chris Evans,UA,$623.28M,"1,383,636",https://www.imdb.com/title/tt0848228/
+372,Persepolis,"Animation, Biography, Drama",96,8.0,2007,Vincent Paronnaud,Marjane Satrapi,Chiara Mastroianni,PG-13,$4.45M,"95,119",https://www.imdb.com/title/tt0808417/
+373,Lage Raho Munna Bhai,"Comedy, Drama, Romance",144,8.0,2006,Rajkumar Hirani,Sanjay Dutt,Arshad Warsi,U,$2.22M,"47,357",https://www.imdb.com/title/tt0456144/
+374,The Pursuit of Happyness,"Biography, Drama",117,8.0,2006,Gabriele Muccino,Will Smith,Thandiwe Newton,U,$163.57M,"509,983",https://www.imdb.com/title/tt0454921/
+375,Blood Diamond,"Adventure, Drama, Thriller",143,8.0,2006,Edward Zwick,Leonardo DiCaprio,Djimon Hounsou,A,$57.37M,"548,658",https://www.imdb.com/title/tt0450259/
+376,The Bourne Ultimatum,"Action, Mystery, Thriller",115,8.0,2007,Paul Greengrass,Matt Damon,Edgar Ramírez,UA,$227.47M,"634,538",https://www.imdb.com/title/tt0440963/
+377,Dare mo shiranai,Drama,141,8.0,2004,Hirokazu Koreeda,Yûya Yagira,Ayu Kitaura,PG-13,$0.68M,"28,313",https://www.imdb.com/title/tt0408664/
+378,Sin City,"Crime, Thriller",124,8.0,2005,Frank Miller,Quentin Tarantino,Robert Rodriguez,A,$74.10M,"768,526",https://www.imdb.com/title/tt0401792/
+379,Le scaphandre et le papillon,"Biography, Drama",112,8.0,2007,Jean-Dominique Bauby,Julian Schnabel,Mathieu Amalric,PG-13,$5.99M,"107,939",https://www.imdb.com/title/tt0401383/
+380,Taegukgi hwinalrimyeo,"Action, Drama, War",140,8.0,2004,Je-kyu Kang,Jang Dong-Gun,Won Bin,R,$1.11M,"39,891",https://www.imdb.com/title/tt0386064/
+382,Casino Royale,"Action, Adventure, Thriller",144,8.0,2006,Martin Campbell,Daniel Craig,Eva Green,UA,$167.45M,"656,192",https://www.imdb.com/title/tt0381061/
+383,Kill Bill: Vol. 2,"Action, Crime, Thriller",137,8.0,2004,Quentin Tarantino,Uma Thurman,David Carradine,A,$66.21M,"753,360",https://www.imdb.com/title/tt0378194/
+384,Bom yeoreum gaeul gyeoul geurigo bom,"Drama, Romance",103,8.0,2003,Kim Ki-duk,Kim Ki-duk,Oh Yeong-su,R,$2.38M,"83,284",https://www.imdb.com/title/tt0374546/
+385,Mar adentro,"Biography, Drama",126,8.0,2004,Alejandro Amenábar,Javier Bardem,Belén Rueda,U,$2.09M,"82,115",https://www.imdb.com/title/tt0369702/
+386,Cinderella Man,"Biography, Drama, Romance",144,8.0,2005,Ron Howard,Russell Crowe,Renée Zellweger,UA,$61.65M,"188,447",https://www.imdb.com/title/tt0352248/
+387,Mou gaan dou,"Action, Crime, Drama",101,8.0,2002,Andrew Lau,Alan Mak,Andy Lau,UA,$0.17M,"125,102",https://www.imdb.com/title/tt0338564/
+388,Big Fish,"Adventure, Drama, Fantasy",125,8.0,2003,Tim Burton,Ewan McGregor,Albert Finney,U,$66.26M,"441,433",https://www.imdb.com/title/tt0319061/
+389,The Incredibles,"Animation, Action, Adventure",115,8.0,2004,Brad Bird,Craig T. Nelson,Samuel L. Jackson,U,$261.44M,"732,995",https://www.imdb.com/title/tt0317705/
+391,Dogville,"Crime, Drama",178,8.0,2003,Lars von Trier,Nicole Kidman,Paul Bettany,7,$1.53M,"149,399",https://www.imdb.com/title/tt0276919/
+393,Donnie Darko,"Drama, Mystery, Sci-Fi",113,8.0,2001,Richard Kelly,Jake Gyllenhaal,Jena Malone,UA,$1.48M,"798,684",https://www.imdb.com/title/tt0246578/
+394,Magnolia,Drama,188,8.0,1999,Paul Thomas Anderson,Tom Cruise,Jason Robards,A,$22.46M,"312,977",https://www.imdb.com/title/tt0175880/
+396,The Straight Story,"Biography, Drama",112,8.0,1999,David Lynch,Richard Farnsworth,Sissy Spacek,U,$6.20M,"90,912",https://www.imdb.com/title/tt0166896/
+397,Pâfekuto burû,"Animation, Crime, Drama",81,8.0,1997,Satoshi Kon,Junko Iwao,Rica Matsumoto,A,$0.78M,"76,812",https://www.imdb.com/title/tt0156887/
+398,Central do Brasil,Drama,110,8.0,1998,Walter Salles,Fernanda Montenegro,Vinícius de Oliveira,R,$5.60M,"39,902",https://www.imdb.com/title/tt0140888/
+399,La leggenda del pianista sull'oceano,"Drama, Music, Romance",169,8.0,1998,Giuseppe Tornatore,Tim Roth,Pruitt Taylor Vince,Not Rated,$0.26M,"64,702",https://www.imdb.com/title/tt0120731/
+400,"Crna macka, beli macor","Comedy, Crime, Romance",127,8.0,1998,Emir Kusturica,Bajram Severdzan,Srdjan 'Zika' Todorovic,R,$0.35M,"54,113",https://www.imdb.com/title/tt0118843/
+401,Sling Blade,Drama,135,8.0,1996,Billy Bob Thornton,Billy Bob Thornton,Dwight Yoakam,R,$24.48M,"94,375",https://www.imdb.com/title/tt0117666/
+402,Secrets & Lies,"Comedy, Drama",136,8.0,1996,Mike Leigh,Timothy Spall,Brenda Blethyn,U,$13.42M,"43,726",https://www.imdb.com/title/tt0117589/
+403,Twelve Monkeys,"Mystery, Sci-Fi, Thriller",129,8.0,1995,Terry Gilliam,Bruce Willis,Madeleine Stowe,A,$57.14M,"617,182",https://www.imdb.com/title/tt0114746/
+405,Chung Hing sam lam,"Comedy, Crime, Drama",102,8.0,1994,Kar-Wai Wong,Brigitte Lin,Takeshi Kaneshiro,U,$0.60M,"82,105",https://www.imdb.com/title/tt0109424/
+407,Scent of a Woman,Drama,156,8.0,1992,Martin Brest,Al Pacino,Chris O'Donnell,UA,$63.90M,"296,320",https://www.imdb.com/title/tt0105323/
+408,Aladdin,"Animation, Adventure, Comedy",90,8.0,1992,Ron Clements,John Musker,Scott Weinger,U,$217.35M,"418,038",https://www.imdb.com/title/tt0103639/
+409,JFK,"Drama, History, Thriller",189,8.0,1991,Jim Garrison,Oliver Stone,Kevin Costner,UA,$70.41M,"156,630",https://www.imdb.com/title/tt0102138/
+410,Beauty and the Beast,"Animation, Family, Fantasy",84,8.0,1991,Gary Trousdale,Kirk Wise,Paige O'Hara,U,$218.97M,"453,964",https://www.imdb.com/title/tt0101414/
+411,Dances with Wolves,"Adventure, Drama, Western",181,8.0,1990,Kevin Costner,Kevin Costner,Mary McDonnell,U,$184.21M,"265,575",https://www.imdb.com/title/tt0099348/
+412,Rain Man,Drama,133,8.0,1988,Barry Levinson,Dustin Hoffman,Tom Cruise,U,$178.80M,"513,592",https://www.imdb.com/title/tt0095953/
+413,Akira,"Animation, Action, Drama",124,8.0,1988,Katsuhiro Ôtomo,Mitsuo Iwata,Nozomu Sasaki,UA,$0.55M,"186,631",https://www.imdb.com/title/tt0094625/
+414,The Princess Bride,"Adventure, Family, Fantasy",98,8.0,1987,Rob Reiner,Cary Elwes,Mandy Patinkin,U,$30.86M,"426,925",https://www.imdb.com/title/tt0093779/
+415,Der Himmel über Berlin,"Drama, Fantasy, Romance",128,8.0,1987,Wim Wenders,Bruno Ganz,Solveig Dommartin,U,$3.33M,"71,495",https://www.imdb.com/title/tt0093191/
+416,Au revoir les enfants,"Drama, War",104,8.0,1987,Louis Malle,Gaspard Manesse,Raphael Fejtö,U,$4.54M,"34,134",https://www.imdb.com/title/tt0092593/
+418,Kaze no tani no Naushika,"Animation, Adventure, Sci-Fi",117,8.0,1984,Hayao Miyazaki,Sumi Shimamoto,Mahito Tsujimura,U,$0.50M,"169,485",https://www.imdb.com/title/tt0087544/
+419,Nostalgia,Drama,125,8.0,1983,Andrei Tarkovsky,Oleg Yankovskiy,Erland Josephson,NA,$0.01M,"27,363",https://www.imdb.com/title/tt0086022/
+420,Pink Floyd: The Wall,"Drama, Fantasy, Music",95,8.0,1982,Alan Parker,Bob Geldof,Christine Hargreaves,A,$22.24M,"81,448",https://www.imdb.com/title/tt0084503/
+422,Life of Brian,Comedy,94,8.0,1979,Jesus Christ,Terry Jones,Graham Chapman,NA,$20.05M,"399,424",https://www.imdb.com/title/tt0079470/
+423,Being There,"Comedy, Drama",130,8.0,1979,Hal Ashby,Peter Sellers,Shirley MacLaine,NA,$30.18M,"72,993",https://www.imdb.com/title/tt0078841/
+424,Annie Hall,"Comedy, Romance",93,8.0,1977,Woody Allen,Woody Allen,Diane Keaton,A,$39.20M,"265,865",https://www.imdb.com/title/tt0075686/
+425,Dog Day Afternoon,"Biography, Crime, Drama",125,8.0,1975,Sidney Lumet,Al Pacino,John Cazale,U,$50.00M,"257,361",https://www.imdb.com/title/tt0072890/
+426,Zerkalo,"Biography, Drama",107,8.0,1975,Andrei Tarkovsky,Margarita Terekhova,Filipp Yankovskiy,NA,$0.18M,"47,081",https://www.imdb.com/title/tt0072443/
+427,Young Frankenstein,Comedy,106,8.0,1974,Mel Brooks,Gene Wilder,Madeline Kahn,A,$86.30M,"158,981",https://www.imdb.com/title/tt0072431/
+428,Papillon,"Biography, Crime, Drama",151,8.0,1973,Franklin J. Schaffner,Steve McQueen,Dustin Hoffman,R,$53.27M,"131,097",https://www.imdb.com/title/tt0070511/
+429,Viskningar och rop,Drama,91,8.0,1972,Ingmar Bergman,Harriet Andersson,Liv Ullmann,A,$1.74M,"34,439",https://www.imdb.com/title/tt0069467/
+431,Sleuth,"Mystery, Thriller",138,8.0,1972,Joseph L. Mankiewicz,Laurence Olivier,Michael Caine,NA,$4.08M,"47,963",https://www.imdb.com/title/tt0069281/
+432,The Last Picture Show,"Drama, Romance",118,8.0,1971,Peter Bogdanovich,Timothy Bottoms,Jeff Bridges,U,$29.13M,"48,702",https://www.imdb.com/title/tt0067328/
+433,Fiddler on the Roof,"Drama, Family, Musical",181,8.0,1971,Norman Jewison,Topol,Norma Crane,U,$80.50M,"43,858",https://www.imdb.com/title/tt0067093/
+434,Butch Cassidy and the Sundance Kid,"Biography, Crime, Drama",110,8.0,1969,George Roy Hill,Paul Newman,Robert Redford,U,$102.31M,"216,275",https://www.imdb.com/title/tt0064115/
+436,Planet of the Apes,"Adventure, Sci-Fi",112,8.0,1968,Franklin J. Schaffner,Charlton Heston,Roddy McDowall,U,$33.40M,"180,666",https://www.imdb.com/title/tt0063442/
+437,Le Samouraï,"Crime, Drama",105,8.0,1967,Jean-Pierre Melville,Alain Delon,François Périer,NA,$0.04M,"51,945",https://www.imdb.com/title/tt0062229/
+438,The Graduate,"Comedy, Drama, Romance",106,8.0,1967,Mike Nichols,Dustin Hoffman,Anne Bancroft,A,$104.95M,"273,505",https://www.imdb.com/title/tt0061722/
+441,8½,Drama,138,8.0,1963,Federico Fellini,Marcello Mastroianni,Anouk Aimée,NA,$0.05M,"118,313",https://www.imdb.com/title/tt0056801/
+443,What Ever Happened to Baby Jane?,"Drama, Horror, Thriller",134,8.0,1962,Robert Aldrich,Bette Davis,Joan Crawford,A,$4.05M,"56,964",https://www.imdb.com/title/tt0056687/
+447,The Hustler,"Drama, Sport",134,8.0,1961,Robert Rossen,Paul Newman,Jackie Gleason,A,$8.28M,"82,360",https://www.imdb.com/title/tt0054997/
+448,La dolce vita,"Comedy, Drama",174,8.0,1960,Federico Fellini,Marcello Mastroianni,Anita Ekberg,A,$19.52M,"73,599",https://www.imdb.com/title/tt0053779/
+449,Rio Bravo,Western,141,8.0,1959,Howard Hawks,John Wayne,Dean Martin,NA,$12.54M,"62,991",https://www.imdb.com/title/tt0053221/
+450,Anatomy of a Murder,"Drama, Mystery",161,8.0,1959,Otto Preminger,James Stewart,Lee Remick,A,$11.90M,"66,755",https://www.imdb.com/title/tt0052561/
+451,Touch of Evil,"Crime, Drama, Film-Noir",95,8.0,1958,Orson Welles,Charlton Heston,Orson Welles,PG-13,$2.24M,"104,918",https://www.imdb.com/title/tt0052311/
+454,The Night of the Hunter,"Crime, Drama, Film-Noir",92,8.0,1955,Charles Laughton,Robert Mitchum,Shelley Winters,A,$0.65M,"89,909",https://www.imdb.com/title/tt0048424/
+458,High Noon,"Drama, Thriller, Western",85,8.0,1952,Fred Zinnemann,Gary Cooper,Grace Kelly,U,$9.45M,"104,763",https://www.imdb.com/title/tt0044706/
+463,The Maltese Falcon,"Crime, Film-Noir, Mystery",100,8.0,1941,John Huston,Humphrey Bogart,Mary Astor,NA,$2.11M,"159,018",https://www.imdb.com/title/tt0033870/
+464,The Shop Around the Corner,"Comedy, Drama, Romance",99,8.0,1940,Ernst Lubitsch,Margaret Sullavan,James Stewart,NA,$0.20M,"33,447",https://www.imdb.com/title/tt0033045/
+465,Bronenosets Potemkin,"Drama, History, Thriller",75,8.0,1925,Sergei Eisenstein,Aleksandr Antonov,Vladimir Barskiy,NA,$0.05M,"58,071",https://www.imdb.com/title/tt0015648/
+467,Knives Out,"Comedy, Crime, Drama",130,7.9,2019,Rian Johnson,Daniel Craig,Chris Evans,UA,$165.36M,"618,503",https://www.imdb.com/title/tt8946378/
+468,Manbiki kazoku,"Crime, Drama, Thriller",121,7.9,2018,Hirokazu Koreeda,Lily Franky,Sakura Andô,A,$3.31M,"76,698",https://www.imdb.com/title/tt8075192/
+470,Marriage Story,"Drama, Romance",137,7.9,2019,Noah Baumbach,Adam Driver,Scarlett Johansson,U,$2.00M,"306,804",https://www.imdb.com/title/tt7653254/
+471,Super 30,"Biography, Drama",154,7.9,2019,Vikas Bahl,Hrithik Roshan,Mrunal Thakur,U,$2.27M,"32,499",https://www.imdb.com/title/tt7485048/
+472,Padman,"Biography, Comedy, Drama",140,7.9,2018,R. Balki,Akshay Kumar,Radhika Apte,UA,$1.66M,"26,450",https://www.imdb.com/title/tt7218518/
+475,M.S. Dhoni: The Untold Story,"Biography, Drama, Sport",184,7.9,2016,Mahendra Singh Dhoni,Neeraj Pandey,Sushant Singh Rajput,U,$1.78M,"58,912",https://www.imdb.com/title/tt4169250/
+477,Sing Street,"Comedy, Drama, Music",106,7.9,2016,John Carney,Ferdia Walsh-Peelo,Aidan Gillen,PG-13,$3.24M,"94,048",https://www.imdb.com/title/tt3544112/
+478,Thor: Ragnarok,"Action, Adventure, Comedy",130,7.9,2017,Taika Waititi,Chris Hemsworth,Tom Hiddleston,UA,$315.06M,"745,477",https://www.imdb.com/title/tt3501632/
+479,Jojo Rabbit,"Comedy, Drama, War",108,7.9,2019,Taika Waititi,Roman Griffin Davis,Thomasin McKenzie,UA,$0.35M,"385,380",https://www.imdb.com/title/tt2584384/
+480,Wonder,"Drama, Family",113,7.9,2017,Stephen Chbosky,Jacob Tremblay,Owen Wilson,U,$132.42M,"164,607",https://www.imdb.com/title/tt2543472/
+481,Arrival,"Drama, Mystery, Sci-Fi",116,7.9,2016,Denis Villeneuve,Amy Adams,Jeremy Renner,UA,$100.55M,"689,391",https://www.imdb.com/title/tt2543164/
+482,Gully Boy,"Drama, Music, Romance",154,7.9,2019,Zoya Akhtar,Ranveer Singh,Alia Bhatt,UA,$5.57M,"39,945",https://www.imdb.com/title/tt2395469/
+483,Short Term 12,Drama,96,7.9,2013,Destin Daniel Cretton,Brie Larson,Frantz Turner,R,$1.01M,"88,164",https://www.imdb.com/title/tt2370248/
+484,Serbuan maut 2: Berandal,"Action, Crime, Thriller",150,7.9,2014,Gareth Evans,Iko Uwais,Yayan Ruhian,A,$2.63M,"123,790",https://www.imdb.com/title/tt2265171/
+485,Before Midnight,"Drama, Romance",109,7.9,2013,Richard Linklater,Ethan Hawke,Julie Delpy,R,$8.11M,"158,564",https://www.imdb.com/title/tt2209418/
+486,X-Men: Days of Future Past,"Action, Adventure, Sci-Fi",132,7.9,2014,Bryan Singer,Patrick Stewart,Ian McKellen,UA,$233.92M,"711,262",https://www.imdb.com/title/tt1877832/
+488,Bohemian Rhapsody,"Biography, Drama, Music",134,7.9,2018,Queen,Freddie Mercury,Live Aid,UA,$216.43M,"535,601",https://www.imdb.com/title/tt1727824/
+489,Hoje Eu Quero Voltar Sozinho,"Drama, Romance",96,7.9,2014,Daniel Ribeiro,Ghilherme Lobo,Fabio Audi,NA,$0.10M,"25,685",https://www.imdb.com/title/tt1702014/
+490,The Artist,"Comedy, Drama, Romance",100,7.9,2011,Michel Hazanavicius,Jean Dujardin,Bérénice Bejo,U,$44.67M,"241,738",https://www.imdb.com/title/tt1655442/
+491,Edge of Tomorrow,"Action, Adventure, Sci-Fi",113,7.9,2014,Doug Liman,Tom Cruise,Emily Blunt,UA,$100.21M,"675,266",https://www.imdb.com/title/tt1631867/
+492,Amour,Drama,127,7.9,2012,Michael Haneke,Jean-Louis Trintignant,Emmanuelle Riva,UA,$6.74M,"100,791",https://www.imdb.com/title/tt1602620/
+493,Darbareye Elly,"Drama, Mystery",119,7.9,2009,Asghar Farhadi,Golshifteh Farahani,Shahab Hosseini,NA,$0.11M,"53,785",https://www.imdb.com/title/tt1360860/
+494,Dev.D,"Comedy, Drama, Romance",144,7.9,2009,Anurag Kashyap,Abhay Deol,Mahie Gill,A,$0.01M,"30,894",https://www.imdb.com/title/tt1327035/
+495,My Name Is Khan,"Adventure, Drama, Romance",165,7.9,2010,Karan Johar,Shah Rukh Khan,Kajol,UA,$4.02M,"107,502",https://www.imdb.com/title/tt1188996/
+496,Låt den rätte komma in,"Drama, Fantasy, Horror",114,7.9,2008,Tomas Alfredson,Kåre Hedebrant,Lina Leandersson,R,$2.12M,"217,940",https://www.imdb.com/title/tt1139797/
+497,District 9,"Action, Sci-Fi, Thriller",112,7.9,2009,Neill Blomkamp,Sharlto Copley,David James,A,$115.65M,"680,822",https://www.imdb.com/title/tt1136608/
+498,The Wrestler,"Drama, Sport",109,7.9,2008,Darren Aronofsky,Mickey Rourke,Marisa Tomei,UA,$26.24M,"306,585",https://www.imdb.com/title/tt1125849/
+499,Jab We Met,"Comedy, Drama, Romance",138,7.9,2007,Imtiaz Ali,Shahid Kapoor,Kareena Kapoor,U,$0.41M,"53,527",https://www.imdb.com/title/tt1093370/
+500,Boyhood,Drama,165,7.9,2014,Richard Linklater,Ellar Coltrane,Patricia Arquette,A,$25.38M,"354,624",https://www.imdb.com/title/tt1065073/
+501,"4 luni, 3 saptamâni si 2 zile",Drama,113,7.9,2007,Cristian Mungiu,Anamaria Marinca,Laura Vasiliu,NA,$1.19M,"60,627",https://www.imdb.com/title/tt1032846/
+502,Star Trek,"Action, Adventure, Sci-Fi",127,7.9,2009,J.J. Abrams,Chris Pine,Zachary Quinto,UA,$257.73M,"603,559",https://www.imdb.com/title/tt0796366/
+503,Dallas Buyers Club,"Biography, Drama",117,7.9,2013,Jean-Marc Vallée,Matthew McConaughey,Jennifer Garner,R,$27.30M,"487,592",https://www.imdb.com/title/tt0790636/
+504,In Bruges,"Comedy, Crime, Drama",107,7.9,2008,Martin McDonagh,Colin Farrell,Brendan Gleeson,R,$7.76M,"424,986",https://www.imdb.com/title/tt0780536/
+506,Letters from Iwo Jima,"Action, Adventure, Drama",141,7.9,2006,Clint Eastwood,Ken Watanabe,Kazunari Ninomiya,UA,$13.76M,"163,305",https://www.imdb.com/title/tt0498380/
+507,Life of Pi,"Adventure, Drama, Fantasy",127,7.9,2012,Ang Lee,Suraj Sharma,Irrfan Khan,U,$124.99M,"628,730",https://www.imdb.com/title/tt0454876/
+508,Fantastic Mr. Fox,"Animation, Adventure, Comedy",87,7.9,2009,Wes Anderson,George Clooney,Meryl Streep,U,$21.00M,"231,780",https://www.imdb.com/title/tt0432283/
+509,Bin-jip,"Crime, Drama, Romance",88,7.9,2004,Kim Ki-duk,Seung-Yun Lee,Hee Jae,U,$0.24M,"55,471",https://www.imdb.com/title/tt0423866/
+511,Vozvrashchenie,Drama,110,7.9,2003,Andrey Zvyagintsev,Vladimir Garin,Ivan Dobronravov,NA,$0.50M,"45,726",https://www.imdb.com/title/tt0376968/
+512,Iron Man,"Action, Adventure, Sci-Fi",126,7.9,2008,Jon Favreau,Robert Downey Jr.,Gwyneth Paltrow,UA,$318.41M,"1,052,650",https://www.imdb.com/title/tt0371746/
+513,Shaun of the Dead,"Comedy, Horror",99,7.9,2004,Edgar Wright,Simon Pegg,Nick Frost,UA,$13.54M,"557,687",https://www.imdb.com/title/tt0365748/
+514,Kal Ho Naa Ho,"Comedy, Drama, Musical",186,7.9,2003,Nikkhil Advani,Preity Zinta,Shah Rukh Khan,U,$1.79M,"69,749",https://www.imdb.com/title/tt0347304/
+516,Mystic River,"Crime, Drama, Mystery",138,7.9,2003,Clint Eastwood,Sean Penn,Tim Robbins,A,$90.14M,"456,290",https://www.imdb.com/title/tt0327056/
+517,Harry Potter and the Prisoner of Azkaban,"Adventure, Family, Fantasy",142,7.9,2004,Alfonso Cuarón,Daniel Radcliffe,Emma Watson,U,$249.36M,"630,211",https://www.imdb.com/title/tt0304141/
+518,Ying xiong,"Action, Adventure, Drama",120,7.9,2002,Yimou Zhang,Jet Li,Tony Chiu-Wai Leung,UA,$53.71M,"181,799",https://www.imdb.com/title/tt0299977/
+519,Hable con ella,"Drama, Mystery, Romance",112,7.9,2002,Pedro Almodóvar,Rosario Flores,Javier Cámara,R,$9.28M,"112,839",https://www.imdb.com/title/tt0287467/
+520,No Man's Land,"Comedy, Drama, War",98,7.9,2001,Danis Tanovic,Branko Djuric,Rene Bitorajac,R,$1.06M,"47,318",https://www.imdb.com/title/tt0283509/
+521,The Bourne Identity,"Action, Mystery, Thriller",119,7.9,2002,Doug Liman,Franka Potente,Matt Damon,UA,$121.66M,"546,569",https://www.imdb.com/title/tt0258463/
+522,Nueve reinas,"Crime, Drama, Thriller",114,7.9,2000,Fabián Bielinsky,Ricardo Darín,Gastón Pauls,R,$1.22M,"53,328",https://www.imdb.com/title/tt0247586/
+523,Children of Men,"Action, Drama, Sci-Fi",109,7.9,2006,Alfonso Cuarón,Julianne Moore,Clive Owen,A,$35.55M,"500,198",https://www.imdb.com/title/tt0206634/
+524,Wo hu cang long,"Action, Adventure, Drama",120,7.9,2000,Ang Lee,Chow Yun-Fat,Michelle Yeoh,UA,$128.08M,"269,692",https://www.imdb.com/title/tt0190332/
+525,Almost Famous,"Adventure, Comedy, Drama",122,7.9,2000,Cameron Crowe,Billy Crudup,Patrick Fugit,A,$32.53M,"276,497",https://www.imdb.com/title/tt0181875/
+526,Dancer in the Dark,"Crime, Drama, Musical",140,7.9,2000,Lars von Trier,Björk,Catherine Deneuve,U,$4.18M,"110,419",https://www.imdb.com/title/tt0168629/
+527,Mulholland Dr.,"Drama, Mystery, Thriller",147,7.9,2001,David Lynch,Naomi Watts,Laura Harring,UA,$7.22M,"355,064",https://www.imdb.com/title/tt0166924/
+528,Shrek,"Animation, Adventure, Comedy",90,7.9,2001,Andrew Adamson,Vicky Jenson,Mike Myers,U,$267.67M,"673,968",https://www.imdb.com/title/tt0126029/
+529,Toy Story 2,"Animation, Adventure, Comedy",92,7.9,1999,John Lasseter,Ash Brannon,Lee Unkrich,U,$245.85M,"579,329",https://www.imdb.com/title/tt0120363/
+530,Titanic,"Drama, Romance",194,7.9,1997,James Cameron,Leonardo DiCaprio,Kate Winslet,UA,$659.33M,"1,164,562",https://www.imdb.com/title/tt0120338/
+531,Knockin' on Heaven's Door,"Action, Crime, Comedy",87,7.9,1997,Thomas Jahn,Til Schweiger,Jan Josef Liefers,NA,$0.00M,"30,838",https://www.imdb.com/title/tt0119472/
+532,Boogie Nights,Drama,155,7.9,1997,Paul Thomas Anderson,Mark Wahlberg,Julianne Moore,18,$26.40M,"266,061",https://www.imdb.com/title/tt0118749/
+534,Kôkaku Kidôtai,"Animation, Action, Crime",83,7.9,1995,Mamoru Oshii,Atsuko Tanaka,Iemasa Kayumi,UA,$0.52M,"143,454",https://www.imdb.com/title/tt0113568/
+535,Once Were Warriors,"Crime, Drama",102,7.9,1994,Lee Tamahori,Rena Owen,Temuera Morrison,A,$2.20M,"34,578",https://www.imdb.com/title/tt0110729/
+536,True Romance,"Crime, Drama, Romance",119,7.9,1993,Tony Scott,Christian Slater,Patricia Arquette,A,$12.28M,"227,336",https://www.imdb.com/title/tt0108399/
+537,Trois couleurs: Bleu,"Drama, Music, Mystery",94,7.9,1993,Krzysztof Kieslowski,Juliette Binoche,Zbigniew Zamachowski,U,$1.32M,"102,484",https://www.imdb.com/title/tt0108394/
+538,The Nightmare Before Christmas,"Animation, Family, Fantasy",76,7.9,1993,Henry Selick,Danny Elfman,Chris Sarandon,U,$75.08M,"337,059",https://www.imdb.com/title/tt0107688/
+539,Carlito's Way,"Crime, Drama, Thriller",144,7.9,1993,Brian De Palma,Al Pacino,Sean Penn,A,$36.95M,"218,862",https://www.imdb.com/title/tt0106519/
+540,Bound by Honor,"Crime, Drama",180,7.9,1993,Taylor Hackford,Damian Chapa,Jesse Borrego,R,$4.50M,"31,649",https://www.imdb.com/title/tt0106469/
+541,Edward Scissorhands,"Drama, Fantasy, Romance",105,7.9,1990,Tim Burton,Johnny Depp,Winona Ryder,U,$56.36M,"489,901",https://www.imdb.com/title/tt0099487/
+542,My Left Foot: The Story of Christy Brown,"Biography, Drama",103,7.9,1989,Christy Brown,Jim Sheridan,Daniel Day-Lewis,U,$14.74M,"74,780",https://www.imdb.com/title/tt0097937/
+543,Do the Right Thing,"Comedy, Drama",120,7.9,1989,Spike Lee,Danny Aiello,Ossie Davis,U,$27.55M,"102,682",https://www.imdb.com/title/tt0097216/
+544,The Untouchables,"Crime, Drama, Thriller",119,7.9,1987,Eliot Ness,Al Capone,Brian De Palma,A,$76.27M,"309,876",https://www.imdb.com/title/tt0094226/
+545,Sacrifice,Drama,149,7.9,1986,Andrei Tarkovsky,Erland Josephson,Susan Fleetwood,U,$0.30M,"28,551",https://www.imdb.com/title/tt0091670/
+546,Hannah and Her Sisters,"Comedy, Drama",107,7.9,1986,Woody Allen,Mia Farrow,Dianne Wiest,NA,$40.08M,"71,958",https://www.imdb.com/title/tt0091167/
+547,Brazil,"Drama, Sci-Fi",132,7.9,1985,Terry Gilliam,Jonathan Pryce,Kim Greist,U,$9.93M,"201,266",https://www.imdb.com/title/tt0088846/
+548,This Is Spinal Tap,"Comedy, Music",82,7.9,1984,Rob Reiner,Rob Reiner,Michael McKean,NA,$4.74M,"140,180",https://www.imdb.com/title/tt0088258/
+549,A Christmas Story,"Comedy, Family",93,7.9,1983,Bob Clark,Peter Billingsley,Melinda Dillon,U,$20.61M,"148,152",https://www.imdb.com/title/tt0085334/
+550,E.T. the Extra-Terrestrial,"Adventure, Family, Sci-Fi",115,7.9,1982,Steven Spielberg,Henry Thomas,Drew Barrymore,U,$435.11M,"408,539",https://www.imdb.com/title/tt0083866/
+552,The Blues Brothers,"Action, Adventure, Comedy",133,7.9,1980,John Landis,John Belushi,Dan Aykroyd,U,$57.23M,"200,059",https://www.imdb.com/title/tt0080455/
+553,Manhattan,"Comedy, Drama, Romance",96,7.9,1979,Woody Allen,Woody Allen,Diane Keaton,NA,$45.70M,"140,715",https://www.imdb.com/title/tt0079522/
+554,All the President's Men,"Drama, History, Thriller",138,7.9,1976,Bob Woodward,Carl Bernstein,Richard Nixon,U,$70.60M,"116,218",https://www.imdb.com/title/tt0074119/
+555,Amarcord,"Comedy, Drama",123,7.9,1973,Federico Fellini,Magali Noël,Bruno Zanin,NA,$0.58M,"43,883",https://www.imdb.com/title/tt0071129/
+557,Patton,"Biography, Drama, War",172,7.9,1970,George S. Patton,Franklin J. Schaffner,George C. Scott,U,$61.70M,"102,580",https://www.imdb.com/title/tt0066206/
+558,Il conformista,Drama,113,7.9,1970,Bernardo Bertolucci,Jean-Louis Trintignant,Stefania Sandrelli,UA,$0.54M,"30,827",https://www.imdb.com/title/tt0065571/
+559,Le cercle rouge,"Crime, Drama, Thriller",140,7.9,1970,Jean-Pierre Melville,Alain Delon,Bourvil,NA,$0.37M,"25,718",https://www.imdb.com/title/tt0065531/
+560,The Wild Bunch,"Action, Adventure, Western",145,7.9,1969,Sam Peckinpah,William Holden,Ernest Borgnine,A,$12.06M,"85,011",https://www.imdb.com/title/tt0065214/
+561,The Lion in Winter,"Biography, Drama, History",134,7.9,1968,Anthony Harvey,Peter O'Toole,Katharine Hepburn,U,$22.28M,"31,725",https://www.imdb.com/title/tt0063227/
+562,In the Heat of the Night,"Drama, Mystery, Thriller",110,7.9,1967,Norman Jewison,Sidney Poitier,Rod Steiger,U,$24.38M,"76,839",https://www.imdb.com/title/tt0061811/
+564,Doctor Zhivago,"Drama, Romance, War",197,7.9,1965,David Lean,Omar Sharif,Julie Christie,A,$111.72M,"77,010",https://www.imdb.com/title/tt0059113/
+565,Per un pugno di dollari,"Action, Drama, Western",99,7.9,1964,Sergio Leone,Clint Eastwood,Gian Maria Volontè,A,$14.50M,"217,747",https://www.imdb.com/title/tt0058461/
+566,Charade,"Comedy, Mystery, Romance",113,7.9,1963,Stanley Donen,Cary Grant,Audrey Hepburn,U,$13.47M,"78,151",https://www.imdb.com/title/tt0056923/
+569,Spartacus,"Adventure, Biography, Drama",197,7.9,1960,Stanley Kubrick,Kirk Douglas,Laurence Olivier,A,$30.00M,"135,432",https://www.imdb.com/title/tt0054331/
+570,Hiroshima mon amour,"Drama, Romance",90,7.9,1959,Alain Resnais,Emmanuelle Riva,Eiji Okada,NA,$0.09M,"32,569",https://www.imdb.com/title/tt0052893/
+571,Cat on a Hot Tin Roof,Drama,108,7.9,1958,Richard Brooks,Elizabeth Taylor,Paul Newman,A,$17.57M,"49,928",https://www.imdb.com/title/tt0051459/
+572,Ascenseur pour l'échafaud,"Crime, Drama, Thriller",91,7.9,1958,Louis Malle,Jeanne Moreau,Maurice Ronet,NA,$0.11M,"26,007",https://www.imdb.com/title/tt0051378/
+573,The Ten Commandments,"Adventure, Drama, Family",220,7.9,1956,Cecil B. DeMille,Charlton Heston,Yul Brynner,U,$93.74M,"71,386",https://www.imdb.com/title/tt0049833/
+576,A Streetcar Named Desire,Drama,122,7.9,1951,Elia Kazan,Vivien Leigh,Marlon Brando,A,$8.00M,"108,719",https://www.imdb.com/title/tt0044081/
+577,Strangers on a Train,"Crime, Drama, Film-Noir",101,7.9,1951,Alfred Hitchcock,Farley Granger,Robert Walker,A,$7.63M,"134,366",https://www.imdb.com/title/tt0044079/
+581,Miracle on 34th Street,"Comedy, Drama, Family",96,7.9,1947,George Seaton,Edmund Gwenn,Maureen O'Hara,NA,$2.65M,"47,885",https://www.imdb.com/title/tt0039628/
+582,Notorious,"Drama, Film-Noir, Romance",102,7.9,1946,Alfred Hitchcock,Cary Grant,Ingrid Bergman,U,$10.46M,"101,583",https://www.imdb.com/title/tt0038787/
+583,The Big Sleep,"Crime, Film-Noir, Mystery",114,7.9,1946,Howard Hawks,Humphrey Bogart,Lauren Bacall,NA,$6.54M,"86,120",https://www.imdb.com/title/tt0038355/
+584,La belle et la bête,"Drama, Fantasy, Romance",96,7.9,1946,Jean Cocteau,René Clément,Jean Marais,NA,$0.30M,"26,649",https://www.imdb.com/title/tt0038348/
+586,The Lost Weekend,"Drama, Film-Noir",101,7.9,1945,Billy Wilder,Ray Milland,Jane Wyman,NA,$9.46M,"37,498",https://www.imdb.com/title/tt0037884/
+587,Laura,"Drama, Film-Noir, Mystery",88,7.9,1944,Otto Preminger,Gene Tierney,Dana Andrews,NA,$4.36M,"47,809",https://www.imdb.com/title/tt0037008/
+592,The Adventures of Robin Hood,"Action, Adventure, Romance",102,7.9,1938,Michael Curtiz,William Keighley,Errol Flynn,PG,$3.98M,"51,376",https://www.imdb.com/title/tt0029843/
+594,King Kong,"Adventure, Horror, Sci-Fi",100,7.9,1933,Merian C. Cooper,Ernest B. Schoedsack,Fay Wray,NA,$10.00M,"85,993",https://www.imdb.com/title/tt0024216/
+596,The Gentlemen,"Action, Comedy, Crime",113,7.8,2019,Guy Ritchie,Matthew McConaughey,Charlie Hunnam,A,$36.47M,"335,487",https://www.imdb.com/title/tt8367814/
+597,Doragon bôru chô: Burorî,"Animation, Action, Adventure",100,7.8,2018,Tatsuya Nagamine,Masako Nozawa,Aya Hisakawa,UA,$30.71M,"28,028",https://www.imdb.com/title/tt7961060/
+599,Call Me by Your Name,"Drama, Romance",132,7.8,2017,Luca Guadagnino,Timothée Chalamet,Armie Hammer,UA,$18.10M,"270,821",https://www.imdb.com/title/tt5726616/
+600,"I, Daniel Blake",Drama,100,7.8,2016,Ken Loach,Dave Johns,Hayley Squires,UA,$0.26M,"60,360",https://www.imdb.com/title/tt5168192/
+601,Isle of Dogs,"Animation, Adventure, Comedy",101,7.8,2018,Wes Anderson,Bryan Cranston,Koyu Rankin,U,$32.02M,"168,679",https://www.imdb.com/title/tt5104604/
+602,Dunkirk,"Action, Drama, History",106,7.8,2017,Christopher Nolan,Fionn Whitehead,Barry Keoghan,UA,$188.37M,"652,975",https://www.imdb.com/title/tt5013056/
+603,Hidden Figures,"Biography, Drama, History",127,7.8,2016,Theodore Melfi,Taraji P. Henson,Octavia Spencer,UA,$169.61M,"229,643",https://www.imdb.com/title/tt4846340/
+604,Hunt for the Wilderpeople,"Adventure, Comedy, Drama",101,7.8,2016,Taika Waititi,Sam Neill,Julian Dennison,UA,$5.20M,"130,949",https://www.imdb.com/title/tt4698684/
+605,Paddington 2,"Adventure, Comedy, Family",103,7.8,2017,Paul King,Ben Whishaw,Hugh Grant,U,$40.44M,"78,922",https://www.imdb.com/title/tt4468740/
+606,Manchester by the Sea,Drama,137,7.8,2016,Kenneth Lonergan,Casey Affleck,Michelle Williams,UA,$47.70M,"281,614",https://www.imdb.com/title/tt4034228/
+607,Under sandet,"Drama, History, War",100,7.8,2015,Martin Zandvliet,Roland Møller,Louis Hofmann,R,$0.44M,"41,590",https://www.imdb.com/title/tt3841424/
+608,Rogue One,"Action, Adventure, Sci-Fi",133,7.8,2016,Gareth Edwards,Felicity Jones,Diego Luna,UA,$532.18M,"631,378",https://www.imdb.com/title/tt3748528/
+609,Captain Fantastic,"Comedy, Drama",118,7.8,2016,Matt Ross,Viggo Mortensen,George MacKay,18,$5.88M,"219,128",https://www.imdb.com/title/tt3553976/
+610,Captain America: Civil War,"Action, Adventure, Sci-Fi",147,7.8,2016,Anthony Russo,Joe Russo,Chris Evans,UA,$408.08M,"781,758",https://www.imdb.com/title/tt3498820/
+611,The Hateful Eight,"Crime, Drama, Mystery",168,7.8,2015,Quentin Tarantino,Samuel L. Jackson,Kurt Russell,A,$54.12M,"596,134",https://www.imdb.com/title/tt3460252/
+612,Little Women,"Drama, Romance",135,7.8,2019,Greta Gerwig,Saoirse Ronan,Emma Watson,U,$108.10M,"202,984",https://www.imdb.com/title/tt3281548/
+613,Loving Vincent,"Animation, Biography, Crime",94,7.8,2017,Dorota Kobiela,Hugh Welchman,Douglas Booth,UA,$6.74M,"58,314",https://www.imdb.com/title/tt3262342/
+615,Nightcrawler,"Crime, Drama, Thriller",117,7.8,2014,Dan Gilroy,Jake Gyllenhaal,Rene Russo,A,$32.38M,"543,500",https://www.imdb.com/title/tt2872718/
+616,Star Wars: Episode VII - The Force Awakens,"Action, Adventure, Sci-Fi",138,7.8,2015,J.J. Abrams,Daisy Ridley,John Boyega,U,$936.66M,"927,061",https://www.imdb.com/title/tt2488496/
+617,The Lunchbox,"Drama, Romance",104,7.8,2013,Ritesh Batra,Irrfan Khan,Nimrat Kaur,U,$4.23M,"56,648",https://www.imdb.com/title/tt2350496/
+618,Vicky Donor,"Comedy, Romance",126,7.8,2012,Shoojit Sircar,Ayushmann Khurrana,Yami Gautam,UA,$0.17M,"43,608",https://www.imdb.com/title/tt2317337/
+619,Big Hero 6,"Animation, Action, Adventure",102,7.8,2014,Don Hall,Chris Williams,Ryan Potter,U,$222.53M,"460,345",https://www.imdb.com/title/tt2245084/
+620,About Time,"Comedy, Drama, Fantasy",123,7.8,2013,Richard Curtis,Domhnall Gleeson,Rachel McAdams,16,$15.32M,"349,136",https://www.imdb.com/title/tt2194499/
+621,English Vinglish,"Comedy, Drama, Family",134,7.8,2012,Gauri Shinde,Sridevi,Adil Hussain,U,$1.67M,"36,751",https://www.imdb.com/title/tt2181931/
+622,La migliore offerta,"Crime, Drama, Mystery",131,7.8,2013,Giuseppe Tornatore,Geoffrey Rush,Jim Sturgess,R,$0.09M,"119,740",https://www.imdb.com/title/tt1924396/
+623,Captain America: The Winter Soldier,"Action, Adventure, Sci-Fi",136,7.8,2014,Anthony Russo,Joe Russo,Chris Evans,UA,$259.77M,"840,846",https://www.imdb.com/title/tt1843866/
+624,Bir Zamanlar Anadolu'da,"Crime, Drama, Thriller",157,7.8,2011,Nuri Bilge Ceylan,Muhammet Uzuner,Yilmaz Erdogan,NA,$0.14M,"46,669",https://www.imdb.com/title/tt1827487/
+625,Moonrise Kingdom,"Comedy, Drama, Romance",94,7.8,2012,Wes Anderson,Jared Gilman,Kara Hayward,A,$45.51M,"349,755",https://www.imdb.com/title/tt1748122/
+626,How to Train Your Dragon 2,"Animation, Action, Adventure",102,7.8,2014,Dean DeBlois,Jay Baruchel,Cate Blanchett,U,$177.00M,"335,528",https://www.imdb.com/title/tt1646971/
+627,The Big Short,"Biography, Comedy, Drama",130,7.8,2015,Adam McKay,Christian Bale,Steve Carell,A,$70.26M,"429,458",https://www.imdb.com/title/tt1596363/
+628,Ang-ma-reul bo-at-da,"Action, Crime, Drama",144,7.8,2010,Jee-woon Kim,Lee Byung-hun,Choi Min-sik,Not Rated,$0.13M,"130,949",https://www.imdb.com/title/tt1588170/
+629,The Girl with the Dragon Tattoo,"Crime, Drama, Mystery",158,7.8,2011,David Fincher,Daniel Craig,Rooney Mara,(Banned),$102.52M,"463,045",https://www.imdb.com/title/tt1568346/
+630,Captain Phillips,"Action, Biography, Crime",134,7.8,2013,Richard Phillips,Paul Greengrass,Tom Hanks,UA,$107.10M,"459,625",https://www.imdb.com/title/tt1535109/
+631,Straight Outta Compton,"Biography, Drama, History",147,7.8,2015,NWA,F. Gary Gray,O'Shea Jackson Jr.,R,$161.20M,"202,462",https://www.imdb.com/title/tt1398426/
+632,The Irishman,"Biography, Crime, Drama",209,7.8,2019,Martin Scorsese,Robert De Niro,Al Pacino,16,$7.00M,"385,275",https://www.imdb.com/title/tt1302006/
+633,The Social Network,"Biography, Drama",120,7.8,2010,Mark Zuckerberg,David Fincher,Jesse Eisenberg,UA,$96.96M,"699,733",https://www.imdb.com/title/tt1285016/
+634,Un prophète,"Crime, Drama",155,7.8,2009,Jacques Audiard,Tahar Rahim,Niels Arestrup,A,$2.08M,"98,865",https://www.imdb.com/title/tt1235166/
+636,Madeo,"Crime, Drama, Mystery",129,7.8,2009,Bong Joon Ho,Hye-ja Kim,Won Bin,R,$0.55M,"64,708",https://www.imdb.com/title/tt1216496/
+638,Moon,"Drama, Mystery, Sci-Fi",97,7.8,2009,Duncan Jones,Sam Rockwell,Kevin Spacey,R,$5.01M,"359,374",https://www.imdb.com/title/tt1182345/
+639,The Hobbit: The Desolation of Smaug,"Adventure, Fantasy",161,7.8,2013,Peter Jackson,Ian McKellen,Martin Freeman,UA,$258.37M,"661,937",https://www.imdb.com/title/tt1170358/
+640,Das weiße Band - Eine deutsche Kindergeschichte,"Drama, Mystery, Thriller",144,7.8,2009,Michael Haneke,Christian Friedel,Ernst Jacobi,UA,$2.22M,"73,997",https://www.imdb.com/title/tt1149362/
+641,Män som hatar kvinnor,"Crime, Drama, Mystery",152,7.8,2009,Niels Arden Oplev,Michael Nyqvist,Noomi Rapace,R,$10.10M,"217,213",https://www.imdb.com/title/tt1132620/
+642,Skyfall,"Action, Adventure, Thriller",143,7.8,2012,Sam Mendes,Daniel Craig,Javier Bardem,UA,$304.36M,"695,801",https://www.imdb.com/title/tt1074638/
+644,The Fighter,"Action, Biography, Drama",116,7.8,2010,Micky Ward,David O. Russell,Mark Wahlberg,UA,$93.62M,"367,912",https://www.imdb.com/title/tt0964517/
+645,Taken,"Action, Crime, Thriller",90,7.8,2008,Pierre Morel,Liam Neeson,Maggie Grace,A,$145.00M,"602,351",https://www.imdb.com/title/tt0936501/
+646,Once,"Drama, Music, Romance",86,7.8,2007,John Carney,Glen Hansard,Markéta Irglová,R,$9.44M,"116,948",https://www.imdb.com/title/tt0907657/
+647,The Hobbit: An Unexpected Journey,"Adventure, Fantasy",169,7.8,2012,Peter Jackson,Martin Freeman,Ian McKellen,UA,$303.00M,"825,640",https://www.imdb.com/title/tt0903624/
+648,Changeling,"Biography, Crime, Drama",141,7.8,2008,Clint Eastwood,Angelina Jolie,Colm Feore,A,$35.74M,"255,994",https://www.imdb.com/title/tt0824747/
+649,Atonement,"Drama, Mystery, Romance",123,7.8,2007,Joe Wright,Keira Knightley,James McAvoy,UA,$50.93M,"278,548",https://www.imdb.com/title/tt0783233/
+650,Drive,"Action, Drama",100,7.8,2011,Nicolas Winding Refn,Ryan Gosling,Carey Mulligan,A,$35.06M,"636,607",https://www.imdb.com/title/tt0780504/
+651,American Gangster,"Biography, Crime, Drama",157,7.8,2007,Ridley Scott,Denzel Washington,Russell Crowe,A,$130.16M,"426,617",https://www.imdb.com/title/tt0765429/
+652,Avatar,"Action, Adventure, Fantasy",162,7.8,2009,James Cameron,Sam Worthington,Zoe Saldana,UA,$760.51M,"1,241,621",https://www.imdb.com/title/tt0499549/
+653,Mr. Nobody,"Drama, Fantasy, Romance",141,7.8,2009,Jaco Van Dormael,Jared Leto,Sarah Polley,R,$0.00M,"233,640",https://www.imdb.com/title/tt0485947/
+654,Apocalypto,"Action, Adventure, Drama",139,7.8,2006,Mel Gibson,Gerardo Taracena,Raoul Max Trujillo,A,$50.87M,"313,336",https://www.imdb.com/title/tt0472043/
+655,The Fall,"Adventure, Drama, Fantasy",117,7.8,2006,Tarsem Singh,Lee Pace,Catinca Untaru,R,$2.28M,"112,731",https://www.imdb.com/title/tt0460791/
+656,Little Miss Sunshine,"Comedy, Drama",101,7.8,2006,Jonathan Dayton,Valerie Faris,Steve Carell,UA,$59.89M,"480,672",https://www.imdb.com/title/tt0449059/
+657,Hot Fuzz,"Action, Comedy, Mystery",121,7.8,2007,Edgar Wright,Simon Pegg,Nick Frost,A,$23.64M,"505,271",https://www.imdb.com/title/tt0425112/
+658,The Curious Case of Benjamin Button,"Drama, Fantasy, Romance",166,7.8,2008,David Fincher,Brad Pitt,Cate Blanchett,UA,$127.51M,"648,931",https://www.imdb.com/title/tt0421715/
+659,Veer-Zaara,"Drama, Family, Musical",192,7.8,2004,Yash Chopra,Shah Rukh Khan,Preity Zinta,U,$2.92M,"53,526",https://www.imdb.com/title/tt0420332/
+660,Pride & Prejudice,"Drama, Romance",129,7.8,2005,Joe Wright,Keira Knightley,Matthew Macfadyen,13,$38.41M,"296,078",https://www.imdb.com/title/tt0414387/
+661,The World's Fastest Indian,"Biography, Drama, Sport",127,7.8,2005,Roger Donaldson,Anthony Hopkins,Diane Ladd,U,$5.13M,"55,339",https://www.imdb.com/title/tt0412080/
+662,Tôkyô goddofâzâzu,"Animation, Adventure, Comedy",90,7.8,2003,Satoshi Kon,Tôru Emori,Yoshiaki Umegaki,UA,$0.13M,"40,601",https://www.imdb.com/title/tt0388473/
+663,Serenity,"Action, Adventure, Sci-Fi",119,7.8,2005,Joss Whedon,Nathan Fillion,Gina Torres,PG-13,$25.51M,"296,597",https://www.imdb.com/title/tt0379786/
+664,Crash,"Crime, Drama, Thriller",112,7.8,2004,Paul Haggis,Don Cheadle,Sandra Bullock,UA,$54.58M,"436,887",https://www.imdb.com/title/tt0375679/
+665,Les choristes,"Comedy, Drama, Music",97,7.8,2004,Christophe Barratier,Gérard Jugnot,François Berléand,PG-13,$3.64M,"62,611",https://www.imdb.com/title/tt0372824/
+666,Walk the Line,"Biography, Drama, Music",136,7.8,2005,Johnny Cash,Elvis Presley,Jerry Lee Lewis,U,$119.52M,"251,704",https://www.imdb.com/title/tt0358273/
+667,The Notebook,"Drama, Romance",123,7.8,2004,Nick Cassavetes,Gena Rowlands,James Garner,A,$81.00M,"571,253",https://www.imdb.com/title/tt0332280/
+668,The Last Samurai,"Action, Drama",154,7.8,2003,Edward Zwick,Tom Cruise,Ken Watanabe,UA,$111.11M,"440,853",https://www.imdb.com/title/tt0325710/
+669,Diarios de motocicleta,"Adventure, Biography, Drama",126,7.8,2004,Walter Salles,Gael García Bernal,Rodrigo de la Serna,U,$16.76M,"101,679",https://www.imdb.com/title/tt0318462/
+670,Lilja 4-ever,"Crime, Drama",109,7.8,2002,Lukas Moodysson,Oksana Akinshina,Artyom Bogucharskiy,R,$0.18M,"46,017",https://www.imdb.com/title/tt0300140/
+671,Sennen joyû,"Animation, Drama, Fantasy",87,7.8,2001,Satoshi Kon,Miyoko Shôji,Shôzô Îzuka,PG,$0.19M,"28,379",https://www.imdb.com/title/tt0291350/
+672,Cowboy Bebop: Tengoku no tobira,"Animation, Action, Crime",115,7.8,2001,Shin'ichirô Watanabe,Tensai Okamura,Hiroyuki Okiura,U,$1.00M,"49,130",https://www.imdb.com/title/tt0275277/
+674,Remember the Titans,"Biography, Drama, Sport",113,7.8,2000,Boaz Yakin,Denzel Washington,Will Patton,U,$115.65M,"216,112",https://www.imdb.com/title/tt0210945/
+675,Todo sobre mi madre,Drama,101,7.8,1999,Pedro Almodóvar,Cecilia Roth,Marisa Paredes,R,$8.26M,"97,325",https://www.imdb.com/title/tt0185125/
+676,Cast Away,"Adventure, Drama, Romance",143,7.8,2000,Robert Zemeckis,Tom Hanks,Helen Hunt,UA,$233.63M,"589,939",https://www.imdb.com/title/tt0162222/
+677,The Insider,"Biography, Drama, Thriller",157,7.8,1999,Michael Mann,Russell Crowe,Al Pacino,UA,$28.97M,"171,809",https://www.imdb.com/title/tt0140352/
+678,October Sky,"Biography, Drama, Family",108,7.8,1999,Joe Johnston,Jake Gyllenhaal,Chris Cooper,PG,$32.48M,"91,651",https://www.imdb.com/title/tt0132477/
+679,Being John Malkovich,"Comedy, Drama, Fantasy",113,7.8,1999,John Malkovich,Spike Jonze,John Cusack,R,$22.86M,"335,845",https://www.imdb.com/title/tt0120601/
+680,Gattaca,"Drama, Sci-Fi, Thriller",106,7.8,1997,Andrew Niccol,Ethan Hawke,Uma Thurman,UA,$12.34M,"304,722",https://www.imdb.com/title/tt0119177/
+681,Hamlet,Drama,242,7.8,1996,Kenneth Branagh,Kenneth Branagh,Julie Christie,PG-13,$4.41M,"38,401",https://www.imdb.com/title/tt0116477/
+682,Breaking the Waves,Drama,159,7.8,1996,Lars von Trier,Emily Watson,Stellan Skarsgård,R,$4.04M,"67,461",https://www.imdb.com/title/tt0115751/
+683,Ed Wood,"Biography, Comedy, Drama",127,7.8,1994,Edward D. Wood Jr.,Tim Burton,Johnny Depp,U,$5.89M,"176,927",https://www.imdb.com/title/tt0109707/
+684,Tombstone,"Biography, Drama, History",130,7.8,1993,George P. Cosmatos,Kevin Jarre,Kurt Russell,UA,$56.51M,"149,587",https://www.imdb.com/title/tt0108358/
+685,The Sandlot,"Comedy, Drama, Family",101,7.8,1993,David Mickey Evans,Tom Guiry,Mike Vitar,U,$32.42M,"92,882",https://www.imdb.com/title/tt0108037/
+686,The Remains of the Day,"Drama, Romance",134,7.8,1993,James Ivory,Anthony Hopkins,Emma Thompson,U,$22.95M,"74,961",https://www.imdb.com/title/tt0107943/
+688,The Fugitive,"Action, Crime, Drama",130,7.8,1993,Andrew Davis,Harrison Ford,Tommy Lee Jones,U,$183.88M,"295,516",https://www.imdb.com/title/tt0106977/
+689,A Bronx Tale,"Crime, Drama",121,7.8,1993,Robert De Niro,Robert De Niro,Chazz Palminteri,R,$17.27M,"142,619",https://www.imdb.com/title/tt0106489/
+690,Batman: Mask of the Phantasm,"Animation, Action, Adventure",76,7.8,1993,Kevin Altieri,Boyd Kirkland,Frank Paur,PG,$5.62M,"51,391",https://www.imdb.com/title/tt0106364/
+691,Boyz n the Hood,"Crime, Drama",112,7.8,1991,John Singleton,Cuba Gooding Jr.,Laurence Fishburne,A,$57.50M,"141,360",https://www.imdb.com/title/tt0101507/
+692,Misery,"Drama, Thriller",107,7.8,1990,Rob Reiner,James Caan,Kathy Bates,A,$61.28M,"212,227",https://www.imdb.com/title/tt0100157/
+693,Awakenings,"Biography, Drama",121,7.8,1990,Penny Marshall,Robert De Niro,Robin Williams,U,$52.10M,"142,107",https://www.imdb.com/title/tt0099077/
+695,Glory,"Biography, Drama, History",122,7.8,1989,Robert Gould Shaw,Edward Zwick,Matthew Broderick,U,$26.83M,"135,579",https://www.imdb.com/title/tt0097441/
+697,Crimes and Misdemeanors,"Comedy, Drama",104,7.8,1989,Woody Allen,Martin Landau,Woody Allen,NA,$18.25M,"58,345",https://www.imdb.com/title/tt0097123/
+698,Back to the Future Part II,"Adventure, Comedy, Sci-Fi",108,7.8,1989,Robert Zemeckis,Michael J. Fox,Christopher Lloyd,U,$118.50M,"531,109",https://www.imdb.com/title/tt0096874/
+699,Mississippi Burning,"Crime, Drama, History",128,7.8,1988,Alan Parker,Gene Hackman,Willem Dafoe,A,$34.60M,"101,355",https://www.imdb.com/title/tt0095647/
+700,Predator,"Action, Adventure, Horror",107,7.8,1987,John McTiernan,Arnold Schwarzenegger,Carl Weathers,A,$59.74M,"422,818",https://www.imdb.com/title/tt0093773/
+701,Ferris Bueller's Day Off,Comedy,103,7.8,1986,John Hughes,Matthew Broderick,Alan Ruck,U,$70.14M,"358,080",https://www.imdb.com/title/tt0091042/
+702,The Breakfast Club,"Comedy, Drama",97,7.8,1985,John Hughes,Emilio Estevez,Judd Nelson,UA,$45.88M,"397,844",https://www.imdb.com/title/tt0088847/
+703,The Killing Fields,"Biography, Drama, History",141,7.8,1984,Pol Pot,Roland Joffé,Sam Waterston,A,$34.70M,"55,878",https://www.imdb.com/title/tt0087553/
+704,Ghostbusters,"Action, Comedy, Fantasy",105,7.8,1984,Ivan Reitman,Bill Murray,Dan Aykroyd,UA,$238.63M,"414,532",https://www.imdb.com/title/tt0087332/
+705,The Right Stuff,"Adventure, Biography, Drama",193,7.8,1983,Philip Kaufman,Sam Shepard,Scott Glenn,UA,$21.50M,"61,864",https://www.imdb.com/title/tt0086197/
+706,The King of Comedy,"Comedy, Crime, Drama",109,7.8,1982,Martin Scorsese,Robert De Niro,Jerry Lewis,U,$2.50M,"104,328",https://www.imdb.com/title/tt0085794/
+707,Kramer vs. Kramer,Drama,105,7.8,1979,Robert Benton,Dustin Hoffman,Meryl Streep,U,$106.26M,"145,801",https://www.imdb.com/title/tt0079417/
+708,All That Jazz,"Drama, Music, Musical",123,7.8,1979,Bob Fosse,Bob Fosse,Roy Scheider,A,$37.82M,"32,278",https://www.imdb.com/title/tt0078754/
+710,Dawn of the Dead,"Horror, Thriller",127,7.8,1978,George A. Romero,David Emge,Ken Foree,A,$5.10M,"121,571",https://www.imdb.com/title/tt0077402/
+711,The Outlaw Josey Wales,Western,135,7.8,1976,Clint Eastwood,Clint Eastwood,Sondra Locke,UA,$31.80M,"74,311",https://www.imdb.com/title/tt0075029/
+713,La montaña sagrada,"Adventure, Drama, Fantasy",114,7.8,1973,Alejandro Jodorowsky,Alejandro Jodorowsky,Horacio Salinas,Not Rated,$0.06M,"43,517",https://www.imdb.com/title/tt0071615/
+714,The Conversation,"Drama, Mystery, Thriller",113,7.8,1974,Francis Ford Coppola,Gene Hackman,John Cazale,U,$4.42M,"112,492",https://www.imdb.com/title/tt0071360/
+715,The Day of the Jackal,"Crime, Drama, Thriller",143,7.8,1973,Fred Zinnemann,Edward Fox,Terence Alexander,A,$16.06M,"41,403",https://www.imdb.com/title/tt0069947/
+716,Le charme discret de la bourgeoisie,Comedy,102,7.8,1972,Luis Buñuel,Fernando Rey,Delphine Seyrig,NA,$0.20M,"43,403",https://www.imdb.com/title/tt0068361/
+717,Cabaret,"Drama, Music, Musical",124,7.8,1972,Bob Fosse,Liza Minnelli,Michael York,A,$42.77M,"55,506",https://www.imdb.com/title/tt0068327/
+719,Willy Wonka & the Chocolate Factory,"Family, Fantasy, Musical",100,7.8,1971,Mel Stuart,Gene Wilder,Jack Albertson,U,$4.00M,"201,948",https://www.imdb.com/title/tt0067992/
+720,Midnight Cowboy,Drama,113,7.8,1969,John Schlesinger,Dustin Hoffman,Jon Voight,A,$44.79M,"111,510",https://www.imdb.com/title/tt0064665/
+721,Night of the Living Dead,"Horror, Thriller",96,7.8,1968,George A. Romero,Duane Jones,Judith O'Dea,A,$0.09M,"129,724",https://www.imdb.com/title/tt0063350/
+722,Guess Who's Coming to Dinner,"Comedy, Drama",108,7.8,1967,Stanley Kramer,Spencer Tracy,Sidney Poitier,NA,$56.70M,"45,652",https://www.imdb.com/title/tt0061735/
+723,Les parapluies de Cherbourg,"Drama, Musical, Romance",91,7.8,1964,Jacques Demy,Catherine Deneuve,Nino Castelnuovo,NA,$0.03M,"27,952",https://www.imdb.com/title/tt0058450/
+724,My Fair Lady,"Drama, Family, Musical",170,7.8,1964,George Cukor,Audrey Hepburn,Rex Harrison,U,$72.00M,"95,934",https://www.imdb.com/title/tt0058385/
+725,Mary Poppins,"Comedy, Family, Fantasy",139,7.8,1964,Robert Stevenson,Julie Andrews,Dick Van Dyke,U,$102.27M,"173,058",https://www.imdb.com/title/tt0058331/
+726,The Innocents,Horror,100,7.8,1961,Jack Clayton,Deborah Kerr,Peter Wyngarde,A,$2.62M,"30,820",https://www.imdb.com/title/tt0055018/
+735,His Girl Friday,"Comedy, Drama, Romance",92,7.8,1940,Howard Hawks,Cary Grant,Rosalind Russell,NA,$0.30M,"59,120",https://www.imdb.com/title/tt0032599/
+737,You Can't Take It with You,"Comedy, Drama, Romance",126,7.8,1938,Frank Capra,Jean Arthur,James Stewart,NA,$4.66M,"26,077",https://www.imdb.com/title/tt0030993/
+740,A Night at the Opera,"Comedy, Music, Musical",96,7.8,1935,Sam Wood,Edmund Goulding,Groucho Marx,NA,$2.54M,"33,104",https://www.imdb.com/title/tt0026778/
+741,Bride of Frankenstein,"Drama, Horror, Sci-Fi",75,7.8,1935,Mary Shelley,James Whale,Boris Karloff,NA,$4.36M,"49,132",https://www.imdb.com/title/tt0026138/
+743,Freaks,"Drama, Horror",64,7.8,1932,Tod Browning,Wallace Ford,Leila Hyams,NA,$0.63M,"46,955",https://www.imdb.com/title/tt0022913/
+746,Deadpool 2,"Action, Adventure, Comedy",119,7.7,2018,David Leitch,Ryan Reynolds,Josh Brolin,R,$324.59M,"577,652",https://www.imdb.com/title/tt5463162/
+748,Wind River,"Crime, Drama, Mystery",107,7.7,2017,Taylor Sheridan,Elizabeth Olsen,Jeremy Renner,R,$33.80M,"251,291",https://www.imdb.com/title/tt5362988/
+749,Forushande,Drama,124,7.7,2016,Asghar Farhadi,Shahab Hosseini,Taraneh Alidoosti,UA,$2.40M,"60,816",https://www.imdb.com/title/tt5186714/
+750,Get Out,"Horror, Mystery, Thriller",104,7.7,2017,Jordan Peele,Daniel Kaluuya,Allison Williams,15+,$176.04M,"602,115",https://www.imdb.com/title/tt5052448/
+751,Mission: Impossible - Fallout,"Action, Adventure, Thriller",147,7.7,2018,Christopher McQuarrie,Tom Cruise,Henry Cavill,U/A,$220.16M,"331,923",https://www.imdb.com/title/tt4912910/
+754,Kubo and the Two Strings,"Animation, Action, Adventure",101,7.7,2016,Travis Knight,Charlize Theron,Art Parkinson,U,$48.02M,"129,538",https://www.imdb.com/title/tt4302938/
+755,En man som heter Ove,"Comedy, Drama, Romance",116,7.7,2015,Hannes Holm,Rolf Lassgård,Bahar Pars,PG-13,$3.36M,"55,831",https://www.imdb.com/title/tt4080728/
+756,The Breadwinner,"Animation, Drama, Family",94,7.7,2017,Nora Twomey,Saara Chaudry,Soma Chhaya,U,$0.31M,"25,713",https://www.imdb.com/title/tt3901826/
+757,Omoide no Marnie,"Animation, Drama, Family",103,7.7,2014,Hiromasa Yonebayashi,Sara Takatsuki,Kasumi Arimura,U,$0.77M,"40,997",https://www.imdb.com/title/tt3398268/
+758,The Theory of Everything,"Biography, Drama, Romance",123,7.7,2014,Stephen Hawking,James Marsh,Eddie Redmayne,U,$35.89M,"450,226",https://www.imdb.com/title/tt2980516/
+759,Kingsman: The Secret Service,"Action, Adventure, Comedy",129,7.7,2014,Matthew Vaughn,Colin Firth,Taron Egerton,A,$128.26M,"665,247",https://www.imdb.com/title/tt2802144/
+760,The Fault in Our Stars,"Drama, Romance",126,7.7,2014,Josh Boone,Shailene Woodley,Ansel Elgort,UA,$124.87M,"376,879",https://www.imdb.com/title/tt2582846/
+761,Me and Earl and the Dying Girl,"Comedy, Drama, Romance",105,7.7,2015,Alfonso Gomez-Rejon,Thomas Mann,RJ Cyler,PG-13,$6.74M,"132,318",https://www.imdb.com/title/tt2582496/
+762,Birdman or (The Unexpected Virtue of Ignorance),"Comedy, Drama",119,7.7,2014,Alejandro G. Iñárritu,Michael Keaton,Zach Galifianakis,A,$42.34M,"628,451",https://www.imdb.com/title/tt2562232/
+763,Le passé,"Drama, Mystery",130,7.7,2013,Asghar Farhadi,Bérénice Bejo,Tahar Rahim,PG-13,$1.33M,"49,189",https://www.imdb.com/title/tt2404461/
+764,La grande bellezza,Drama,141,7.7,2013,Paolo Sorrentino,Toni Servillo,Carlo Verdone,NA,$2.85M,"91,209",https://www.imdb.com/title/tt2358891/
+765,Ma vie de Courgette,"Animation, Comedy, Drama",66,7.7,2016,Claude Barras,Gaspard Schlatter,Sixtine Murat,PG-13,$0.29M,"25,773",https://www.imdb.com/title/tt2321405/
+766,La vie d'Adèle,"Drama, Romance",180,7.7,2013,Abdellatif Kechiche,Léa Seydoux,Adèle Exarchopoulos,A,$2.20M,"152,818",https://www.imdb.com/title/tt2278871/
+767,The Broken Circle Breakdown,"Drama, Music, Romance",111,7.7,2012,Felix van Groeningen,Veerle Baetens,Johan Heldenbergh,NA,$0.18M,"41,370",https://www.imdb.com/title/tt2024519/
+768,Kaze tachinu,"Animation, Biography, Drama",126,7.7,2013,Hayao Miyazaki,Hideaki Anno,Hidetoshi Nishijima,Not Rated,$5.21M,"86,330",https://www.imdb.com/title/tt2013293/
+769,Toy Story 4,"Animation, Adventure, Comedy",100,7.7,2019,Josh Cooley,Tom Hanks,Tim Allen,U,$434.04M,"249,465",https://www.imdb.com/title/tt1979376/
+770,Nebraska,"Adventure, Comedy, Drama",115,7.7,2013,Alexander Payne,Bruce Dern,Will Forte,UA,$17.65M,"118,701",https://www.imdb.com/title/tt1821549/
+771,Wreck-It Ralph,"Animation, Adventure, Comedy",101,7.7,2012,Rich Moore,John C. Reilly,Jack McBrayer,U,$189.42M,"422,117",https://www.imdb.com/title/tt1772341/
+772,Le Petit Prince,"Animation, Adventure, Drama",108,7.7,2015,Mark Osborne,Jeff Bridges,Mackenzie Foy,PG,$1.34M,"62,505",https://www.imdb.com/title/tt1754656/
+773,Detachment,Drama,98,7.7,2011,Tony Kaye,Adrien Brody,Christina Hendricks,NA,$0.07M,"86,504",https://www.imdb.com/title/tt1683526/
+774,Midnight in Paris,"Comedy, Fantasy, Romance",94,7.7,2011,Woody Allen,Owen Wilson,Rachel McAdams,PG-13,$56.82M,"423,790",https://www.imdb.com/title/tt1605783/
+776,Ajeossi,"Action, Crime, Drama",119,7.7,2010,Jeong-beom Lee,Won Bin,Kim Sae-ron,7,$0.01M,"70,050",https://www.imdb.com/title/tt1527788/
+777,The Lego Movie,"Animation, Action, Adventure",100,7.7,2014,Phil Lord,Christopher Miller,Chris Pratt,U,$257.76M,"355,104",https://www.imdb.com/title/tt1490017/
+778,Gravity,"Drama, Sci-Fi, Thriller",91,7.7,2013,Alfonso Cuarón,Sandra Bullock,George Clooney,UA,$274.09M,"823,692",https://www.imdb.com/title/tt1454468/
+779,Star Trek Into Darkness,"Action, Adventure, Sci-Fi",132,7.7,2013,J.J. Abrams,Chris Pine,Zachary Quinto,UA,$228.78M,"483,767",https://www.imdb.com/title/tt1408101/
+780,Beasts of No Nation,"Drama, War",137,7.7,2015,Cary Joji Fukunaga,Abraham Attah,Emmanuel Affadzi,NA,$0.08M,"81,762",https://www.imdb.com/title/tt1365050/
+781,X: First Class,"Action, Adventure, Sci-Fi",131,7.7,2011,Matthew Vaughn,James McAvoy,Michael Fassbender,UA,$146.41M,"691,955",https://www.imdb.com/title/tt1270798/
+782,The Hangover,Comedy,100,7.7,2009,Todd Phillips,Zach Galifianakis,Bradley Cooper,UA,$277.32M,"782,835",https://www.imdb.com/title/tt1119646/
+784,Silver Linings Playbook,"Comedy, Drama, Romance",122,7.7,2012,David O. Russell,Bradley Cooper,Jennifer Lawrence,A,$132.09M,"708,172",https://www.imdb.com/title/tt1045658/
+786,Argo,"Biography, Drama, Thriller",120,7.7,2012,Ben Affleck,Ben Affleck,Bryan Cranston,A,$136.03M,"614,094",https://www.imdb.com/title/tt1024648/
+787,(500) Days of Summer,"Comedy, Drama, Romance",95,7.7,2009,Marc Webb,Zooey Deschanel,Joseph Gordon-Levitt,UA,$32.39M,"514,675",https://www.imdb.com/title/tt1022603/
+788,Harry Potter and the Deathly Hallows: Part 1,"Adventure, Family, Fantasy",146,7.7,2010,David Yates,Daniel Radcliffe,Emma Watson,UA,$295.98M,"545,652",https://www.imdb.com/title/tt0926084/
+789,The Boy in the Striped Pajamas,"Drama, War",94,7.7,2008,Mark Herman,Asa Butterfield,David Thewlis,PG-13,$9.03M,"219,169",https://www.imdb.com/title/tt0914798/
+790,Auf der anderen Seite,Drama,122,7.7,2007,Fatih Akin,Baki Davrak,Gürsoy Gemec,NA,$0.74M,"32,349",https://www.imdb.com/title/tt0880502/
+791,Frost/Nixon,"Biography, Drama, History",122,7.7,2008,David Frost,Richard Nixon,Ron Howard,U,$18.59M,"108,569",https://www.imdb.com/title/tt0870111/
+792,Papurika,"Animation, Drama, Fantasy",90,7.7,2006,Satoshi Kon,Megumi Hayashibara,Tôru Emori,U,$0.88M,"83,835",https://www.imdb.com/title/tt0851578/
+793,Flipped,"Comedy, Drama, Romance",90,7.7,2010,Rob Reiner,Madeline Carroll,Callan McAuliffe,PG,$1.75M,"90,442",https://www.imdb.com/title/tt0817177/
+795,This Is England,"Crime, Drama",101,7.7,2006,Shane Meadows,Thomas Turgoose,Stephen Graham,A,$0.33M,"122,756",https://www.imdb.com/title/tt0480025/
+796,Ex Machina,"Drama, Sci-Fi, Thriller",108,7.7,2014,Alex Garland,Alicia Vikander,Domhnall Gleeson,UA,$25.44M,"543,340",https://www.imdb.com/title/tt0470752/
+797,Efter brylluppet,Drama,120,7.7,2006,Susanne Bier,Mads Mikkelsen,Sidse Babett Knudsen,R,$0.41M,"34,975",https://www.imdb.com/title/tt0457655/
+798,Zodiac,"Crime, Drama, Mystery",157,7.7,2007,David Fincher,Jake Gyllenhaal,Robert Downey Jr.,UA,$33.08M,"539,571",https://www.imdb.com/title/tt0443706/
+799,Lucky Number Slevin,"Crime, Drama, Thriller",110,7.7,2006,Paul McGuigan,Josh Hartnett,Ben Kingsley,R,$22.49M,"313,874",https://www.imdb.com/title/tt0425210/
+800,Joyeux Noël,"Drama, History, Music",116,7.7,2005,Christian Carion,Diane Kruger,Benno Fürmann,PG-13,$1.05M,"29,951",https://www.imdb.com/title/tt0424205/
+801,Adams æbler,"Comedy, Crime, Drama",94,7.7,2005,Anders Thomas Jensen,Ulrich Thomsen,Mads Mikkelsen,R,$0.00M,"51,111",https://www.imdb.com/title/tt0418455/
+802,Tangled,"Animation, Adventure, Comedy",100,7.7,2010,Nathan Greno,Byron Howard,Mandy Moore,U,$200.82M,"452,057",https://www.imdb.com/title/tt0398286/
+803,Zwartboek,"Drama, Thriller, War",145,7.7,2006,Paul Verhoeven,Carice van Houten,Sebastian Koch,A,$4.40M,"77,241",https://www.imdb.com/title/tt0389557/
+804,Brokeback Mountain,"Drama, Romance",134,7.7,2005,Ang Lee,Jake Gyllenhaal,Heath Ledger,A,$83.04M,"357,063",https://www.imdb.com/title/tt0388795/
+805,3:10 to Yuma,"Action, Crime, Drama",122,7.7,2007,James Mangold,Russell Crowe,Christian Bale,A,$53.61M,"312,184",https://www.imdb.com/title/tt0381849/
+806,Kung fu,"Action, Comedy, Fantasy",99,7.7,2004,Stephen Chow,Stephen Chow,Wah Yuen,UA,$17.11M,"140,322",https://www.imdb.com/title/tt0373074/
+807,The Bourne Supremacy,"Action, Mystery, Thriller",108,7.7,2004,Paul Greengrass,Matt Damon,Franka Potente,A,$176.24M,"463,849",https://www.imdb.com/title/tt0372183/
+808,The Machinist,"Drama, Thriller",101,7.7,2004,Brad Anderson,Christian Bale,Jennifer Jason Leigh,R,$1.08M,"390,301",https://www.imdb.com/title/tt0361862/
+809,Ray,"Biography, Drama, Music",152,7.7,2004,Ray Charles,Taylor Hackford,Jamie Foxx,A,$75.33M,"148,550",https://www.imdb.com/title/tt0350258/
+810,Ondskan,Drama,113,7.7,2003,Mikael Håfström,Andreas Wilson,Henrik Lundström,NA,$0.02M,"38,960",https://www.imdb.com/title/tt0338309/
+811,Lost in Translation,"Comedy, Drama",102,7.7,2003,Sofia Coppola,Bill Murray,Scarlett Johansson,UA,$44.59M,"454,166",https://www.imdb.com/title/tt0335266/
+812,Harry Potter and the Goblet of Fire,"Adventure, Family, Fantasy",157,7.7,2005,Mike Newell,Daniel Radcliffe,Emma Watson,UA,$290.01M,"622,704",https://www.imdb.com/title/tt0330373/
+813,Man on Fire,"Action, Crime, Drama",146,7.7,2004,Tony Scott,Denzel Washington,Christopher Walken,UA,$77.91M,"363,360",https://www.imdb.com/title/tt0328107/
+814,Coraline,"Animation, Drama, Family",100,7.7,2009,Henry Selick,Dakota Fanning,Teri Hatcher,U,$75.29M,"229,156",https://www.imdb.com/title/tt0327597/
+815,The Magdalene Sisters,Drama,114,7.7,2002,Peter Mullan,Eileen Walsh,Dorothy Duffy,R,$4.89M,"27,426",https://www.imdb.com/title/tt0318411/
+816,Finding Neverland,"Biography, Drama, Family",106,7.7,2004,J.M. Barrie,Marc Forster,Johnny Depp,U,$51.68M,"206,920",https://www.imdb.com/title/tt0308644/
+817,Good Bye Lenin!,"Comedy, Drama, Romance",121,7.7,2003,Wolfgang Becker,Daniel Brühl,Katrin Sass,R,$4.06M,"146,604",https://www.imdb.com/title/tt0301357/
+818,In America,Drama,105,7.7,2002,Jim Sheridan,Paddy Considine,Samantha Morton,PG-13,$15.54M,"43,304",https://www.imdb.com/title/tt0298845/
+819,Les triplettes de Belleville,"Animation, Comedy, Drama",80,7.7,2003,Sylvain Chomet,Michèle Caucheteux,Jean-Claude Donda,PG-13,$7.00M,"54,693",https://www.imdb.com/title/tt0286244/
+820,Adaptation.,"Comedy, Drama",115,7.7,2002,Susan Orlean,Spike Jonze,Nicolas Cage,R,$22.25M,"193,265",https://www.imdb.com/title/tt0268126/
+821,Black Hawk Down,"Action, Drama, History",144,7.7,2001,Ridley Scott,Josh Hartnett,Ewan McGregor,A,$108.64M,"396,537",https://www.imdb.com/title/tt0265086/
+822,Road to Perdition,"Crime, Drama, Thriller",117,7.7,2002,Sam Mendes,Tom Hanks,Tyler Hoechlin,A,$104.45M,"268,553",https://www.imdb.com/title/tt0257044/
+823,Das Experiment,"Drama, Thriller",120,7.7,2001,Oliver Hirschbiegel,Moritz Bleibtreu,Christian Berkel,R,$0.14M,"94,100",https://www.imdb.com/title/tt0250258/
+824,Billy Elliot,"Drama, Music",110,7.7,2000,Stephen Daldry,Jamie Bell,Julie Walters,UA,$22.00M,"135,430",https://www.imdb.com/title/tt0249462/
+825,Hedwig and the Angry Inch,"Comedy, Drama, Music",95,7.7,2001,John Cameron Mitchell,John Cameron Mitchell,Miriam Shor,R,$3.03M,"35,936",https://www.imdb.com/title/tt0248845/
+826,The Count of Monte Cristo,"Action, Adventure, Drama",131,7.7,2002,Kevin Reynolds,Jim Caviezel,Guy Pearce,UA,$54.23M,"138,692",https://www.imdb.com/title/tt0245844/
+827,Y tu mamá también,Drama,106,7.7,2001,Alfonso Cuarón,Maribel Verdú,Gael García Bernal,A,$13.62M,"123,440",https://www.imdb.com/title/tt0245574/
+828,Waking Life,"Animation, Drama, Fantasy",99,7.7,2001,Richard Linklater,Ethan Hawke,Trevor Jack Brooks,R,$2.89M,"64,508",https://www.imdb.com/title/tt0243017/
+829,Ocean's Eleven,"Crime, Thriller",116,7.7,2001,Steven Soderbergh,George Clooney,Brad Pitt,UA,$183.42M,"572,879",https://www.imdb.com/title/tt0240772/
+830,"O Brother, Where Art Thou?","Adventure, Comedy, Crime",107,7.7,2000,Joel Coen,Ethan Coen,George Clooney,U,$45.51M,"312,094",https://www.imdb.com/title/tt0190590/
+831,Minority Report,"Action, Crime, Mystery",145,7.7,2002,Steven Spielberg,Tom Cruise,Colin Farrell,A,$132.07M,"550,796",https://www.imdb.com/title/tt0181689/
+832,"South Park: Bigger, Longer & Uncut","Animation, Comedy, Fantasy",81,7.7,1999,Trey Parker,Trey Parker,Matt Stone,A,$52.04M,"205,234",https://www.imdb.com/title/tt0158983/
+833,Office Space,Comedy,89,7.7,1999,Mike Judge,Ron Livingston,Jennifer Aniston,R,$10.82M,"267,363",https://www.imdb.com/title/tt0151804/
+834,Happiness,"Comedy, Drama",134,7.7,1998,Todd Solondz,Jane Adams,Jon Lovitz,Not Rated,$2.81M,"70,710",https://www.imdb.com/title/tt0147612/
+835,The Boondock Saints,"Action, Thriller",108,7.7,1999,Troy Duffy,Willem Dafoe,Sean Patrick Flanery,A,$0.03M,"239,859",https://www.imdb.com/title/tt0144117/
+836,Training Day,"Action, Crime, Drama",122,7.7,2001,Antoine Fuqua,Denzel Washington,Ethan Hawke,A,$76.63M,"435,609",https://www.imdb.com/title/tt0139654/
+837,Lola rennt,"Action, Crime, Thriller",81,7.7,1998,Tom Tykwer,Franka Potente,Moritz Bleibtreu,UA,$7.27M,"199,331",https://www.imdb.com/title/tt0130827/
+838,Abre los ojos,"Drama, Mystery, Sci-Fi",119,7.7,1997,Alejandro Amenábar,Eduardo Noriega,Penélope Cruz,U,$0.37M,"69,669",https://www.imdb.com/title/tt0125659/
+839,Ta'm e guilass,Drama,95,7.7,1997,Abbas Kiarostami,Homayoun Ershadi,Abdolrahman Bagheri,NA,$0.31M,"31,455",https://www.imdb.com/title/tt0120265/
+840,As Good as It Gets,"Comedy, Drama, Romance",139,7.7,1997,James L. Brooks,Jack Nicholson,Helen Hunt,A,$148.48M,"299,078",https://www.imdb.com/title/tt0119822/
+841,Hana-bi,"Crime, Drama, Romance",103,7.7,1997,Takeshi Kitano,Takeshi Kitano,Kayoko Kishimoto,NA,$0.23M,"30,915",https://www.imdb.com/title/tt0119250/
+842,The Game,"Drama, Mystery, Thriller",129,7.7,1997,David Fincher,Michael Douglas,Deborah Kara Unger,UA,$48.32M,"395,792",https://www.imdb.com/title/tt0119174/
+843,Donnie Brasco,"Biography, Crime, Drama",127,7.7,1997,Mike Newell,Al Pacino,Johnny Depp,A,$41.91M,"308,750",https://www.imdb.com/title/tt0119008/
+844,Chun gwong cha sit,"Drama, Romance",96,7.7,1997,Kar-Wai Wong,Leslie Cheung,Tony Chiu-Wai Leung,NA,$0.19M,"29,887",https://www.imdb.com/title/tt0118845/
+845,Shine,"Biography, Drama, Music",105,7.7,1996,Scott Hicks,Geoffrey Rush,Armin Mueller-Stahl,Not Rated,$35.81M,"54,495",https://www.imdb.com/title/tt0117631/
+846,Primal Fear,"Crime, Drama, Mystery",129,7.7,1996,Gregory Hoblit,Richard Gere,Laura Linney,A,$56.12M,"217,467",https://www.imdb.com/title/tt0117381/
+847,Sense and Sensibility,"Drama, Romance",136,7.7,1995,Ang Lee,Emma Thompson,Kate Winslet,U,$43.18M,"116,763",https://www.imdb.com/title/tt0114388/
+848,Apollo 13,"Adventure, Drama, History",140,7.7,1995,Ron Howard,Tom Hanks,Bill Paxton,U,$173.84M,"295,454",https://www.imdb.com/title/tt0112384/
+849,Il postino,"Biography, Comedy, Drama",108,7.7,1994,Michael Radford,Massimo Troisi,Massimo Troisi,Not Rated,$21.85M,"36,781",https://www.imdb.com/title/tt0110877/
+850,Clerks,Comedy,92,7.7,1994,Kevin Smith,Brian O'Halloran,Jeff Anderson,U,$3.15M,"223,469",https://www.imdb.com/title/tt0109445/
+851,What's Eating Gilbert Grape,Drama,118,7.7,1993,Lasse Hallström,Johnny Depp,Leonardo DiCaprio,U,$9.17M,"237,971",https://www.imdb.com/title/tt0108550/
+852,Short Cuts,"Comedy, Drama",188,7.7,1993,Robert Altman,Andie MacDowell,Julianne Moore,R,$6.11M,"45,224",https://www.imdb.com/title/tt0108122/
+853,Philadelphia,Drama,125,7.7,1993,Jonathan Demme,Tom Hanks,Denzel Washington,UA,$77.32M,"242,520",https://www.imdb.com/title/tt0107818/
+854,Naked,"Comedy, Drama",131,7.7,1993,Mike Leigh,David Thewlis,Lesley Sharp,NA,$1.77M,"39,873",https://www.imdb.com/title/tt0107653/
+855,The Muppet Christmas Carol,"Comedy, Drama, Family",85,7.7,1992,Brian Henson,Michael Caine,Dave Goelz,NA,$27.28M,"58,517",https://www.imdb.com/title/tt0104940/
+856,Malcolm X,"Biography, Drama, History",202,7.7,1992,Spike Lee,Denzel Washington,Angela Bassett,U,$48.17M,"95,117",https://www.imdb.com/title/tt0104797/
+857,The Last of the Mohicans,"Action, Adventure, Drama",112,7.7,1992,Michael Mann,Daniel Day-Lewis,Madeleine Stowe,UA,$75.51M,"170,780",https://www.imdb.com/title/tt0104691/
+860,Glengarry Glen Ross,"Crime, Drama, Mystery",100,7.7,1992,James Foley,Al Pacino,Jack Lemmon,R,$10.73M,"106,013",https://www.imdb.com/title/tt0104348/
+861,A Few Good Men,"Drama, Thriller",138,7.7,1992,Rob Reiner,Tom Cruise,Jack Nicholson,U,$141.34M,"264,706",https://www.imdb.com/title/tt0104257/
+862,Night on Earth,"Comedy, Drama",129,7.7,1991,Jim Jarmusch,Winona Ryder,Gena Rowlands,R,$2.02M,"61,046",https://www.imdb.com/title/tt0102536/
+863,Fried Green Tomatoes,Drama,130,7.7,1991,Jon Avnet,Kathy Bates,Jessica Tandy,U,$82.42M,"75,459",https://www.imdb.com/title/tt0101921/
+864,La double vie de Véronique,"Drama, Fantasy, Music",98,7.7,1991,Krzysztof Kieslowski,Irène Jacob,Wladyslaw Kowalski,R,$2.00M,"49,068",https://www.imdb.com/title/tt0101765/
+865,Yume,"Drama, Fantasy",119,7.7,1990,Akira Kurosawa,Ishirô Honda,Akira Terao,NA,$1.96M,"26,728",https://www.imdb.com/title/tt0100998/
+866,Miller's Crossing,"Crime, Drama, Thriller",115,7.7,1990,Joel Coen,Ethan Coen,Gabriel Byrne,NA,$5.08M,"135,866",https://www.imdb.com/title/tt0100150/
+867,Home Alone,"Comedy, Family",103,7.7,1990,Chris Columbus,Macaulay Culkin,Joe Pesci,U,$285.76M,"564,335",https://www.imdb.com/title/tt0099785/
+868,When Harry Met Sally...,"Comedy, Drama, Romance",95,7.7,1989,Rob Reiner,Billy Crystal,Meg Ryan,UA,$92.82M,"220,728",https://www.imdb.com/title/tt0098635/
+869,Who Framed Roger Rabbit,"Animation, Adventure, Comedy",104,7.7,1988,Robert Zemeckis,Bob Hoskins,Christopher Lloyd,U,$156.45M,"201,883",https://www.imdb.com/title/tt0096438/
+871,The Last Emperor,"Biography, Drama, History",163,7.7,1987,Bernardo Bertolucci,John Lone,Joan Chen,U,$43.98M,"103,819",https://www.imdb.com/title/tt0093389/
+872,Evil Dead II,"Comedy, Horror",84,7.7,1987,Sam Raimi,Bruce Campbell,Sarah Berry,A,$5.92M,"165,517",https://www.imdb.com/title/tt0092991/
+873,Empire of the Sun,"Drama, History, War",153,7.7,1987,Steven Spielberg,Christian Bale,John Malkovich,U,$22.24M,"126,324",https://www.imdb.com/title/tt0092965/
+874,Der Name der Rose,"Drama, Mystery, Thriller",130,7.7,1986,Jean-Jacques Annaud,Sean Connery,Christian Slater,UA,$7.15M,"109,293",https://www.imdb.com/title/tt0091605/
+875,Down by Law,"Comedy, Crime, Drama",107,7.7,1986,Jim Jarmusch,Tom Waits,John Lurie,NA,$1.44M,"51,967",https://www.imdb.com/title/tt0090967/
+876,Blue Velvet,"Crime, Drama, Mystery",120,7.7,1986,David Lynch,Isabella Rossellini,Kyle MacLachlan,A,$8.55M,"199,818",https://www.imdb.com/title/tt0090756/
+877,The Purple Rose of Cairo,"Comedy, Fantasy, Romance",82,7.7,1985,Woody Allen,Mia Farrow,Jeff Daniels,U,$10.63M,"51,994",https://www.imdb.com/title/tt0089853/
+878,The Goonies,"Adventure, Comedy, Family",114,7.7,1985,Richard Donner,Sean Astin,Josh Brolin,U,$61.50M,"273,739",https://www.imdb.com/title/tt0089218/
+879,The Color Purple,Drama,154,7.7,1985,Steven Spielberg,Danny Glover,Whoopi Goldberg,U,$98.47M,"87,377",https://www.imdb.com/title/tt0088939/
+880,Zelig,Comedy,79,7.7,1983,Woody Allen,Woody Allen,Mia Farrow,NA,$11.80M,"42,338",https://www.imdb.com/title/tt0086637/
+881,The Verdict,Drama,129,7.7,1982,Sidney Lumet,Paul Newman,Charlotte Rampling,U,$54.00M,"40,864",https://www.imdb.com/title/tt0084855/
+882,Star Trek II: The Wrath of Khan,"Action, Adventure, Sci-Fi",113,7.7,1982,Nicholas Meyer,William Shatner,Leonard Nimoy,U,$78.91M,"122,169",https://www.imdb.com/title/tt0084726/
+883,First Blood,"Action, Adventure, Thriller",93,7.7,1982,Ted Kotcheff,Sylvester Stallone,Brian Dennehy,A,$47.21M,"252,911",https://www.imdb.com/title/tt0083944/
+884,Ordinary People,Drama,124,7.7,1980,Robert Redford,Donald Sutherland,Mary Tyler Moore,U,$54.80M,"52,634",https://www.imdb.com/title/tt0081283/
+885,Airplane!,Comedy,88,7.7,1980,Jim Abrahams,David Zucker,Jerry Zucker,U,$83.40M,"239,605",https://www.imdb.com/title/tt0080339/
+886,Halloween,"Horror, Thriller",91,7.7,1978,John Carpenter,Donald Pleasence,Jamie Lee Curtis,A,$47.00M,"279,810",https://www.imdb.com/title/tt0077651/
+887,Nashville,"Comedy, Drama, Music",160,7.7,1975,Robert Altman,Keith Carradine,Karen Black,NA,$14.82M,"26,620",https://www.imdb.com/title/tt0073440/
+889,Blazing Saddles,"Comedy, Western",93,7.7,1974,Mel Brooks,Cleavon Little,Gene Wilder,A,$119.50M,"140,142",https://www.imdb.com/title/tt0071230/
+890,Serpico,"Biography, Crime, Drama",130,7.7,1973,Frank Serpico,Sidney Lumet,Al Pacino,A,$29.80M,"123,787",https://www.imdb.com/title/tt0070666/
+891,La planète sauvage,"Animation, Sci-Fi",72,7.7,1973,René Laloux,Barry Bostwick,Jennifer Drake,U,$0.19M,"31,800",https://www.imdb.com/title/tt0070544/
+893,Deliverance,"Adventure, Drama, Thriller",109,7.7,1972,John Boorman,Jon Voight,Burt Reynolds,U,$7.06M,"110,065",https://www.imdb.com/title/tt0068473/
+894,The French Connection,"Action, Crime, Drama",104,7.7,1971,William Friedkin,Gene Hackman,Roy Scheider,A,$15.63M,"123,429",https://www.imdb.com/title/tt0067116/
+895,Dirty Harry,"Action, Crime, Thriller",102,7.7,1971,Don Siegel,Clint Eastwood,Clint Eastwood,A,$35.90M,"157,296",https://www.imdb.com/title/tt0066999/
+896,Wait Until Dark,Thriller,108,7.7,1967,Terence Young,Audrey Hepburn,Alan Arkin,A,$17.55M,"31,128",https://www.imdb.com/title/tt0062467/
+897,The Dirty Dozen,"Action, Adventure, War",150,7.7,1967,Robert Aldrich,Lee Marvin,Ernest Borgnine,U,$45.30M,"74,038",https://www.imdb.com/title/tt0061578/
+899,Belle de jour,"Drama, Romance",100,7.7,1967,Luis Buñuel,Catherine Deneuve,Jean Sorel,A,$0.03M,"45,149",https://www.imdb.com/title/tt0061395/
+900,A Man for All Seasons,"Biography, Drama, History",120,7.7,1966,Fred Zinnemann,Paul Scofield,Wendy Hiller,U,$28.35M,"34,848",https://www.imdb.com/title/tt0060665/
+902,Goldfinger,"Action, Adventure, Thriller",110,7.7,1964,Guy Hamilton,Sean Connery,Gert Fröbe,A,$51.08M,"191,198",https://www.imdb.com/title/tt0058150/
+903,The Longest Day,"Action, Drama, History",178,7.7,1962,Ken Annakin,Andrew Marton,Gerd Oswald,U,$39.10M,"56,229",https://www.imdb.com/title/tt0056197/
+906,The Magnificent Seven,"Action, Adventure, Western",128,7.7,1960,John Sturges,Yul Brynner,Steve McQueen,NA,$4.91M,"95,430",https://www.imdb.com/title/tt0054047/
+907,À bout de souffle,"Crime, Drama",90,7.7,1960,Jean-Luc Godard,Jean-Paul Belmondo,Jean Seberg,U,$0.34M,"82,219",https://www.imdb.com/title/tt0053472/
+909,The Caine Mutiny,"Drama, War",124,7.7,1954,Edward Dmytryk,Humphrey Bogart,José Ferrer,U,$21.75M,"27,976",https://www.imdb.com/title/tt0046816/
+910,The Quiet Man,"Comedy, Drama, Romance",129,7.7,1952,John Ford,John Wayne,Maureen O'Hara,NA,$10.55M,"39,096",https://www.imdb.com/title/tt0045061/
+911,The African Queen,"Adventure, Drama, Romance",105,7.7,1951,John Huston,Humphrey Bogart,Katharine Hepburn,U,$0.54M,"79,174",https://www.imdb.com/title/tt0043265/
+913,Fantasia,"Animation, Family, Fantasy",125,7.7,1940,James Algar,Samuel Armstrong,Ford Beebe Jr.,U,$76.41M,"97,014",https://www.imdb.com/title/tt0032455/
+917,Searching,"Drama, Horror, Mystery",102,7.6,2018,Aneesh Chaganty,John Cho,Debra Messing,U/A,$26.02M,"162,881",https://www.imdb.com/title/tt7668870/
+918,Once Upon a Time... in Hollywood,"Comedy, Drama",161,7.6,2019,Quentin Tarantino,Leonardo DiCaprio,Brad Pitt,A,$142.50M,"726,532",https://www.imdb.com/title/tt7131622/
+919,Guardians of the Galaxy Vol. 2,"Action, Adventure, Comedy",136,7.6,2017,James Gunn,Chris Pratt,Zoe Saldana,UA,$389.81M,"675,764",https://www.imdb.com/title/tt3896198/
+920,Bridge of Spies,"Drama, History, Thriller",142,7.6,2015,Steven Spielberg,Tom Hanks,Mark Rylance,UA,$72.31M,"311,315",https://www.imdb.com/title/tt3682448/
+921,Moana,"Animation, Adventure, Comedy",107,7.6,2016,Ron Clements,John Musker,Don Hall,U,$248.76M,"334,173",https://www.imdb.com/title/tt3521164/
+922,What We Do in the Shadows,"Comedy, Horror",86,7.6,2014,Jemaine Clement,Taika Waititi,Jemaine Clement,R,$3.33M,"184,464",https://www.imdb.com/title/tt3416742/
+923,Sicario,"Action, Crime, Drama",121,7.6,2015,Denis Villeneuve,Emily Blunt,Josh Brolin,A,$46.89M,"428,384",https://www.imdb.com/title/tt3397884/
+924,Creed,"Action, Drama, Sport",133,7.6,2015,Ryan Coogler,Michael B. Jordan,Sylvester Stallone,UA,$109.77M,"273,907",https://www.imdb.com/title/tt3076658/
+925,Leviafan,"Crime, Drama",140,7.6,2014,Andrey Zvyagintsev,Aleksey Serebryakov,Elena Lyadova,R,$1.09M,"53,829",https://www.imdb.com/title/tt2802154/
+926,Hell or High Water,"Crime, Drama, Thriller",102,7.6,2016,David Mackenzie,Chris Pine,Ben Foster,R,$26.86M,"231,137",https://www.imdb.com/title/tt2582782/
+927,Philomena,"Biography, Comedy, Drama",98,7.6,2013,Stephen Frears,Judi Dench,Steve Coogan,PG-13,$37.71M,"100,469",https://www.imdb.com/title/tt2431286/
+928,Dawn of the Planet of the Apes,"Action, Adventure, Drama",130,7.6,2014,Matt Reeves,Gary Oldman,Keri Russell,UA,$208.55M,"441,716",https://www.imdb.com/title/tt2103281/
+929,Serbuan maut,"Action, Crime, Thriller",101,7.6,2011,Gareth Evans,Iko Uwais,Ananda George,A,$4.11M,"205,281",https://www.imdb.com/title/tt1899353/
+930,End of Watch,"Action, Adventure, Crime",109,7.6,2012,David Ayer,Jake Gyllenhaal,Michael Peña,A,$41.00M,"249,154",https://www.imdb.com/title/tt1855199/
+931,A Star Is Born,"Drama, Music, Romance",136,7.6,2018,Bradley Cooper,Lady Gaga,Bradley Cooper,A,$215.29M,"382,463",https://www.imdb.com/title/tt1517451/
+932,True Grit,"Drama, Western",110,7.6,2010,Ethan Coen,Joel Coen,Jeff Bridges,16,$171.24M,"339,426",https://www.imdb.com/title/tt1403865/
+933,Despicable Me,"Animation, Adventure, Comedy",95,7.6,2010,Pierre Coffin,Chris Renaud,Steve Carell,U,$251.51M,"546,549",https://www.imdb.com/title/tt1323594/
+934,50/50,"Comedy, Drama, Romance",100,7.6,2011,Jonathan Levine,Joseph Gordon-Levitt,Seth Rogen,18,$35.01M,"330,909",https://www.imdb.com/title/tt1306980/
+935,Kick-Ass,"Action, Comedy, Crime",117,7.6,2010,Matthew Vaughn,Aaron Taylor-Johnson,Nicolas Cage,UA,$48.07M,"562,510",https://www.imdb.com/title/tt1250777/
+937,Moneyball,"Biography, Drama, Sport",133,7.6,2011,Bennett Miller,Brad Pitt,Robin Wright,13,$75.61M,"422,491",https://www.imdb.com/title/tt1210166/
+938,La piel que habito,"Drama, Horror, Mystery",120,7.6,2011,Pedro Almodóvar,Antonio Banderas,Elena Anaya,R,$3.19M,"153,432",https://www.imdb.com/title/tt1189073/
+939,The Blind Side,"Biography, Drama, Sport",129,7.6,2009,John Lee Hancock,Quinton Aaron,Sandra Bullock,UA,$255.96M,"332,089",https://www.imdb.com/title/tt0878804/
+940,Gake no ue no Ponyo,"Animation, Adventure, Comedy",101,7.6,2008,Hayao Miyazaki,Cate Blanchett,Matt Damon,U,$15.09M,"144,175",https://www.imdb.com/title/tt0876563/
+941,Superbad,Comedy,113,7.6,2007,Greg Mottola,Michael Cera,Jonah Hill,A,$121.46M,"578,806",https://www.imdb.com/title/tt0829482/
+942,Seven Pounds,Drama,123,7.6,2008,Gabriele Muccino,Will Smith,Rosario Dawson,UA,$69.95M,"303,391",https://www.imdb.com/title/tt0814314/
+943,Eastern Promises,"Crime, Drama, Thriller",100,7.6,2007,David Cronenberg,Naomi Watts,Viggo Mortensen,R,$17.11M,"243,789",https://www.imdb.com/title/tt0765443/
+944,Stardust,"Adventure, Family, Fantasy",127,7.6,2007,Matthew Vaughn,Charlie Cox,Claire Danes,U,$38.63M,"273,084",https://www.imdb.com/title/tt0486655/
+945,United 93,"Action, Drama, History",111,7.6,2006,Paul Greengrass,David Alan Basche,Olivia Thirlby,UA,$31.57M,"106,934",https://www.imdb.com/title/tt0475276/
+946,The Last King of Scotland,"Biography, Drama, History",123,7.6,2006,Idi Amin,Kevin Macdonald,James McAvoy,A,$17.61M,"186,967",https://www.imdb.com/title/tt0455590/
+947,Inside Man,"Crime, Drama, Mystery",129,7.6,2006,Spike Lee,Denzel Washington,Clive Owen,18,$88.51M,"373,278",https://www.imdb.com/title/tt0454848/
+948,Gone Baby Gone,"Crime, Drama, Mystery",114,7.6,2007,Ben Affleck,Morgan Freeman,Ed Harris,A,$20.30M,"272,787",https://www.imdb.com/title/tt0452623/
+949,Kung Fu Panda,"Animation, Action, Adventure",92,7.6,2008,Mark Osborne,John Stevenson,Jack Black,U,$215.43M,"468,657",https://www.imdb.com/title/tt0441773/
+950,Control,"Biography, Drama, Music",122,7.6,2007,Ian Curtis,Joy Division,Anton Corbijn,R,$0.87M,"65,698",https://www.imdb.com/title/tt0421082/
+951,300,"Action, Drama",117,7.6,2006,Zack Snyder,Gerard Butler,Lena Headey,A,$210.61M,"818,306",https://www.imdb.com/title/tt0416449/
+952,Match Point,"Drama, Romance, Thriller",124,7.6,2005,Woody Allen,Scarlett Johansson,Jonathan Rhys Meyers,R,$23.09M,"218,635",https://www.imdb.com/title/tt0416320/
+953,Watchmen,"Action, Drama, Mystery",162,7.6,2009,Zack Snyder,Jackie Earle Haley,Patrick Wilson,A,$107.51M,"551,249",https://www.imdb.com/title/tt0409459/
+954,Lord of War,"Crime, Drama",122,7.6,2005,Andrew Niccol,Nicolas Cage,Ethan Hawke,All,$24.15M,"318,019",https://www.imdb.com/title/tt0399295/
+955,Saw,"Horror, Mystery, Thriller",103,7.6,2004,James Wan,Cary Elwes,Leigh Whannell,A,$56.00M,"421,577",https://www.imdb.com/title/tt0387564/
+956,Un long dimanche de fiançailles,"Drama, Mystery, Romance",133,7.6,2004,Jean-Pierre Jeunet,Audrey Tautou,Gaspard Ulliel,U,$6.17M,"74,058",https://www.imdb.com/title/tt0344510/
+957,The Station Agent,"Comedy, Drama",89,7.6,2003,Tom McCarthy,Peter Dinklage,Patricia Clarkson,R,$5.74M,"70,878",https://www.imdb.com/title/tt0340377/
+958,21 Grams,"Crime, Drama, Thriller",124,7.6,2003,Alejandro G. Iñárritu,Sean Penn,Benicio Del Toro,UA,$16.29M,"237,573",https://www.imdb.com/title/tt0315733/
+959,25th Hour,Drama,135,7.6,2002,Spike Lee,Edward Norton,Barry Pepper,R,$13.06M,"179,323",https://www.imdb.com/title/tt0307901/
+960,The Butterfly Effect,"Drama, Sci-Fi, Thriller",113,7.6,2004,Eric Bress,J. Mackye Gruber,Ashton Kutcher,UA,$57.94M,"489,336",https://www.imdb.com/title/tt0289879/
+961,I Am Sam,Drama,132,7.6,2001,Jessie Nelson,Sean Penn,Michelle Pfeiffer,U,$40.31M,"150,596",https://www.imdb.com/title/tt0277027/
+962,The Royal Tenenbaums,"Comedy, Drama",110,7.6,2001,Wes Anderson,Gene Hackman,Gwyneth Paltrow,A,$52.36M,"292,925",https://www.imdb.com/title/tt0265666/
+963,Harry Potter and the Sorcerer's Stone,"Adventure, Family, Fantasy",152,7.6,2001,Chris Columbus,Daniel Radcliffe,Rupert Grint,U,$317.58M,"773,652",https://www.imdb.com/title/tt0241527/
+964,The Others,"Horror, Mystery, Thriller",101,7.6,2001,Alejandro Amenábar,Nicole Kidman,Christopher Eccleston,13,$96.52M,"367,496",https://www.imdb.com/title/tt0230600/
+965,Traffic,"Crime, Drama, Thriller",147,7.6,2000,Steven Soderbergh,Michael Douglas,Benicio Del Toro,A,$124.12M,"208,010",https://www.imdb.com/title/tt0181865/
+966,American Psycho,"Crime, Drama, Horror",102,7.6,2000,Mary Harron,Christian Bale,Justin Theroux,A,$15.07M,"608,287",https://www.imdb.com/title/tt0144084/
+967,Rushmore,"Comedy, Drama, Romance",93,7.6,1998,Wes Anderson,Jason Schwartzman,Bill Murray,UA,$17.11M,"186,158",https://www.imdb.com/title/tt0128445/
+968,Star Wars: Episode III - Revenge of the Sith,"Action, Adventure, Fantasy",140,7.6,2005,George Lucas,Hayden Christensen,Natalie Portman,U,$380.26M,"788,253",https://www.imdb.com/title/tt0121766/
+969,The Thin Red Line,"Drama, History, War",170,7.6,1998,James Jones,Terrence Malick,Jim Caviezel,A,$36.40M,"188,302",https://www.imdb.com/title/tt0120863/
+970,Mulan,"Animation, Adventure, Comedy",88,7.6,1998,Tony Bancroft,Barry Cook,Ming-Na Wen,U,$120.62M,"287,882",https://www.imdb.com/title/tt0120762/
+971,The Fifth Element,"Action, Adventure, Sci-Fi",126,7.6,1997,Luc Besson,Bruce Willis,Milla Jovovich,UA,$63.54M,"473,286",https://www.imdb.com/title/tt0119116/
+972,Dark City,"Fantasy, Mystery, Sci-Fi",100,7.6,1998,Alex Proyas,Rufus Sewell,Kiefer Sutherland,A,$14.38M,"200,687",https://www.imdb.com/title/tt0118929/
+973,Die Hard: With a Vengeance,"Action, Adventure, Thriller",128,7.6,1995,John McTiernan,Bruce Willis,Jeremy Irons,A,$100.01M,"387,563",https://www.imdb.com/title/tt0112864/
+974,The Bridges of Madison County,"Drama, Romance",135,7.6,1995,Clint Eastwood,Clint Eastwood,Meryl Streep,A,$71.52M,"82,248",https://www.imdb.com/title/tt0112579/
+975,Trois couleurs: Blanc,"Comedy, Drama, Romance",92,7.6,1994,Krzysztof Kieslowski,Zbigniew Zamachowski,Julie Delpy,U,$1.46M,"73,964",https://www.imdb.com/title/tt0111507/
+976,My Cousin Vinny,"Comedy, Crime",120,7.6,1992,Jonathan Lynn,Joe Pesci,Marisa Tomei,UA,$52.93M,"125,385",https://www.imdb.com/title/tt0104952/
+977,Barton Fink,"Comedy, Drama, Thriller",116,7.6,1991,Joel Coen,Ethan Coen,John Turturro,A,$6.15M,"122,361",https://www.imdb.com/title/tt0101410/
+978,The Godfather Part III,"Crime, Drama",162,7.6,1990,Francis Ford Coppola,Al Pacino,Diane Keaton,A,$66.67M,"396,502",https://www.imdb.com/title/tt0099674/
+979,The Little Mermaid,"Animation, Adventure, Comedy",83,7.6,1989,Ron Clements,John Musker,Jodi Benson,U,$111.54M,"263,483",https://www.imdb.com/title/tt0097757/
+980,The Naked Gun: From the Files of Police Squad!,"Comedy, Crime",85,7.6,1988,Queen Elizabeth II,David Zucker,Leslie Nielsen,U,$78.76M,"170,267",https://www.imdb.com/title/tt0095705/
+981,RoboCop,"Action, Crime, Sci-Fi",102,7.6,1987,Paul Verhoeven,Peter Weller,Nancy Allen,UA,$53.42M,"259,144",https://www.imdb.com/title/tt0093870/
+982,Lethal Weapon,"Action, Crime, Thriller",109,7.6,1987,Richard Donner,Mel Gibson,Danny Glover,UA,$65.21M,"259,309",https://www.imdb.com/title/tt0093409/
+983,The Fly,"Drama, Horror, Sci-Fi",96,7.6,1986,David Cronenberg,Jeff Goldblum,Geena Davis,A,$40.46M,"183,532",https://www.imdb.com/title/tt0091064/
+984,After Hours,"Comedy, Crime, Drama",97,7.6,1985,Martin Scorsese,Griffin Dunne,Rosanna Arquette,UA,$10.60M,"69,997",https://www.imdb.com/title/tt0088680/
+985,Mad Max 2,"Action, Adventure, Sci-Fi",96,7.6,1981,George Miller,Mel Gibson,Bruce Spence,UA,$12.47M,"181,442",https://www.imdb.com/title/tt0082694/
+986,Close Encounters of the Third Kind,"Drama, Sci-Fi",138,7.6,1977,Steven Spielberg,Richard Dreyfuss,François Truffaut,U,$132.09M,"202,466",https://www.imdb.com/title/tt0075860/
+987,The Taking of Pelham One Two Three,"Action, Crime, Thriller",104,7.6,1974,Joseph Sargent,Walter Matthau,Robert Shaw,U,$2.49M,"31,218",https://www.imdb.com/title/tt0072251/
+988,Enter the Dragon,"Action, Crime, Drama",102,7.6,1973,Robert Clouse,Bruce Lee,John Saxon,A,$25.00M,"105,109",https://www.imdb.com/title/tt0070034/
+989,The Odd Couple,Comedy,105,7.6,1968,Gene Saks,Jack Lemmon,Walter Matthau,NA,$44.53M,"35,268",https://www.imdb.com/title/tt0063374/
+990,The Jungle Book,"Animation, Adventure, Comedy",78,7.6,1967,Wolfgang Reitherman,Phil Harris,Sebastian Cabot,U,$141.84M,"183,468",https://www.imdb.com/title/tt0061852/
+992,The Birds,"Drama, Horror, Mystery",119,7.6,1963,Alfred Hitchcock,Rod Taylor,Tippi Hedren,A,$11.40M,"189,997",https://www.imdb.com/title/tt0056869/
+993,Les yeux sans visage,"Drama, Horror",90,7.6,1960,Georges Franju,Pierre Brasseur,Alida Valli,Not Rated,$0.05M,"32,126",https://www.imdb.com/title/tt0053459/
+996,From Here to Eternity,"Drama, Romance, War",118,7.6,1953,Fred Zinnemann,Burt Lancaster,Montgomery Clift,NA,$30.50M,"47,383",https://www.imdb.com/title/tt0045793/
+997,Snow White and the Seven Dwarfs,"Animation, Adventure, Family",83,7.6,1937,William Cottrell,David Hand,Wilfred Jackson,U,$184.93M,"199,917",https://www.imdb.com/title/tt0029583/

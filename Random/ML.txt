@@ -1,0 +1,5 @@
+https://www.codewithharry.com/blogpost/complete-ml-roadmap-for-beginners/
+end to end: https://www.youtube.com/watch?v=iIkJrwVUl1c
+python for ml: https://www.youtube.com/watch?v=7eh4d6sabA0&t=2011s
+numpy: https://www.youtube.com/watch?v=Rbh1rieb3zc
+pandas: code with harry
